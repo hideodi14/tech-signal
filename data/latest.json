@@ -1,98 +1,154 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T07:09+09:00",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T07:12+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "6a74caa70f3a",
-   "title": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화 - AI타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WbHVFSUFZSUtzTDN5NDdmOVg2eEIxd3lMSVE2WlR5WjFCVElqTlpqeHRWdjM1bUxqdk00VFNPUWstT0dFZENNUXRvTDVOUzM0aUt3aDZKbkpoUkRlMktpZ2d4cXJxMGwxc1E?oc=5",
-   "source": "AI타임스",
-   "published": "Sat, 28 Nov 2026 09:02:58 GMT",
-   "snippet": "샤오펑 \"휴머노이드 가격 전기차 수준\"...자동차 기술로 양산·수익화 AI타임스",
-   "score": 8.0,
-   "why": "휴머노이드 로봇 양산 및 수익화 언급",
+   "id": "4037b6b47a67",
+   "title": "삼성 공장에 ‘사람 손’ 가진 로봇 들어간다… 구미서 휴머노이드 양산 - 파이낸셜포스트",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uTnQ5ZVBXTjhBY2xVUlFnaGEyY3JUbHpCSGNBT3BfdEZYMXJRQ0RscXdULTR3OXlyZExRc3hEOU54QXhCZlZlMTlxSGRRaXZLdzlWdU5MVGtRQ1VSMEVCQ2p5UElvdi15cFpMekpxWFI0OEt5?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "Sun, 29 Nov 2026 03:39:29 GMT",
+   "snippet": "삼성 공장에 ‘사람 손’ 가진 로봇 들어간다… 구미서 휴머노이드 양산 파이낸셜포스트",
+   "score": 9.0,
+   "why": "국내 공장 휴머노이드 로봇 양산 돌입",
    "category_hint": "로봇",
-   "summary": "샤오펑이 자동차 제조 기술을 활용하여 휴머노이드 로봇을 전기차 수준의 가격으로 양산하고 수익화하겠다는 계획을 밝혔다.",
+   "summary": "삼성 공장에 인간의 손을 모방한 휴머노이드 로봇이 도입되며, 구미 공장에서 양산이 추진된다. 로봇의 현장 투입을 통해 제조 공정의 자동화와 효율성 향상이 기대된다.",
    "category": "로봇",
    "ai_lenses": [
-    "양산 단가"
+    "외주 조립·납기",
+    "설계 양산성"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "샤오펑",
-      "evidence": "샤오펑 \"휴머노이드 가격 전기차 수준\""
+      "value": "삼성",
+      "evidence": "삼성 공장에"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "자동차 기술로 양산·수익화"
+     "evidence": "구미서 휴머노이드 양산"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정과 공정 수율에 대한 정보가 없다.",
-     "confidence": "낮음"
+     "value": "높음",
+     "reason": "휴머노이드 로봇을 실제 공장 양산 라인에 투입하는 것은 정밀 제어와 내구성 확보 측면에서 기술적 난도가 높다.",
+     "confidence": "중간"
     },
     "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 생산 병목 현상에 대한 언급이 없다.",
-     "confidence": "낮음"
+     "value": "양산 초기 수율 확보 및 현장 공정 적합성 검증",
+     "reason": "새로운 형태의 로봇을 기존 제조 공장에 안정적으로 정착시키는 과정에서 시행착오가 발생할 수 있다.",
+     "confidence": "중간"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "자동차 생산 공정을 그대로 적용한다면 로봇 관절 부품의 원가와 수율을 어떻게 맞출 수 있을까?",
+   "review_question": "구미 공장에서 양산되는 휴머노이드가 현장 라인에 안착할 때 초기 수율과 작업자 안전 검증은 어떤 기준으로 진행될까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "양산 단가"
+    "설계 양산성"
    ]
   },
   {
-   "id": "70c0ed20d8ef",
-   "title": "중국, 휴머노이드 로봇 ‘아이언’ 내년 양산 선언 ‘눈길’ - 경향게임스",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJZmdrZVdJTWFYbUVqNFM4VnJ0b0RwNXVNcDZHSG1CTkhZUUpNYXlOU2NRdVB3MktGWWtDcFExZ3BHZ2RlVl9ELWxMdElfTmluaUJPYmxuUHloZ21WbVdoNlh0NC1NLThVRUlhUg?oc=5",
-   "source": "경향게임스",
-   "published": "Sat, 28 Nov 2026 00:00:00 GMT",
-   "snippet": "중국, 휴머노이드 로봇 ‘아이언’ 내년 양산 선언 ‘눈길’ 경향게임스",
+   "id": "9aa44b4a86d0",
+   "title": "[헬로AX] AI 비전에서 로봇 제어까지…아이벡스, 제조 피지컬 AI 양산 적용 확대 - 헬로티",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95b3RJUEdYYjZkT21MdlVNX3N6eURRcDlMMWdaRU9xZ1oxRTdZc0FhRW5xSG5XQnBXNFFzMlZfdmdXRVBwVTQ3VHpMX01rVWR6STVGa1NUdVF6WGdKMmdDVHBB?oc=5",
+   "source": "헬로티",
+   "published": "Sun, 29 Nov 2026 22:00:01 GMT",
+   "snippet": "[헬로AX] AI 비전에서 로봇 제어까지…아이벡스, 제조 피지컬 AI 양산 적용 확대 헬로티",
    "score": 8.0,
-   "why": "휴머노이드 로봇 구체적 양산 일정 발표",
+   "why": "제조 현장의 피지컬 AI 양산 적용",
    "category_hint": "로봇",
-   "summary": "중국에서 휴머노이드 로봇 '아이언'의 내년 양산을 선언하여 주목을 받고 있습니다.",
+   "summary": "아이벡스가 AI 비전과 로봇 제어를 아우르는 제조 피지컬 AI의 양산 적용을 확대한다. 제조업 현장에서 AI 기술을 실제 생산 라인에 도입하는 사례가 늘고 있다.",
    "category": "로봇",
    "ai_lenses": [
     "외주 조립·납기"
    ],
    "extracted": {
-    "companies": [],
+    "companies": [
+     {
+      "value": "아이벡스",
+      "evidence": "아이벡스, 제조 피지컬 AI 양산 적용 확대"
+     }
+    ],
     "stage": {
      "value": "양산",
-     "evidence": "내년 양산 선언"
+     "evidence": "제조 피지컬 AI 양산 적용 확대"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 양산 과정의 기술적 난이도나 세부 공정에 대한 정보가 없다.",
+     "reason": "원문에 제조 공정이나 양산 난이도에 대한 구체적인 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 만한 구체적인 공급망이나 생산 정보가 없다.",
+     "reason": "병목 현상을 유추할 수 있는 세부 내용이 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "내년 양산을 선언한 휴머노이드 로봇의 실제 부품 공급망과 조립 라인은 어디서 맡게 될까?",
+   "review_question": "아이벡스의 피지컬 AI를 실제 제조 현장 라인에 붙일 때 기존 외주 설비와의 연동에서 어느 공정이 가장 까다로울까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
+  },
+  {
+   "id": "51a5cca60c2e",
+   "title": "오픈AI, 애플에 영업비밀 탈취-부품 거래 방해 맞소송 - 게임톡",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wc2h2dHRFYngtWVIxTjRfSm9QV0poQVVxYmJKdmluVkxwamVRTFJibHZLSWhGSF9sR3FWSkhKNklDT3kzOGU2Qm1oVURldXJfVEt5ejVHVU1OTlpJNVloOFBZMmJJc1J5ZElNRA?oc=5",
+   "source": "게임톡",
+   "published": "Sun, 29 Nov 2026 10:53:33 GMT",
+   "snippet": "오픈AI, 애플에 영업비밀 탈취-부품 거래 방해 맞소송 게임톡",
+   "score": 2.0,
+   "why": "부품 거래 분쟁이나 소송은 양산과 직접 관련 적음",
+   "category_hint": "부품·공급망",
+   "summary": "오픈AI와 애플이 영업비밀 탈취 및 부품 거래 방해를 이유로 서로 맞소송을 제기했습니다. 양사의 법적 공방이 부품 공급망 및 거래 관계에 영향을 미칠지 주목됩니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 애플에 영업비밀 탈취-부품 거래 방해 맞소송"
+     },
+     {
+      "value": "애플",
+      "evidence": "오픈AI, 애플에 영업비밀 탈취-부품 거래 방해 맞소송"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 소송 제기 사실 외에 양산 난이도를 파악할 수 있는 공정이나 설계 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 병목이나 공급망 차질에 대한 언급이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "두 회사의 소송전이 실제 부품 거래와 물량 수급에 차질을 줄까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
   }
  ]
 }
