@@ -1,415 +1,101 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-12-01T07:29+09:00",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T01:53+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "0d2ae1701362",
-   "title": "현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입 - AI타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBodlFnSmlUcXg0dmM2YW5zaEVjWlJMNmxLLWNYWHFSbmdoaXhLY09ETTdJWlJ5QWFjN0FpQzJnLXZZbnFwSmxlaUJvSXdDdTR5TG9kcEFzR252WGJIbnpzaHdDX1o2VDNaVHc?oc=5",
-   "source": "AI타임스",
-   "published": "Mon, 30 Nov 2026 07:25:14 GMT",
-   "snippet": "현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입 AI타임스",
-   "score": 9.0,
-   "why": "로봇 양산 1호 인도 및 현장 투입",
+   "id": "1648eb8f8353",
+   "title": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 준비…\"양산체계 구축\" - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcWZCSENwNnBDa3F3ckpzSUJRS1B6dkxwYmc0UnA5Z2pMVEc1YUE1ZFFMRVRhYnBzbzRhaGlGTGRCVWMteE5WSWd0WDRVUnNGZnYzQnRyV2JWc3VV?oc=5",
+   "source": "뉴스핌",
+   "published": "Wed, 02 Dec 2026 01:36:00 GMT",
+   "snippet": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 준비…\"양산체계 구축\" 뉴스핌",
+   "score": 8.0,
+   "why": "로봇 배터리 양산체계 구축",
    "category_hint": "로봇",
-   "summary": "현대차와 기아는 소형 모빌리티 플랫폼 '모베드'의 양산 1호를 첫 인도하며 방사성폐기물 관리에 투입했습니다. 로봇 플랫폼의 실증을 넘어 실제 현장 적용 단계로 진입했습니다.",
+   "summary": "엔플로우가 휴머노이드 로봇용 배터리 소재 시장 진출을 위해 양산체계 구축을 준비하고 있다. 관련 부품 공급망 확대와 양산 전환 과정이 주목된다.",
    "category": "로봇",
    "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "엔플로우",
+      "evidence": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산체계 구축"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "소재 양산체계 구축 과정에서 발생할 수 있는 병목 원인을 유추할 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "휴머노이드 로봇용 배터리 소재의 요구 스펙을 맞추면서 기존 공정으로 양산 안정성을 확보할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "edd049399162",
+   "title": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법 - 뉴스로드",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmozMVRrUzhLelJiZURVZGd3R0FyQjFoMUpqY1NHZE9adkczQmNZQXl3aEtMeGp3MGpqc0w3UlpOeFZ1RGFkZC1uWkx1UDR2QWtuT2hwTWFIWVBNdDdDeDJwdDZwbEdZZm9B0gFvQVVfeXFMUGFad25FeWdZZGNqalRvNFVTQkZWa3lqTWxVOGlIbkIxRm5qUy0wQWZ1T1BYeFFpLUxBNTVWM2pVX0ZqWGJXY3ktRFl6aWhoOGlEX0NEOExMemZPenJuN19NTVotSG9vai1sb19uT0Zz?oc=5",
+   "source": "뉴스로드",
+   "published": "Wed, 02 Dec 2026 01:55:55 GMT",
+   "snippet": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법 뉴스로드",
+   "score": 8.0,
+   "why": "로봇 부품 수주 및 양산 조건",
+   "category_hint": "로봇",
+   "summary": "휴머노이드 로봇 양산에 있어 포스코퓨처엠과 현대오토에버의 계약서를 통해 로봇 수주 셈법을 분석한다. 로봇의 양산화 과정에서 기업 간 계약 구조와 공급망 전략을 조명한다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
     "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "현대차",
-      "evidence": "현대차·기아 로봇 플랫폼 '모베드'"
+      "value": "포스코퓨처엠",
+      "evidence": "포스코퓨처엠·현대오토에버"
      },
      {
-      "value": "기아",
-      "evidence": "현대차·기아 로봇 플랫폼 '모베드'"
+      "value": "현대오토에버",
+      "evidence": "포스코퓨처엠·현대오토에버"
      }
     ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 1호 첫 인도"
-    },
+    "stage": null,
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "양산 1호 인도 소식 외에 구체적인 양산 공정이나 부품 수급에 대한 원문 정보가 없다.",
+     "reason": "원문에 수천 대 단위 양산 난이도나 설계 복잡성에 대한 구체적인 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 수 있는 구체적 내용이 없다.",
+     "reason": "원문에 구체적인 병목 공정이나 공급망 제약 사항이 기재되어 있지 않다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "모베드 양산 1호기를 방사성폐기물 관리 현장에 투입할 때, 특수 환경용 부품 수급이나 방사선 대응 설계에서 추가 검증이 필요하지 않을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "b37ce4e01440",
-   "title": "\"로봇이 지키는 방폐장\"…현대차·기아, 모베드 양산 1호기 인도 - JTBC",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nYU01Q3VaT0R6ZGVPMzdLM3BnbGp1SmxuWGZYR29USzBTOF9xb3BZT0JNaDY3bnRQOGNfVkNzQXRWVTdnZEx5LXJ4RXRrejMtUjNJbQ?oc=5",
-   "source": "JTBC",
-   "published": "Mon, 30 Nov 2026 07:12:00 GMT",
-   "snippet": "\"로봇이 지키는 방폐장\"…현대차·기아, 모베드 양산 1호기 인도 JTBC",
-   "score": 9.0,
-   "why": "로봇 양산 1호기 인도 소식",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 자사 소형 모빌리티 플랫폼 '모베드'의 양산 1호기를 방폐장에 인도했다. 연구 및 시제품 단계를 넘어 실제 현장에 투입되는 양산 단계에 돌입했다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, 모베드 양산 1호기 인도"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 모베드 양산 1호기 인도"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "모베드 양산 1호기 인도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "중간",
-     "reason": "초기 양산 1호기 인도가 완료되었으나 현장 환경 맞춤형 조립과 품질 안정화가 관건이다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 만한 단서가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 1호기 인도 이후 후속 물량 생산을 위한 라인업 준비와 부품 공급망은 안정적으로 구축되어 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "07e4d6a9e6bf",
-   "title": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 인도 - 오토뷰",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RSENEYXZ1QVJld0VwRVk4WjNfbmNqZDFxSnZxLTB5a2pUWXFKa1dBVDF3SzNGRkVWM3JXUDBtQ3lSVnpZMkNHc0JESlh5NkVyYnZiWm1JdVBkUWJS?oc=5",
-   "source": "오토뷰",
-   "published": "Mon, 30 Nov 2026 02:17:00 GMT",
-   "snippet": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 인도 오토뷰",
-   "score": 9.0,
-   "why": "모바일 로봇 양산 1호 인도",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 소형 모바일 로봇 모베드의 양산 1호를 인도하며 본격적인 상용화에 나섰습니다. 양산 모델이 실제 현장에서 수율과 내구성을 어떻게 증명할지가 관건입니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "불량·수율"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 인도"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 인도"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "모베드’ 양산 1호 인도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 양산 공정이나 부품 수급에 대한 상세한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 만한 단서가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 초도 물량 인도 이후 후속 양산 라인에서 구동부 부품 수급과 조립 품질은 안정적으로 유지될까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "b35b7f6018d7",
-   "title": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjdWWHNoa20yQ3BkOU9oMTFuUXhPcHlDZFRyd296ckxYemdkdkxEem5iTlhCeEp4aGxDaDd1c2Y2ck8wNFFUbzNyNC05OGpaWTB1UEdEcW5FZ29UWUFiQjdSU2tRWFc0MDhpbjV0dzhPOFR5V3d1Q1doTnhBTzB4NmlPOTlzVXJLVGNzWkFDdTNiZTIwUVZtQ3M3cGE1bzBzR2I2VEo2WEdwem9zTWZN?oc=5",
-   "source": "Hyundai Motor Group",
-   "published": "Mon, 30 Nov 2026 00:30:00 GMT",
-   "snippet": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도 | 뉴스 | 현대자동차그룹 Hyundai Motor Group",
-   "score": 9.0,
-   "why": "로봇 플랫폼 첫 고객 인도",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 모바일 로봇 플랫폼 모베드의 첫 고객 인도를 진행했다. 다양한 환경에서 주행 가능한 로봇 플랫폼의 실증 및 상용화가 본격화되는 단계다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 모바일 로봇 플랫폼 모베드 첫 고객 인도"
-     }
-    ],
-    "stage": {
-     "value": "상용판매",
-     "evidence": "모베드 첫 고객 인도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 공정이나 양산 수량에 대한 구체적인 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문 내용이 고객 인도 사실 중심이라 병목 구간을 추정할 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "첫 고객 인도 이후 실제 현장 주행 테스트에서 발생하는 초기 불량이나 구동계 트러블을 어떻게 피드백받을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "b44b25f63f7c",
-   "title": "현대차·기아 로봇 ‘모베드’ 양산 1호, 방사성폐기물 시설 지킨다 - 경향신문",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43M1RkRnV3VE1zWVZ2M05nSWtHamlEUE9MdklKR1VKTXNMQUJNd2NUWlZPM3U2Z0I4alBoazVPVDNiR1p6MVlEVnBIY0Q0bGlKSk42THlhcGpld9IBX0FVX3lxTE1SSWluM1AzYVRvUFZ1Rk1ySkxoV3V1RlJDUHhScERzdXJES25pdm43dGRWNXVyQW5LTjBQeFF6aDVNR0NEc2NWZGJoblNLRkVHaUQzbU0yYWhjV0FOeU4w?oc=5",
-   "source": "경향신문",
-   "published": "Mon, 30 Nov 2026 02:13:00 GMT",
-   "snippet": "현대차·기아 로봇 ‘모베드’ 양산 1호, 방사성폐기물 시설 지킨다 경향신문",
-   "score": 9.0,
-   "why": "로봇 양산 1호 현장 실증",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 개발한 소형 모빌리티 플랫폼 로봇 모베드의 양산 1호기가 방사성폐기물 처리 시설에 투입됩니다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아 로봇 ‘모베드’"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아 로봇 ‘모베드’"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 1호"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 생산 난이도를 판단할 구체적인 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 만한 상세 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "양산 1호기가 특수 환경인 방사성폐기물 시설에 투입될 때 요구되는 방호 및 내구성과 관련된 인증은 어떻게 진행됐을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "b3480b12c0ef",
-   "title": "현대차·기아, ‘모베드’ 양산 1호 인도…산업용 로봇 시장 공략 - 서울경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HTTlpOHEweTktU1F3SnA4dElzWjdFdzJsall1UHNib0ZPU3ZzQThfLXl2aVpKZU9jT3hDLWZiVjVEdTZJNFVULUdLbUhfTUlnZy11YUZYS3dsaFotS0NqaERSb2g?oc=5",
-   "source": "서울경제TV",
-   "published": "Mon, 30 Nov 2026 06:40:42 GMT",
-   "snippet": "현대차·기아, ‘모베드’ 양산 1호 인도…산업용 로봇 시장 공략 서울경제TV",
-   "score": 9.0,
-   "why": "로봇 양산 1호 인도 및 양산화",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 소형 이동 플랫폼 '모베드'의 양산 1호를 인도하며 산업용 로봇 시장 공략에 나섰다. 이번 인도를 시작으로 모베드의 실제 현장 적용과 양산 단계가 본격화될 것으로 보인다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, ‘모베드’ 양산 1호 인도"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, ‘모베드’ 양산 1호 인도"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "모베드’ 양산 1호 인도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "중간",
-     "reason": "초기 양산 물량을 인도하는 단계이나 산업용 현장 요구에 맞춘 조립 품질과 납기 대응이 중요하다.",
-     "confidence": "중간"
-    },
-    "likely_bottleneck": {
-     "value": "산업용 현장 적용 초기 초도품 불량 및 맞춤형 부품 수급",
-     "reason": "신규 산업용 로봇의 첫 양산 및 인도 단계에서는 현장 피드백에 따른 부품 수급과 조립 오차 조정이 병목이 될 수 있다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 1호 인도 이후 본격적인 양산 라인 확대 과정에서 협력사 부품 수급과 조립 납기 지연 리스크는 없을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "51e4735a9f11",
-   "title": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도 - 코리아리포트",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZk04d3ZUM0lDT2RyT3lFbmNOU0tqcXpOR09rVHVHQWJpWTAtdG5wX0VqbnFBSlZOUGJQcEFmX3d6YWNmWDZucFJTR1dQaGxLWDZCNXJubUtielhzR19JMFhzbV9BWGpTVXJMOWxRa1M?oc=5",
-   "source": "코리아리포트",
-   "published": "Mon, 30 Nov 2026 08:45:23 GMT",
-   "snippet": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호 한국원자력환경공단에 인도 코리아리포트",
-   "score": 9.0,
-   "why": "모베드 양산 1호 현장 납품",
-   "category_hint": "로봇",
-   "summary": "현대차·기아는 모바일 로봇 모베드의 양산 1호를 한국원자력환경공단에 인도했다고 밝혔다. 이번 인도를 통해 실제 현장에서의 로봇 활용이 본격화될 것으로 보인다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 모바일 로봇 ‘모베드’ 양산 1호"
-     },
-     {
-      "value": "한국원자력환경공단",
-      "evidence": "양산 1호 한국원자력환경공단에 인도"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 1호 한국원자력환경공단에 인도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 공정이나 부품 수급에 대한 구체적인 언급이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 만한 정보가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 1호를 현장에 인도했는데, 향후 초도 물량 납품 과정에서 현장 테스트나 커스텀 요구로 인한 납기 지연 리스크는 없을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "af0b02cc844d",
-   "title": "현대차·기아 모베드 양산 개시…산업용 로봇 시장 공급 확대 - 더트래커",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LMDF4N3R6VEgzT3lIUVczMXc2Mzl1N1pSR3BCdndBOVh5U1F1MVk1ZkZDVUhJX3dtYThISU9MWXdFaHdRVTk1R0FBRFhSUFNiOGlxcldNR0Q?oc=5",
-   "source": "더트래커",
-   "published": "Mon, 30 Nov 2026 04:25:40 GMT",
-   "snippet": "현대차·기아 모베드 양산 개시…산업용 로봇 시장 공급 확대 더트래커",
-   "score": 9.0,
-   "why": "로봇 양산 개시 및 공급 확대",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 모베드(MobED)의 양산을 시작하며 산업용 로봇 시장으로의 공급을 확대하고 있다. 초기 생산 물량과 부품 수급에 대한 세부적인 정보는 아직 공개되지 않았다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아 모베드 양산 개시"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아 모베드 양산 개시"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "모베드 양산 개시"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 양산 과정에서의 기술적 난이도나 세부 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정이나 부품 수급에 대한 언급이 원문에 존재하지 않는다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 초기 물량을 맞추기 위해 구동부와 배터리 같은 핵심 부품 조달은 원활한가?",
+   "review_question": "이 계약 구조에서 외주 부품 수급이나 납기 지연 리스크는 어느 쪽이 부담하게 될까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
@@ -417,100 +103,241 @@
    ]
   },
   {
-   "id": "d06859521bc6",
-   "title": "현대차 로봇 '모베드' 양산 1호 나왔다··· 방사성폐기물 시설서 실증 - 그린포스트코리아",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Z2prendaaUNvLW5iQzhWR19WUVc4aGlCZDhCLXVYT2NZZlo5OGpCZ3l4bm5qRWYybGJEbi1CUFdvN3VJaTNyNzEwX3p0cGpyVVVwVklPdTBJczQ4Z3lmMWxma25mQlNoRnd1QUhva1BuZlVhcmfSAXpBVV95cUxPSl8xU1NxajMyeWdrNVU5cXoyMW14Ymg5RVh6bUlHZ0Y3MUJMTnJXNm92cTZyRm9ybHdjYTVIRWZiREQzUjVNMGdwdVdlMVFVMjZOR3M0YTZLdk82eWNoVlFrSll5RDdHSDM4cENadHhvV0JlTm5YNU5Mdw?oc=5",
-   "source": "그린포스트코리아",
-   "published": "Mon, 30 Nov 2026 04:38:17 GMT",
-   "snippet": "현대차 로봇 '모베드' 양산 1호 나왔다··· 방사성폐기물 시설서 실증 그린포스트코리아",
-   "score": 9.0,
-   "why": "로봇 양산 1호 실증 개시",
-   "category_hint": "로봇",
-   "summary": "현대차의 소형 모빌리티 플랫폼 로봇 '모베드'가 양산 1호를 출고하고 방사성폐기물 시설에서 실증에 돌입했다. 현장 투입을 통해 실제 환경에서의 성능 검증과 양산 안정화를 확인하는 단계로 보인다.",
-   "category": "로봇",
+   "id": "2e2bcbefddf0",
+   "title": "中 샤오펑, 엔비디아 대신 자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진 - 헬로티",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Od1k4UGFidXBOc2FWcUowRXdEWV8taHJJRGlmOE9IZVU1YjVnU181YU92VXBETHQ2RkdVdmFwTVRhTldYM0FRSHZoRzdNajY4eVZfVnJVZTlIRnYyV1FB?oc=5",
+   "source": "헬로티",
+   "published": "Wed, 02 Dec 2026 05:53:35 GMT",
+   "snippet": "中 샤오펑, 엔비디아 대신 자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진 헬로티",
+   "score": 7.0,
+   "why": "자체 AI 칩 공급 추진",
+   "category_hint": "엣지AI·칩",
+   "summary": "중국 샤오펑이 엔비디아 대신 자체 개발한 AI 칩을 탑재하고 로봇과 전기차 경쟁사에도 공급을 추진합니다. 자체 칩 양산 및 외부 공급을 통해 비용 절감과 생태계 확장을 노릴 것으로 보입니다.",
+   "category": "엣지AI·칩",
    "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
+    "부품 수급",
+    "양산 단가"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "현대차",
-      "evidence": "현대차 로봇 '모베드' 양산 1호"
+      "value": "샤오펑",
+      "evidence": "中 샤오펑, 엔비디아 대신"
+     },
+     {
+      "value": "엔비디아",
+      "evidence": "엔비디아 대신 자체 AI 칩"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "양산 1호 나왔다"
+     "evidence": "자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
-     "value": "중간",
-     "reason": "양산 1호기가 출고되어 실증 단계에 진입했으나 특수 시설 환경에 맞춘 내구성과 조립 품질 확보가 필요하다.",
-     "confidence": "중간"
+     "value": "판단불가",
+     "reason": "원문에 칩 제조 공정이나 수율에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상에 대한 언급이 없다.",
+     "reason": "원문에 생산 병목이나 공급망 관련 애로사항이 기재되어 있지 않다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "방사성폐기물 시설이라는 특수 환경에서 요구하는 방호·내구 규격을 맞추느라 양산 1호기 출고까지 조립과 검증에서 어떤 까다로운 공정이 있었을까?",
+   "review_question": "엔비디아 칩에서 자체 AI 칩으로 전환할 때 기존에 짜여진 소프트웨어 스택과 하드웨어 보드 설계 변경에 리소스가 얼마나 들까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "양산 단가"
+   ]
   },
   {
-   "id": "bb8474d41526",
-   "title": "현대차·기아, 차세대 로봇 플랫폼 ‘모베드’ 양산 1호 제품 인도 - BBS불교방송",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PWG1yeUhXQThEM3FyUHByNkZmOGhWVnVUR2V5SjVNLUVCeVpOV1loS0E2eldfYmR5cjR3VFpUbmFoYmlXbEVKNXFwSE1wRUs4eTVqR3RJSVlfbFEwZTdoV1NuLXdRT0VFVFBz?oc=5",
-   "source": "BBS불교방송",
-   "published": "Mon, 30 Nov 2026 04:22:34 GMT",
-   "snippet": "현대차·기아, 차세대 로봇 플랫폼 ‘모베드’ 양산 1호 제품 인도 BBS불교방송",
-   "score": 9.0,
-   "why": "로봇 플랫폼 양산 1호 인도",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 차세대 로봇 플랫폼인 '모베드'의 양산 1호 제품을 인도했습니다.",
-   "category": "로봇",
+   "id": "b2e5d25dc398",
+   "title": "Foxconn Files Model A+ Electric SUV Design In India, Eyes Contract Manufacturing - Electronics For You BUSINESS",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEhoSlFwQUUwaGZWTGZOalNiRFV0T0xSR25uZzlzOTBsY1BOY0l2MC01c3hTUFZESm9nWEMzZjlvQnc4VmtneXZaclJhNVBhNlJPUGpwTEYxWGZoRmloODdreW5uVDMyYmNjUEh1YUp0UmNuOWo3VzdHcTNlTU5QdHdCVGgzOEo4WUVpbGcyelVwcWFfR01qRFljeVhCRmZtLWtDaWVKN1JmYjNpQkFzM0FXTlV0YjlaZ2tmTnhWUFhDN3pvaUE?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "published": "Wed, 02 Dec 2026 07:54:02 GMT",
+   "snippet": "Foxconn Files Model A+ Electric SUV Design In India, Eyes Contract Manufacturing Electronics For You BUSINESS",
+   "score": 7.0,
+   "why": "폭스콘 인도 위탁생산 추진",
+   "category_hint": "외주생산·EMS",
+   "summary": "폭스콘이 인도에 Model A+ 전기 SUV 디자인을 출원하며 계약 제조업 진출을 노리고 있습니다. 인도 시장에서의 외주 생산 가능성을 보여주는 행보입니다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Foxconn",
+      "evidence": "Foxconn Files Model A+ Electric SUV"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "Files Model A+ Electric SUV Design"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "디자인 출원 단계로 실제 양산 난이도를 파악할 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "계약 제조 단계의 구체적인 공급망이나 설비 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "폭스콘이 인도에서 전기 SUV 위탁 생산을 맡을 때 현지 부품 공급망과 조립 라인을 구축하는 데 시간이 얼마나 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "8c1df8e0a713",
+   "title": "화재 원인 밝혀 제품 리콜까지…소방청, 화재감정기관 전국 확대 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10bFk3cTFnUTFqS0xZTjRMdE1pWkhodDMySm40WjFrQ1NMeGN4dDB2UXRzVi1VTW5RSXhYWFlPTkxCOWlIV1RGUURadjk2U09NTEVmWFZ5NlZGby12X1RVaGc4bmttSWRqa0HSAW9BVV95cUxOMlJ0MlBSS2FaOEpVZzlkREx0TjFTQWVyS0NpYXlEUkhJNU02MDN4OEhLZ3M5cnRiaUZNYTNScklyX2xzVWk2M1RNMlNKc21BNlloQmh6QkFIZDg4X20yNURlVFBLOFJucElTUTZ0dU0?oc=5",
+   "source": "머니투데이",
+   "published": "Wed, 02 Dec 2026 03:00:00 GMT",
+   "snippet": "화재 원인 밝혀 제품 리콜까지…소방청, 화재감정기관 전국 확대 머니투데이",
+   "score": 6.0,
+   "why": "제품 리콜 및 화재 감정 관련",
+   "category_hint": "정책·인증",
+   "summary": "소방청이 화재감정기관을 전국으로 확대하여 화재 원인을 규명하고 제품 리콜까지 연계합니다. 정확한 화재 원인 분석을 통해 신속한 제품 리콜 조치가 이루어질 것으로 기대됩니다.",
+   "category": "정책·인증",
+   "ai_lenses": [
+    "인증·규제"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 공정이나 양산 난이도에 대한 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 근거가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "불량·리콜",
+     "인증"
+    ],
+    "evidence": "화재 원인 밝혀 제품 리콜까지"
+   },
+   "review_question": "소방청의 화재 감정 결과로 리콜 명령이 떨어지면 양산 중인 제품의 설계 변경과 재고 처리는 어떻게 감당해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "불량·수율"
+   ]
+  },
+  {
+   "id": "27b052d1795a",
+   "title": "Contract Manufacturing UK Launches Find the Right UK Manufacturing Partner - I-Connect007",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYll6OFB6NkhKaERVMFdCa2dJOVBkSVI2Ulc0NzBuZXZQakpIaENDTkt1RUw1SE5ZaDV3MC15Zk5Dc2cwTnBkT1VlNGxnRFM2emhaOWRkQWtSVm5YUTFUaDEwMDVoT3VDOHUxNFdhVGRyR3hLWm9TUkw1bVFPdFBuNTJtQkh0aHlnUXd1eGtnSHBvWXhUdkFuSW5iQU9SOVlyLTdtT0czeXVZT2F3TWtxWEJTZm40d1lkV3FHVXd3RUVKZw?oc=5",
+   "source": "I-Connect007",
+   "published": "Tue, 01 Dec 2026 09:36:00 GMT",
+   "snippet": "Contract Manufacturing UK Launches Find the Right UK Manufacturing Partner I-Connect007",
+   "score": 6.0,
+   "why": "계약 제조 파트너 매칭",
+   "category_hint": "외주생산·EMS",
+   "summary": "영국 내 제조 파트너를 쉽게 찾을 수 있도록 돕는 Contract Manufacturing UK 플랫폼이 새롭게 출범했습니다. 외주 생산업체 연계를 통해 제조 협력을 지원합니다.",
+   "category": "외주생산·EMS",
    "ai_lenses": [
     "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "현대차",
-      "evidence": "현대차·기아, 차세대 로봇 플랫폼"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 차세대 로봇 플랫폼"
+      "value": "Contract Manufacturing UK",
+      "evidence": "Contract Manufacturing UK"
      }
     ],
-    "stage": {
-     "value": "양산",
-     "evidence": "모베드’ 양산 1호 제품 인도"
-    },
+    "stage": null,
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 양산 과정의 기술적 난이도를 판단할 근거가 부족합니다.",
+     "reason": "원문에 제조 공정이나 기술적 난이도에 대한 정보가 없습니다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 생산 병목에 대한 언급이 없습니다.",
+     "reason": "원문에 병목 현상에 대한 언급이 없습니다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "모베드 양산 1호기 인도 이후 후속 물량 생산을 위한 외주 라인과 부품 수급은 원활하게 잡혀 있을까?",
+   "review_question": "플랫폼을 통해 연결된 영국 외주업체들의 실제 공장 가동률과 품질 관리 수준을 어떻게 검증할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "450cce0f5708",
+   "title": "Anthropic CEO Dario Amodei Announces Delay in AI Model Development - India News Network",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjZXVUcwTDJwUlJldktmZzZsN1pMZlJzUjMwY2NhNVlNUHozYkduQlF1NnBTSE0xQ3BoRFhUYnZCcE14eGdyQUNhTUV3TDRoU0ctN0g2QTNIT2ZBWk9PSXhhNjRxdU42WWRRdVE3RlV6a2RXTkFyNFAya1FxY1FRNVpzd3hyaUN3aXBYd3lCOXk2UHhqSE9kUmoxNnpESHFfZWtDT0pId3Fhems2?oc=5",
+   "source": "India News Network",
+   "published": "Tue, 01 Dec 2026 05:50:51 GMT",
+   "snippet": "Anthropic CEO Dario Amodei Announces Delay in AI Model Development India News Network",
+   "score": 0.0,
+   "why": "소프트웨어 AI 모델 개발 지연",
+   "category_hint": "기타",
+   "summary": "앤스로픽의 다리오 아모데이 CEO가 AI 모델 개발 지연을 발표했다. 구체적인 양산 일정이나 부품 관련 정보는 언급되지 않았다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Anthropic",
+      "evidence": "Anthropic CEO Dario Amodei"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 AI 모델 개발 지연 외에 양산 난이도를 판단할 수 있는 제조 공정 관련 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "개발 지연의 구체적인 원인이나 병목 구간을 유추할 수 있는 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "소프트웨어 개발 지연이 하드웨어 인프라나 외주 생산 일정에 어떤 연쇄적 영향을 줄까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []

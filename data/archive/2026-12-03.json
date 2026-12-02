@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T01:53+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "1648eb8f8353",
+   "title": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 준비…\"양산체계 구축\" - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rcWZCSENwNnBDa3F3ckpzSUJRS1B6dkxwYmc0UnA5Z2pMVEc1YUE1ZFFMRVRhYnBzbzRhaGlGTGRCVWMteE5WSWd0WDRVUnNGZnYzQnRyV2JWc3VV?oc=5",
+   "source": "뉴스핌",
+   "published": "Wed, 02 Dec 2026 01:36:00 GMT",
+   "snippet": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출 준비…\"양산체계 구축\" 뉴스핌",
+   "score": 8.0,
+   "why": "로봇 배터리 양산체계 구축",
+   "category_hint": "로봇",
+   "summary": "엔플로우가 휴머노이드 로봇용 배터리 소재 시장 진출을 위해 양산체계 구축을 준비하고 있다. 관련 부품 공급망 확대와 양산 전환 과정이 주목된다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "엔플로우",
+      "evidence": "엔플로우, 휴머노이드 로봇용 배터리 소재 시장 진출"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산체계 구축"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "소재 양산체계 구축 과정에서 발생할 수 있는 병목 원인을 유추할 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "휴머노이드 로봇용 배터리 소재의 요구 스펙을 맞추면서 기존 공정으로 양산 안정성을 확보할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "edd049399162",
+   "title": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법 - 뉴스로드",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbmozMVRrUzhLelJiZURVZGd3R0FyQjFoMUpqY1NHZE9adkczQmNZQXl3aEtMeGp3MGpqc0w3UlpOeFZ1RGFkZC1uWkx1UDR2QWtuT2hwTWFIWVBNdDdDeDJwdDZwbEdZZm9B0gFvQVVfeXFMUGFad25FeWdZZGNqalRvNFVTQkZWa3lqTWxVOGlIbkIxRm5qUy0wQWZ1T1BYeFFpLUxBNTVWM2pVX0ZqWGJXY3ktRFl6aWhoOGlEX0NEOExMemZPenJuN19NTVotSG9vai1sb19uT0Zz?oc=5",
+   "source": "뉴스로드",
+   "published": "Wed, 02 Dec 2026 01:55:55 GMT",
+   "snippet": "[휴머노이드 양산의 조건⑤] 포스코퓨처엠·현대오토에버 계약서로 본 로봇 수주 셈법 뉴스로드",
+   "score": 8.0,
+   "why": "로봇 부품 수주 및 양산 조건",
+   "category_hint": "로봇",
+   "summary": "휴머노이드 로봇 양산에 있어 포스코퓨처엠과 현대오토에버의 계약서를 통해 로봇 수주 셈법을 분석한다. 로봇의 양산화 과정에서 기업 간 계약 구조와 공급망 전략을 조명한다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "포스코퓨처엠",
+      "evidence": "포스코퓨처엠·현대오토에버"
+     },
+     {
+      "value": "현대오토에버",
+      "evidence": "포스코퓨처엠·현대오토에버"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 수천 대 단위 양산 난이도나 설계 복잡성에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 병목 공정이나 공급망 제약 사항이 기재되어 있지 않다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 계약 구조에서 외주 부품 수급이나 납기 지연 리스크는 어느 쪽이 부담하게 될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "2e2bcbefddf0",
+   "title": "中 샤오펑, 엔비디아 대신 자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진 - 헬로티",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Od1k4UGFidXBOc2FWcUowRXdEWV8taHJJRGlmOE9IZVU1YjVnU181YU92VXBETHQ2RkdVdmFwTVRhTldYM0FRSHZoRzdNajY4eVZfVnJVZTlIRnYyV1FB?oc=5",
+   "source": "헬로티",
+   "published": "Wed, 02 Dec 2026 05:53:35 GMT",
+   "snippet": "中 샤오펑, 엔비디아 대신 자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진 헬로티",
+   "score": 7.0,
+   "why": "자체 AI 칩 공급 추진",
+   "category_hint": "엣지AI·칩",
+   "summary": "중국 샤오펑이 엔비디아 대신 자체 개발한 AI 칩을 탑재하고 로봇과 전기차 경쟁사에도 공급을 추진합니다. 자체 칩 양산 및 외부 공급을 통해 비용 절감과 생태계 확장을 노릴 것으로 보입니다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "샤오펑",
+      "evidence": "中 샤오펑, 엔비디아 대신"
+     },
+     {
+      "value": "엔비디아",
+      "evidence": "엔비디아 대신 자체 AI 칩"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "자체 AI 칩…로봇·전기차 경쟁사에도 공급 추진"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 칩 제조 공정이나 수율에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목이나 공급망 관련 애로사항이 기재되어 있지 않다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "엔비디아 칩에서 자체 AI 칩으로 전환할 때 기존에 짜여진 소프트웨어 스택과 하드웨어 보드 설계 변경에 리소스가 얼마나 들까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "b2e5d25dc398",
+   "title": "Foxconn Files Model A+ Electric SUV Design In India, Eyes Contract Manufacturing - Electronics For You BUSINESS",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEhoSlFwQUUwaGZWTGZOalNiRFV0T0xSR25uZzlzOTBsY1BOY0l2MC01c3hTUFZESm9nWEMzZjlvQnc4VmtneXZaclJhNVBhNlJPUGpwTEYxWGZoRmloODdreW5uVDMyYmNjUEh1YUp0UmNuOWo3VzdHcTNlTU5QdHdCVGgzOEo4WUVpbGcyelVwcWFfR01qRFljeVhCRmZtLWtDaWVKN1JmYjNpQkFzM0FXTlV0YjlaZ2tmTnhWUFhDN3pvaUE?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "published": "Wed, 02 Dec 2026 07:54:02 GMT",
+   "snippet": "Foxconn Files Model A+ Electric SUV Design In India, Eyes Contract Manufacturing Electronics For You BUSINESS",
+   "score": 7.0,
+   "why": "폭스콘 인도 위탁생산 추진",
+   "category_hint": "외주생산·EMS",
+   "summary": "폭스콘이 인도에 Model A+ 전기 SUV 디자인을 출원하며 계약 제조업 진출을 노리고 있습니다. 인도 시장에서의 외주 생산 가능성을 보여주는 행보입니다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Foxconn",
+      "evidence": "Foxconn Files Model A+ Electric SUV"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "Files Model A+ Electric SUV Design"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "디자인 출원 단계로 실제 양산 난이도를 파악할 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "계약 제조 단계의 구체적인 공급망이나 설비 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "폭스콘이 인도에서 전기 SUV 위탁 생산을 맡을 때 현지 부품 공급망과 조립 라인을 구축하는 데 시간이 얼마나 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "8c1df8e0a713",
+   "title": "화재 원인 밝혀 제품 리콜까지…소방청, 화재감정기관 전국 확대 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10bFk3cTFnUTFqS0xZTjRMdE1pWkhodDMySm40WjFrQ1NMeGN4dDB2UXRzVi1VTW5RSXhYWFlPTkxCOWlIV1RGUURadjk2U09NTEVmWFZ5NlZGby12X1RVaGc4bmttSWRqa0HSAW9BVV95cUxOMlJ0MlBSS2FaOEpVZzlkREx0TjFTQWVyS0NpYXlEUkhJNU02MDN4OEhLZ3M5cnRiaUZNYTNScklyX2xzVWk2M1RNMlNKc21BNlloQmh6QkFIZDg4X20yNURlVFBLOFJucElTUTZ0dU0?oc=5",
+   "source": "머니투데이",
+   "published": "Wed, 02 Dec 2026 03:00:00 GMT",
+   "snippet": "화재 원인 밝혀 제품 리콜까지…소방청, 화재감정기관 전국 확대 머니투데이",
+   "score": 6.0,
+   "why": "제품 리콜 및 화재 감정 관련",
+   "category_hint": "정책·인증",
+   "summary": "소방청이 화재감정기관을 전국으로 확대하여 화재 원인을 규명하고 제품 리콜까지 연계합니다. 정확한 화재 원인 분석을 통해 신속한 제품 리콜 조치가 이루어질 것으로 기대됩니다.",
+   "category": "정책·인증",
+   "ai_lenses": [
+    "인증·규제"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 공정이나 양산 난이도에 대한 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 근거가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "불량·리콜",
+     "인증"
+    ],
+    "evidence": "화재 원인 밝혀 제품 리콜까지"
+   },
+   "review_question": "소방청의 화재 감정 결과로 리콜 명령이 떨어지면 양산 중인 제품의 설계 변경과 재고 처리는 어떻게 감당해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "불량·수율"
+   ]
+  },
+  {
+   "id": "27b052d1795a",
+   "title": "Contract Manufacturing UK Launches Find the Right UK Manufacturing Partner - I-Connect007",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYll6OFB6NkhKaERVMFdCa2dJOVBkSVI2Ulc0NzBuZXZQakpIaENDTkt1RUw1SE5ZaDV3MC15Zk5Dc2cwTnBkT1VlNGxnRFM2emhaOWRkQWtSVm5YUTFUaDEwMDVoT3VDOHUxNFdhVGRyR3hLWm9TUkw1bVFPdFBuNTJtQkh0aHlnUXd1eGtnSHBvWXhUdkFuSW5iQU9SOVlyLTdtT0czeXVZT2F3TWtxWEJTZm40d1lkV3FHVXd3RUVKZw?oc=5",
+   "source": "I-Connect007",
+   "published": "Tue, 01 Dec 2026 09:36:00 GMT",
+   "snippet": "Contract Manufacturing UK Launches Find the Right UK Manufacturing Partner I-Connect007",
+   "score": 6.0,
+   "why": "계약 제조 파트너 매칭",
+   "category_hint": "외주생산·EMS",
+   "summary": "영국 내 제조 파트너를 쉽게 찾을 수 있도록 돕는 Contract Manufacturing UK 플랫폼이 새롭게 출범했습니다. 외주 생산업체 연계를 통해 제조 협력을 지원합니다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Contract Manufacturing UK",
+      "evidence": "Contract Manufacturing UK"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 공정이나 기술적 난이도에 대한 정보가 없습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 언급이 없습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "플랫폼을 통해 연결된 영국 외주업체들의 실제 공장 가동률과 품질 관리 수준을 어떻게 검증할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "450cce0f5708",
+   "title": "Anthropic CEO Dario Amodei Announces Delay in AI Model Development - India News Network",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjZXVUcwTDJwUlJldktmZzZsN1pMZlJzUjMwY2NhNVlNUHozYkduQlF1NnBTSE0xQ3BoRFhUYnZCcE14eGdyQUNhTUV3TDRoU0ctN0g2QTNIT2ZBWk9PSXhhNjRxdU42WWRRdVE3RlV6a2RXTkFyNFAya1FxY1FRNVpzd3hyaUN3aXBYd3lCOXk2UHhqSE9kUmoxNnpESHFfZWtDT0pId3Fhems2?oc=5",
+   "source": "India News Network",
+   "published": "Tue, 01 Dec 2026 05:50:51 GMT",
+   "snippet": "Anthropic CEO Dario Amodei Announces Delay in AI Model Development India News Network",
+   "score": 0.0,
+   "why": "소프트웨어 AI 모델 개발 지연",
+   "category_hint": "기타",
+   "summary": "앤스로픽의 다리오 아모데이 CEO가 AI 모델 개발 지연을 발표했다. 구체적인 양산 일정이나 부품 관련 정보는 언급되지 않았다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Anthropic",
+      "evidence": "Anthropic CEO Dario Amodei"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 AI 모델 개발 지연 외에 양산 난이도를 판단할 수 있는 제조 공정 관련 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "개발 지연의 구체적인 원인이나 병목 구간을 유추할 수 있는 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "소프트웨어 개발 지연이 하드웨어 인프라나 외주 생산 일정에 어떤 연쇄적 영향을 줄까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
