@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T06:02+09:00",
+ "generated_at": "2026-12-04T19:42+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
@@ -504,6 +504,151 @@
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
+  },
+  {
+   "id": "65488dd9fb0f",
+   "title": "현대차그룹, '모베드' 로봇 양산 본궤도…부품사도 새 먹거리 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWUJUR0hldGdPRW96bG16R081YkJGenB4LUk5SnlyZ29OSTgxUkR5ZWJRYkpqXzNZRTZNMHUySmF2bFNqdDdWeGh6dXltWDB2Q0htSlFPc1Vrdw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "Fri, 04 Dec 2026 00:06:39 GMT",
+   "snippet": "현대차그룹, '모베드' 로봇 양산 본궤도…부품사도 새 먹거리 파이낸셜뉴스",
+   "score": 9.0,
+   "why": "로봇 양산 본궤도 및 부품사 협력",
+   "category_hint": "로봇",
+   "summary": "현대차그룹의 모베드 로봇이 양산 단계에 접어들며 관련 부품사들에게 새로운 사업 기회가 열리고 있다. 이번 양산 전환을 통해 구체적인 부품 공급과 생산 체계 구축이 본격화될 전망이다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 본궤도"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정에서의 기술적 난이도나 세부 공정에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유발할 만한 구체적인 공급망이나 생산 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "모베드 양산에 필요한 구동 부품과 모듈을 제때 공급할 협력사는 어디로 정해졌을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "e7bf5c06fdc5",
+   "title": "머스크의 로봇 베팅: Optimus는 양산까지 얼마나 남았나? - PANews",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hdl9DWnFnN0RiRkNlZ2V5dnh0WEc1cFREV00tQ0wwSW1kNXJQWTFjWWFvRVlLMjdxWGlvc0RHQ1F5OEJHekY1NHlCUXpPV0QzZktKREp1UDdrZHpMWjYzaHczSzFtMzFkMF9Fc0FSaWlPbHJWT1NvSWxiYkl2Umc?oc=5",
+   "source": "PANews",
+   "published": "Fri, 04 Dec 2026 09:04:19 GMT",
+   "snippet": "머스크의 로봇 베팅: Optimus는 양산까지 얼마나 남았나? PANews",
+   "score": 7.0,
+   "why": "로봇 양산 가능성과 시점 분석",
+   "category_hint": "로봇",
+   "summary": "일론 머스크의 휴머노이드 로봇 옵티머스의 양산 가능성과 남은 과제를 다루는 기사입니다. 구체적인 양산 시점이나 생산 수량에 대한 원문 정보는 부족합니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "양산",
+     "evidence": "Optimus는 양산까지 얼마나 남았나?"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "생산 병목을 유추할 만한 현장 데이터가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "옵티머스가 실제 양산 단계에 들어갔을 때 액추에이터와 핸드 부품의 수급과 조립 수율은 어떻게 잡을 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성",
+    "양산 단가",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "aba1e8d953b6",
+   "title": "AI 데이터센터가 키운 MLCC 시장…삼성전기·삼화콘덴서 폭풍매수 - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tTGcwdzR5SDk1NHo1REdGT2FuMnJTQ1pHbnBEZ2Nod2kzYVpqczFNTk1iS2R0bEJNYnI3a2R0QlpXUlFhOGRmdXgzVmZsRDJoSFFSS1FSaUhkSFpTRkJSak1yZDZSM2ljQ3MxVl9pZUZvaEnSAXdBVV95cUxQdnktTUJDWTRKSEdZRXZDUVhjRFhXZmR0clFYaENhRUhKZ1NRTUx5cC1VbXFmbFIwaEQ0ekVyZ19tSXdFbmNwUjRaYmJGdHRrZ1RMc3FBMEtieGVLS0dBQzBJaW5UaWxvd3l0dHVpeEIyMTN6N1hEcw?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "Thu, 03 Dec 2026 03:46:31 GMT",
+   "snippet": "AI 데이터센터가 키운 MLCC 시장…삼성전기·삼화콘덴서 폭풍매수 핀포인트뉴스",
+   "score": 4.0,
+   "why": "부품 시장이나 주가 위주 기사",
+   "category_hint": "부품·공급망",
+   "summary": "AI 데이터센터 수요 증가로 MLCC 시장이 성장하면서 관련 기업들에 대한 매수세가 유입되고 있다. 삼성전기와 삼화콘덴서가 수혜주로 주목받고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성전기",
+      "evidence": "삼성전기·삼화콘덴서 폭풍매수"
+     },
+     {
+      "value": "삼화콘덴서",
+      "evidence": "삼성전기·삼화콘덴서 폭풍매수"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 공정이나 양산 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상에 대한 단서가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "AI 데이터센터 향 MLCC 수요 급증에 맞춰 부품 리드타임과 공급 부족에 대응할 재고 계획이 확보되어 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
   }
  ]
 }
