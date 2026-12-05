@@ -1,19 +1,19 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T19:42+09:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:57+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "cfc18829478e",
-   "title": "아틀라스 양산 시계 빨라진다…현대차그룹·車부품사, 로봇 공급망 선점 경쟁 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fRXJ2UEJMTFg4WEo1cUlub2Q0QlJEcVQzUTd2SXZLbHVLclRQblI5WG9ENzhkZ19qU1R3cUV4dEFMUFgzTlE3R0hqdWhndTJfZ0p6dg?oc=5",
-   "source": "이투데이",
-   "published": "Thu, 03 Dec 2026 20:00:00 GMT",
-   "snippet": "아틀라스 양산 시계 빨라진다…현대차그룹·車부품사, 로봇 공급망 선점 경쟁 이투데이",
+   "id": "aa315503731c",
+   "title": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다 - 이코노미트리뷴",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc2ZwcE80dHRrY0xVN1NTYzVVeC1Mb0hlN0xPUi00Nng4RFRfTUpBS3Z0dEJYVkIyclN1b3ltN1UtbnFQSXAtN212R2pOS1lJMTMwY0hxY2lSQV9xQnZzVjBwdE56REpRMTU0RzkyUXltMkhzTUFV?oc=5",
+   "source": "이코노미트리뷴",
+   "published": "Fri, 04 Dec 2026 11:48:51 GMT",
+   "snippet": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다 이코노미트리뷴",
    "score": 9.0,
-   "why": "로봇 공급망과 양산 시계 본격화",
+   "why": "로봇 양산을 위한 생산 벨트 구축",
    "category_hint": "로봇",
-   "summary": "현대차그룹과 자동차 부품사들이 아틀라스 로봇의 양산 시계가 빨라짐에 따라 로봇 공급망 선점을 위한 경쟁에 나서고 있다. 양산 전환을 앞두고 부품 및 공급망 확보가 핵심 과제로 부각되고 있다.",
+   "summary": "현대차그룹이 미국 조지아주에 휴머노이드 로봇 생산을 위한 수직계열화 생산 벨트를 구축할 예정이다. 로봇 양산과 부품 공급망 구축에 있어 현지 생산 체계가 어떻게 자리 잡을지 주목된다.",
    "category": "로봇",
    "ai_lenses": [
     "부품 수급",
@@ -23,607 +23,199 @@
     "companies": [
      {
       "value": "현대차그룹",
-      "evidence": "현대차그룹·車부품사"
+      "evidence": "현대차그룹, 美 조지아주(州)에 휴머노이드 로봇"
      }
     ],
     "stage": {
-     "value": "양산",
-     "evidence": "아틀라스 양산 시계 빨라진다"
+     "value": "시제품",
+     "evidence": "수직계열화 생산 벨트’ 만든다"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
-     "value": "높음",
-     "reason": "휴머노이드 로봇 아틀라스의 양산 체제 구축은 대규모 부품 공급망과 정밀 조립 공정이 필요해 난도가 높다.",
-     "confidence": "중간"
+     "value": "판단불가",
+     "reason": "생산 벨트 구축 계획만 언급되었을 뿐 구체적인 양산 공정과 기술적 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
     },
     "likely_bottleneck": {
-     "value": "로봇 공급망 선점",
-     "reason": "공급망 선점 경쟁이 벌어지고 있다는 것은 핵심 부품 수급이나 양산 라인 확보가 병목이 될 수 있음을 시사한다.",
-     "confidence": "중간"
+     "value": "판단불가",
+     "reason": "초기 생산 라인 구축 단계로 구체적인 병목 구간을 유추할 근거가 부족하다.",
+     "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "현대차그룹이 아틀라스 양산을 본격화할 때 국내 부품사들의 기존 라인을 로봇 부품용으로 전환하는 데 리드타임이 얼마나 걸릴까?",
+   "review_question": "미국 조지아주에 수직계열화 생산 벨트를 만들 때 현지 부품 협력사 조달과 초기 조립 라인 안정화 중 어디에 더 리스크가 클까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
   },
   {
-   "id": "6b4eecf9696e",
-   "title": "현대차·기아, 차세대 모바일 로봇 ‘모베드’ 양산 1호 제품 한국원자력환경공단에 인도 - 주간현대",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1aVG5VU3JpZjJvWEREdVNYVlhlMWhBbkpIajM1dmpCdHc2d1lSQ1ZJYmNmM3ptUWt2Z2I2bVpWaDdkYWs?oc=5",
-   "source": "주간현대",
-   "published": "Thu, 03 Dec 2026 02:30:00 GMT",
-   "snippet": "현대차·기아, 차세대 모바일 로봇 ‘모베드’ 양산 1호 제품 한국원자력환경공단에 인도 주간현대",
-   "score": 9.0,
-   "why": "모바일 로봇 실제 양산 1호기 인도",
-   "category_hint": "로봇",
-   "summary": "현대차와 기아가 차세대 모바일 로봇 모베드의 양산 1호 제품을 한국원자력환경공단에 인도했다. 이번 인도를 통해 모베드가 실제 현장 적용 단계에 진입했음을 보여준다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차·기아, 차세대 모바일 로봇"
-     },
-     {
-      "value": "기아",
-      "evidence": "현대차·기아, 차세대 모바일 로봇"
-     },
-     {
-      "value": "한국원자력환경공단",
-      "evidence": "한국원자력환경공단에 인도"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "‘모베드’ 양산 1호 제품"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "양산 1호 제품 인도 소식 외에 양산 공정과 부품 수급에 대한 상세 내용이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정을 유추할 수 있는 현장 정보가 부족하다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 1호기 인도 이후 후속 물량 양산 과정에서 특수 환경용 맞춤 부품 수급에 차질은 없을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "208b5d2512ac",
-   "title": "현대모비스, 아틀라스 관절 공급 이어 로봇 손 시장 공략...양산이 관건 - 서울이코노미뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KQmcyMzRrTWZ6SWVKclBCeHV5dU90YWItN3QzVUVEVkp6TXJYaDk3QV9QMmhfWHVGa1YxY2tYOVlqSU1KV0hiQmhEaVI2OTZ5TEJVYjhGejhpLXZraXZRVW9KWnVMVE9FckRlakdR?oc=5",
-   "source": "서울이코노미뉴스",
-   "published": "Thu, 03 Dec 2026 02:34:00 GMT",
-   "snippet": "현대모비스, 아틀라스 관절 공급 이어 로봇 손 시장 공략...양산이 관건 서울이코노미뉴스",
+   "id": "d77bdbcb1cc7",
+   "title": "온디바이스 AI 경쟁, 수출 성과로 번진다… 딥엑스 'DX-M1' 앞세워 200만불 수출의 탑 - 에이빙",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZN0paV1k3OFRzRWE0MHVGU3dmTUZNaU5UeEF2bEtsc0F5b1lmbGtURVR2WXlLT2ZnRk5fbkw2WVdwSUZFNmdzYmtIeEVpbldGdnItdDFJbEdjdjAxRXprbzhuTHc4UVV2b3JF0gFrQVVfeXFMUFk3SlpXWTc4VHNFYTQwdUZTd2ZNRk1pTlR4QXZsS2xzQXlvWWZsa1RFVHZZeUtPZmdGTl9uTDZZV3BJRkU2Z3Nia0h4RWluV0Z2ci10MUlsR2N2MDFFemtvOG5MdzhRVXZvckU?oc=5",
+   "source": "에이빙",
+   "published": "Fri, 04 Dec 2026 09:45:43 GMT",
+   "snippet": "온디바이스 AI 경쟁, 수출 성과로 번진다… 딥엑스 'DX-M1' 앞세워 200만불 수출의 탑 에이빙",
    "score": 8.0,
-   "why": "로봇 부품 공급과 양산 과제 다룸",
-   "category_hint": "로봇",
-   "summary": "현대모비스가 아틀라스 관절 공급에 이어 로봇 손 시장 공략에 나섰으나, 실제 양산 성공 여부가 주요 과제로 꼽힌다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대모비스",
-      "evidence": "현대모비스, 아틀라스 관절 공급 이어"
-     }
-    ],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 로봇 손 양산 난이도를 판단할 구체적인 공정이나 수치 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 양산 과정의 구체적인 병목 구간에 대한 설명이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "현대모비스가 로봇 손 시장에 진입할 때 자체 라인으로 조립할까, 아니면 외주 EMS에 물량을 맡길까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "설계 양산성",
-    "양산 단가"
-   ]
-  },
-  {
-   "id": "e42a91dc26fe",
-   "title": "모베이스전자, 현대차그룹 첫 CES 최고혁신상 로봇 '모베드'에 핵심 부품 공급 관심 - 마켓잉크",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIa0ZoazI5TjZsQlZhd1lqUmd5dDZUQzhzWkc0aDMwckpkWGZQX1RsNkNZRS1NLVFlMWlWdF9URmg1YlhtUlNtcmp6UnhpN1FMV3RfYS1KanhfdzlEQjJzZEJ3Vkd6UHlQYl9USFgyVQ?oc=5",
-   "source": "마켓잉크",
-   "published": "Thu, 03 Dec 2026 05:11:56 GMT",
-   "snippet": "모베이스전자, 현대차그룹 첫 CES 최고혁신상 로봇 '모베드'에 핵심 부품 공급 관심 마켓잉크",
-   "score": 8.0,
-   "why": "양산 로봇에 핵심 부품 공급",
-   "category_hint": "부품·공급망",
-   "summary": "모베이스전자가 현대차그룹의 CES 최고혁신상 수상 로봇 '모베드'에 핵심 부품을 공급하는 것으로 알려졌다. 이로 인해 해당 부품의 공급망과 향후 생산 연계성에 업계의 관심이 모이고 있다.",
-   "category": "부품·공급망",
-   "ai_lenses": [
-    "부품 수급"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "모베이스전자",
-      "evidence": "모베이스전자"
-     },
-     {
-      "value": "현대차그룹",
-      "evidence": "현대차그룹"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "핵심 부품 공급"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 수율에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문 제목 외에 공급이나 생산 병목을 유추할 수 있는 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "모베드 양산 물량이 늘어날 때 모베이스전자의 부품 납기 대응력은 충분할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급"
-   ]
-  },
-  {
-   "id": "b2b43045eab3",
-   "title": "현대모비스, 자동차 부품 기술 로봇에 접목…CES서 양산 수주 청사진 공개 - 한국면세뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KMXNDdEYyQUhWUVFyY1liaUttNE9JR3pMM1RidkoxTGpYV2x3eFR0S3FuTjNJQjdNb3pDMkE5U04xenR5dWNIVzB2TmZPQ0Y3OHFkOEVVcFVDdnlkOE1GVjNKZG8xRnNSQ1E?oc=5",
-   "source": "한국면세뉴스",
-   "published": "Thu, 03 Dec 2026 05:42:13 GMT",
-   "snippet": "현대모비스, 자동차 부품 기술 로봇에 접목…CES서 양산 수주 청사진 공개 한국면세뉴스",
-   "score": 8.0,
-   "why": "자동차 기술의 로봇 양산 수주 계획",
-   "category_hint": "로봇",
-   "summary": "현대모비스가 자동차 부품 기술을 로봇에 접목하여 CES에서 양산 수주 청사진을 공개할 예정입니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대모비스",
-      "evidence": "현대모비스, 자동차 부품 기술"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 수주 청사진 공개"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙이 언급되지 않았습니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정을 유추할 만한 상세 정보가 없습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "자동차 부품 생산 라인을 로봇 제조용으로 전환할 때 기존 공정과 설비를 어느 정도까지 공유할 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "수요·시장성"
-   ]
-  },
-  {
-   "id": "09064721265f",
-   "title": "현대차, 30년 만에 국내 신공장…GV90 양산에 로봇 투입 - MTN 머니투데이방송",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdzFkZ25XaVpGeHBwZlQtUUNtYUZ0LTFQVzNwdVhGTlJOWExLWGt4YXJBNVlYSGZIRGxjR3dZZXFPYzk3bXNUVDZlNVppSnNXNTFLN3B6dFZPY0dEdmww?oc=5",
-   "source": "MTN 머니투데이방송",
-   "published": "Thu, 03 Dec 2026 08:44:33 GMT",
-   "snippet": "현대차, 30년 만에 국내 신공장…GV90 양산에 로봇 투입 MTN 머니투데이방송",
-   "score": 7.0,
-   "why": "신공장 양산 라인 로봇 투입 사례",
-   "category_hint": "로봇",
-   "summary": "현대차가 30년 만에 국내 신공장을 설립하고 신차 GV90 양산 과정에 로봇을 투입할 예정이다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차, 30년 만에 국내 신공장"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "GV90 양산에 로봇 투입"
-    },
-    "numbers": [
-     {
-      "value": "30년",
-      "evidence": "30년 만에 국내 신공장"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 로봇 투입과 양산 계획 외에 구체적인 공정 난이도나 세부 스펙이 언급되지 않았다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "신공장 설립 및 로봇 투입에 따른 병목 구간을 유추할 만한 상세 정보가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "신공장에 투입되는 로봇들이 실제 GV90 차체 조립 공정에서 기존 인력 라인과 비교해 수율을 얼마나 안정적으로 뽑아낼 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "f7ff6ccec22a",
-   "title": "모빌린트, 국산 NPU로 온디바이스~AI 서버 추론 시장 공략 - e4ds news",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVZnhTRzllQVlZVjdrN3BkY1oxSUI5QTdPQ0RVOEpLeVpKVklJd2xQcngxVGZXUTBNdTd6OTZNdHBVT0VrSmpzT0hCV005aXpYalkzdlJB?oc=5",
-   "source": "e4ds news",
-   "published": "Wed, 02 Dec 2026 23:57:00 GMT",
-   "snippet": "모빌린트, 국산 NPU로 온디바이스~AI 서버 추론 시장 공략 e4ds news",
-   "score": 4.0,
-   "why": "국산 NPU 탑재 및 칩 출시 동향",
+   "why": "국산 NPU 양산 및 실물 탑재 성과",
    "category_hint": "엣지AI·칩",
-   "summary": "모빌린트가 국산 NPU를 활용해 온디바이스 AI부터 AI 서버 추론 시장까지 공략에 나선다. 자체 개발한 칩을 바탕으로 관련 시장에서 입지를 다질 계획이다.",
+   "summary": "딥엑스가 온디바이스 AI 칩인 'DX-M1'을 앞세워 200만 불 수출의 탑을 수상하며 글로벌 시장에서 성과를 거두고 있습니다. 이번 수출 성과는 엣지 AI 칩 분야의 양산 및 상용화 단계가 순조롭게 진행되고 있음을 보여줍니다.",
    "category": "엣지AI·칩",
    "ai_lenses": [
-    "양산 단가",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "모빌린트",
-      "evidence": "모빌린트, 국산 NPU로 온디바이스~AI 서버 추론 시장 공략"
-     }
-    ],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 NPU 양산 난이도나 공정 수율에 대한 구체적인 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "공급망이나 양산 단계의 구체적인 병목 요인이 언급되지 않았다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "이 NPU 칩을 실제 서버나 온디바이스 기기에 탑재할 때 파운드리 수율과 패키징 리드타임은 얼마나 걸릴까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "3b62810f2bb5",
-   "title": "김정관 장관, “피지컬 AI의 진짜 승부처는 데이터”…LG전자·스타트업과 6만 시간 로봇 학습 데이터 양산 - 인공지능신문",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIMkljQ2x1b25KV2I5SnZGckNqZW1rZndBXzNHNVlYRUc4OWJCOHM0VUw5MW82V2E0LXA1eWNPMWJYbU0yaVBTdUFqV1c5LW9PUzM5eFN5Ulc2bTFmRDZ0VXNtNmtMV28?oc=5",
-   "source": "인공지능신문",
-   "published": "Thu, 03 Dec 2026 01:35:38 GMT",
-   "snippet": "김정관 장관, “피지컬 AI의 진짜 승부처는 데이터”…LG전자·스타트업과 6만 시간 로봇 학습 데이터 양산 인공지능신문",
-   "score": 3.0,
-   "why": "데이터 구축 위주로 하드웨어와 멂",
-   "category_hint": "기타",
-   "summary": "산업부 장관이 LG전자 및 스타트업과 협력하여 6만 시간 분량의 로봇 학습 데이터를 양산하겠다고 밝혔다. 피지컬 AI 분야의 핵심인 고품질 데이터 확보에 주력하는 모습이다.",
-   "category": "로봇",
-   "ai_lenses": [
     "수요·시장성"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "LG전자",
-      "evidence": "LG전자·스타트업과 6만 시간 로봇 학습 데이터 양산"
+      "value": "딥엑스",
+      "evidence": "딥엑스 'DX-M1' 앞세워 200만불 수출의 탑"
      }
     ],
     "stage": {
-     "value": "양산",
-     "evidence": "6만 시간 로봇 학습 데이터 양산"
+     "value": "상용판매",
+     "evidence": "200만불 수출의 탑"
     },
     "numbers": [
      {
-      "value": "6만 시간",
-      "evidence": "6만 시간 로봇 학습 데이터 양산"
+      "value": "200만불",
+      "evidence": "200만불 수출의 탑"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "데이터 구축 관련 내용으로 하드웨어 양산 난이도를 판단하기 어렵다.",
+     "reason": "원문에 양산 과정이나 공정상의 난이도에 대한 구체적인 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상에 대한 단서가 없다.",
+     "reason": "원문에 생산 병목이나 공급망 이슈를 유추할 만한 근거가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "6만 시간 분량의 로봇 학습 데이터를 수집하고 정제하는 과정에서 어떤 검증 단계를 거치게 될까?",
+   "review_question": "해외 수출 물량이 늘어나는 만큼 칩 패키징과 테스트 공정에서 납기와 수율을 안정적으로 맞출 수 있을까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
   },
   {
-   "id": "194fe9b35396",
-   "title": "산업부·LG전자, 로봇 데이터팩토리 열었다…2030년까지 6만 시간 양산 - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnBrY2tTamJtdFc2WWRpTFpHQjlOQkxET2RCZ0lkSUpjeThfN2dYVHJWbjlTb2UzN1BrNmlWVFVNMFc0Z3ZlMm02RlpWWHZpZmg2NVA3UmJpaU9HTE5oMTZqN0lMVGY1bzRERmZ5a1lJa1FYeWRRU2RrVG16RThDdUxDaTQ?oc=5",
-   "source": "글로벌이코노믹",
-   "published": "Thu, 03 Dec 2026 01:27:16 GMT",
-   "snippet": "산업부·LG전자, 로봇 데이터팩토리 열었다…2030년까지 6만 시간 양산 글로벌이코노믹",
-   "score": 3.0,
-   "why": "데이터 팩토리 구축 및 학습 관련",
-   "category_hint": "기타",
-   "summary": "산업부와 LG전자가 로봇 데이터팩토리를 개소하여 2030년까지 로봇 양산을 추진한다. 현장의 제조 데이터 확보와 실증을 통해 양산 체계 구축을 지원한다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "LG전자",
-      "evidence": "산업부·LG전자, 로봇 데이터팩토리 열었다"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "2030년까지 6만 시간 양산"
-    },
-    "numbers": [
-     {
-      "value": "2030년까지 6만 시간",
-      "evidence": "2030년까지 6만 시간 양산"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 데이터팩토리 개소 및 양산 계획만 언급되어 있어 구체적인 제조 난이도를 판단하기 어렵다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정에 대한 구체적인 정보가 원문에 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "로봇 데이터팩토리에서 수집한 실증 데이터가 실제 외주 공장의 조립 라인 수율 안정화에 얼마나 빠르게 반영될 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "23fc94ed3175",
-   "title": "2030년까지 로봇 학습데이터 6만 시간 구축…산학연에 공개 - 한국방송뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RUQ3Y1NXTFdKX3RKWjNWWG9mTE42WmE1ZWYtaUt0UTBhNlNjSk1ZdElKQ3JWc3lpdXhBemtiRFVNTUhDeVN1QUtxNVlrRms1OHdNM0FsWFlGckxkZnc?oc=5",
-   "source": "한국방송뉴스",
-   "published": "Thu, 03 Dec 2026 06:19:55 GMT",
-   "snippet": "2030년까지 로봇 학습데이터 6만 시간 구축…산학연에 공개 한국방송뉴스",
-   "score": 2.0,
-   "why": "소프트웨어 학습 데이터 중심임",
-   "category_hint": "기타",
-   "summary": "정부가 2030년까지 로봇 학습데이터 6만 시간을 구축하여 산학연에 공개할 예정이다. 이를 통해 로봇 개발을 위한 데이터 확보가 한층 수월해질 전망이다.",
-   "category": "정책·인증",
+   "id": "a3f0b2a05e01",
+   "title": "국산 NPU 글로벌 상용화 가속… 수출 500% 성장 및 차세대 AI 시장 공략 - 올포칩",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QeTIyZkI0TlFPdHg2R3BHZ3ZNclRTR3huaVdEeG9uVVM4cUtkaElIWXgtX2JKYU8zSlhOT3pHQ3NRTkE0M3dVVTR6WE9md0hTTUxMMVlMc1JDOUdmYzBTcg?oc=5",
+   "source": "올포칩",
+   "published": "Fri, 04 Dec 2026 18:14:48 GMT",
+   "snippet": "국산 NPU 글로벌 상용화 가속… 수출 500% 성장 및 차세대 AI 시장 공략 올포칩",
+   "score": 7.0,
+   "why": "NPU 칩 글로벌 상용화와 물량 성장",
+   "category_hint": "엣지AI·칩",
+   "summary": "국산 NPU가 글로벌 상용화를 가속화하며 수출이 급증하고 차세대 AI 시장을 공략하고 있습니다. 구체적인 양산 수량이나 공정 관련 세부 정보는 확인되지 않습니다.",
+   "category": "엣지AI·칩",
    "ai_lenses": [],
    "extracted": {
-    "companies": [],
-    "stage": null,
+    "companies": [
+     {
+      "value": "올포칩",
+      "evidence": "시장 공략 올포칩"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "글로벌 상용화 가속"
+    },
     "numbers": [
      {
-      "value": "2030년까지",
-      "evidence": "2030년까지"
-     },
-     {
-      "value": "6만 시간",
-      "evidence": "6만 시간"
+      "value": "수출 500% 성장",
+      "evidence": "수출 500% 성장"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 로봇 양산 공정이나 제조 난이도에 대한 언급이 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 제조 및 공급망 병목 현상에 대한 근거가 없다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "정부가 구축하는 6만 시간 분량의 로봇 학습데이터가 실제 다양한 제조 현장의 조립·작업 공정에 얼마나 실효성이 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "65488dd9fb0f",
-   "title": "현대차그룹, '모베드' 로봇 양산 본궤도…부품사도 새 먹거리 - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wWUJUR0hldGdPRW96bG16R081YkJGenB4LUk5SnlyZ29OSTgxUkR5ZWJRYkpqXzNZRTZNMHUySmF2bFNqdDdWeGh6dXltWDB2Q0htSlFPc1Vrdw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "Fri, 04 Dec 2026 00:06:39 GMT",
-   "snippet": "현대차그룹, '모베드' 로봇 양산 본궤도…부품사도 새 먹거리 파이낸셜뉴스",
-   "score": 9.0,
-   "why": "로봇 양산 본궤도 및 부품사 협력",
-   "category_hint": "로봇",
-   "summary": "현대차그룹의 모베드 로봇이 양산 단계에 접어들며 관련 부품사들에게 새로운 사업 기회가 열리고 있다. 이번 양산 전환을 통해 구체적인 부품 공급과 생산 체계 구축이 본격화될 전망이다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차그룹",
-      "evidence": "현대차그룹"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "로봇 양산 본궤도"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 양산 과정에서의 기술적 난이도나 세부 공정에 대한 언급이 없다.",
+     "reason": "원문에 NPU 제조 공정이나 수율에 대한 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 현상을 유발할 만한 구체적인 공급망이나 생산 정보가 없다.",
+     "reason": "병목 공정을 유추할 수 있는 세부 수급 정보가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "모베드 양산에 필요한 구동 부품과 모듈을 제때 공급할 협력사는 어디로 정해졌을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "e7bf5c06fdc5",
-   "title": "머스크의 로봇 베팅: Optimus는 양산까지 얼마나 남았나? - PANews",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hdl9DWnFnN0RiRkNlZ2V5dnh0WEc1cFREV00tQ0wwSW1kNXJQWTFjWWFvRVlLMjdxWGlvc0RHQ1F5OEJHekY1NHlCUXpPV0QzZktKREp1UDdrZHpMWjYzaHczSzFtMzFkMF9Fc0FSaWlPbHJWT1NvSWxiYkl2Umc?oc=5",
-   "source": "PANews",
-   "published": "Fri, 04 Dec 2026 09:04:19 GMT",
-   "snippet": "머스크의 로봇 베팅: Optimus는 양산까지 얼마나 남았나? PANews",
-   "score": 7.0,
-   "why": "로봇 양산 가능성과 시점 분석",
-   "category_hint": "로봇",
-   "summary": "일론 머스크의 휴머노이드 로봇 옵티머스의 양산 가능성과 남은 과제를 다루는 기사입니다. 구체적인 양산 시점이나 생산 수량에 대한 원문 정보는 부족합니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "설계 양산성",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": {
-     "value": "양산",
-     "evidence": "Optimus는 양산까지 얼마나 남았나?"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "생산 병목을 유추할 만한 현장 데이터가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "옵티머스가 실제 양산 단계에 들어갔을 때 액추에이터와 핸드 부품의 수급과 조립 수율은 어떻게 잡을 계획일까?",
+   "review_question": "수출 500% 성장을 뒷받침할 팹리스 파운드리 팹(Fab) 캐파와 패키징 수율은 안정적으로 받쳐주고 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "설계 양산성",
-    "양산 단가",
     "수요·시장성"
    ]
   },
   {
-   "id": "aba1e8d953b6",
-   "title": "AI 데이터센터가 키운 MLCC 시장…삼성전기·삼화콘덴서 폭풍매수 - 핀포인트뉴스",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tTGcwdzR5SDk1NHo1REdGT2FuMnJTQ1pHbnBEZ2Nod2kzYVpqczFNTk1iS2R0bEJNYnI3a2R0QlpXUlFhOGRmdXgzVmZsRDJoSFFSS1FSaUhkSFpTRkJSak1yZDZSM2ljQ3MxVl9pZUZvaEnSAXdBVV95cUxQdnktTUJDWTRKSEdZRXZDUVhjRFhXZmR0clFYaENhRUhKZ1NRTUx5cC1VbXFmbFIwaEQ0ekVyZ19tSXdFbmNwUjRaYmJGdHRrZ1RMc3FBMEtieGVLS0dBQzBJaW5UaWxvd3l0dHVpeEIyMTN6N1hEcw?oc=5",
-   "source": "핀포인트뉴스",
-   "published": "Thu, 03 Dec 2026 03:46:31 GMT",
-   "snippet": "AI 데이터센터가 키운 MLCC 시장…삼성전기·삼화콘덴서 폭풍매수 핀포인트뉴스",
-   "score": 4.0,
-   "why": "부품 시장이나 주가 위주 기사",
-   "category_hint": "부품·공급망",
-   "summary": "AI 데이터센터 수요 증가로 MLCC 시장이 성장하면서 관련 기업들에 대한 매수세가 유입되고 있다. 삼성전기와 삼화콘덴서가 수혜주로 주목받고 있다.",
-   "category": "부품·공급망",
+   "id": "ac7e6b5f7810",
+   "title": "Top 10 Electronics Manufacturing Services (EMS) Companies for AI Servers, Telecom and Consumer Electronics in 2027 - TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNE0zclUtdzY0WU41T3IydU5nQS1Ud25NSEV4TGZ6TFVZSzkyUU4wQ2Q2YlVkYTlRRC1hWmFaQXZaeldjTmo4bUQ1cWhGWVZXdmg4eS1XSWNGQ2hwTGZZYS1naklfb0dDMzFpMzNTWW9WVS1jQ1M2c2ZENndqcURjc2w1TFhiMEJiQTVtVGJmRmZXTDFHUHMzcE1ZaTh3TVZuUDVZRU5heDNBOFVGUHh2YWpCWWM1Nll1TGFybDgxZEE5N2lpenRwcWVwaEZ1UFluazd6TktXYjRuRjlxVU1JMzZWSm96VHdfT2fSAfIBQVVfeXFMT0picmtEWG5CV3ByVE40LWFBY3lhc1ROMTFqa0xXZ3FOOXBYeDdhV1dzVUx0NDBMZ2ZHMWxFTThTdTZGeVlLVGhYeGxMc1ZIYk5uRm1yaU5rdGZUNFEyaXFaS2NXYzJnLTBtTFBMSUt2WVB1NHhfQlVuSUJfSl81Rm5KS3pkYmZZVnVnRkNrRndjN2MtODJOR1liVWdfSDlBaW9uYWh5a0FNUkp4V3BtTEZxV0I5RFVnRDBJMmtDYUVCQjFiQlNWZkprZXhYZnNleEhMOUg2d0dsUmw1M3ozLWtrNkZtU3RkM2ZhRFhlQTRCeUE?oc=5",
+   "source": "TelecomLead",
+   "published": "Fri, 04 Dec 2026 16:25:33 GMT",
+   "snippet": "Top 10 Electronics Manufacturing Services (EMS) Companies for AI Servers, Telecom and Consumer Electronics in 2027 TelecomLead",
+   "score": 7.0,
+   "why": "AI 서버 및 가전 EMS 기업 전망",
+   "category_hint": "외주생산·EMS",
+   "summary": "2027년 AI 서버와 통신 및 가전 분야의 주요 전자제조서비스(EMS) 기업 10곳을 다룬 내용입니다. 구체적인 양산 계획이나 수치 정보는 제시되지 않았습니다.",
+   "category": "외주생산·EMS",
    "ai_lenses": [
-    "부품 수급"
+    "외주 조립·납기"
    ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 난이도를 판단할 수 있는 구체적인 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 내용이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 순위에 오른 EMS 업체들에 AI 서버 물량을 맡길 때 기존 가전 조립 라인과 비교해 어떤 공정 능력을 먼저 확인해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "d9ca77060895",
+   "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'② 中 완성차 업체 본격 참전 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BUnVULXBWeFBRUS1VeTMwTHE3NGdfaUhRMnpkN3ZiUEJ6cHRla0FoaDJGQnBfM1NuZHZUM1lwVVF5eHlkV2JBUzdfYi1oZ2hzY0piZXNHTHpBRFlP?oc=5",
+   "source": "뉴스핌",
+   "published": "Thu, 03 Dec 2026 22:00:00 GMT",
+   "snippet": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'② 中 완성차 업체 본격 참전 뉴스핌",
+   "score": 3.0,
+   "why": "완성차 업체의 로봇 참전 시황 기사",
+   "category_hint": "로봇",
+   "summary": "테슬라의 휴머노이드 로봇 양산 가속화에 발맞추어 중국 완성차 업체들도 관련 시장에 본격적으로 참전하고 있습니다.",
+   "category": "로봇",
+   "ai_lenses": [],
    "extracted": {
     "companies": [
      {
-      "value": "삼성전기",
-      "evidence": "삼성전기·삼화콘덴서 폭풍매수"
-     },
-     {
-      "value": "삼화콘덴서",
-      "evidence": "삼성전기·삼화콘덴서 폭풍매수"
+      "value": "테슬라",
+      "evidence": "테슬라가 앞당긴"
      }
     ],
     "stage": null,
@@ -632,23 +224,68 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 제조 공정이나 양산 난이도에 대한 구체적인 언급이 없다.",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 현상에 대한 단서가 원문에 없다.",
+     "reason": "원문에 병목 현상을 유추할 만한 구체적인 공급망이나 제조 관련 정보가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "AI 데이터센터 향 MLCC 수요 급증에 맞춰 부품 리드타임과 공급 부족에 대응할 재고 계획이 확보되어 있을까?",
+   "review_question": "중국 완성차 업체들이 휴머노이드 로봇 시장에 뛰어들 때 기존 자동차 부품 공급망을 로봇 부품 생산으로 얼마나 전환할 수 있을까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급"
-   ]
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "14e02c265b7e",
+   "title": "Why Is Advanced Micro Devices (NASDAQ:AMD) Down 7% as the OpenAI Revenue Report Rattles AI Stocks? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHpueGpsVWlCVXJYUlF2YWlRVEVuam5xNjZVWS1tTjJ2bHhtc1J5WWF1MU92OVBSRU9sc1RheTRrMGxDTVhyMUJPWVoxakJNQjdfN1c0c1YyNmxTMHI4N1c1WjU1eXZza1FsamIwX0V6TllxaGhOQkkyX05ESnJQRnJMYmxsSTEwblp3WjhtX3E4bi1TWDRLZlVIOWlCU0dVQVZWaGtuUlF1cFdGckhyZUtZdVJma1VHRUtSRTBkeVNWT2o1NEMw?oc=5",
+   "source": "kalkine.ca",
+   "published": "Fri, 04 Dec 2026 19:23:00 GMT",
+   "snippet": "Why Is Advanced Micro Devices (NASDAQ:AMD) Down 7% as the OpenAI Revenue Report Rattles AI Stocks? kalkine.ca",
+   "score": 0.0,
+   "why": "주가 및 실적 루머 관련 시황 기사",
+   "category_hint": "기타",
+   "summary": "오픈AI의 매출 보고서 발표 여파로 AI 관련 주식들이 흔들리면서 AMD의 주가가 7% 하락했습니다. AI 시장의 변동성과 투자 심리 변화가 주가 하락의 배경으로 작용했습니다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Advanced Micro Devices",
+      "evidence": "Advanced Micro Devices"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "7%",
+      "evidence": "Down 7%"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 및 양산 공정에 대한 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목에 대한 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "오픈AI 매출 보고서가 AI 반도체 칩 제조사의 실제 수주 물량 감소로 이어질까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
   }
  ]
 }

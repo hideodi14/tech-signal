@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:57+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "aa315503731c",
+   "title": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다 - 이코노미트리뷴",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pc2ZwcE80dHRrY0xVN1NTYzVVeC1Mb0hlN0xPUi00Nng4RFRfTUpBS3Z0dEJYVkIyclN1b3ltN1UtbnFQSXAtN212R2pOS1lJMTMwY0hxY2lSQV9xQnZzVjBwdE56REpRMTU0RzkyUXltMkhzTUFV?oc=5",
+   "source": "이코노미트리뷴",
+   "published": "Fri, 04 Dec 2026 11:48:51 GMT",
+   "snippet": "[단독] 현대차그룹, 美 조지아주(州)에 휴머노이드 로봇 ‘수직계열화 생산 벨트’ 만든다 이코노미트리뷴",
+   "score": 9.0,
+   "why": "로봇 양산을 위한 생산 벨트 구축",
+   "category_hint": "로봇",
+   "summary": "현대차그룹이 미국 조지아주에 휴머노이드 로봇 생산을 위한 수직계열화 생산 벨트를 구축할 예정이다. 로봇 양산과 부품 공급망 구축에 있어 현지 생산 체계가 어떻게 자리 잡을지 주목된다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹, 美 조지아주(州)에 휴머노이드 로봇"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "수직계열화 생산 벨트’ 만든다"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "생산 벨트 구축 계획만 언급되었을 뿐 구체적인 양산 공정과 기술적 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "초기 생산 라인 구축 단계로 구체적인 병목 구간을 유추할 근거가 부족하다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "미국 조지아주에 수직계열화 생산 벨트를 만들 때 현지 부품 협력사 조달과 초기 조립 라인 안정화 중 어디에 더 리스크가 클까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "d77bdbcb1cc7",
+   "title": "온디바이스 AI 경쟁, 수출 성과로 번진다… 딥엑스 'DX-M1' 앞세워 200만불 수출의 탑 - 에이빙",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZN0paV1k3OFRzRWE0MHVGU3dmTUZNaU5UeEF2bEtsc0F5b1lmbGtURVR2WXlLT2ZnRk5fbkw2WVdwSUZFNmdzYmtIeEVpbldGdnItdDFJbEdjdjAxRXprbzhuTHc4UVV2b3JF0gFrQVVfeXFMUFk3SlpXWTc4VHNFYTQwdUZTd2ZNRk1pTlR4QXZsS2xzQXlvWWZsa1RFVHZZeUtPZmdGTl9uTDZZV3BJRkU2Z3Nia0h4RWluV0Z2ci10MUlsR2N2MDFFemtvOG5MdzhRVXZvckU?oc=5",
+   "source": "에이빙",
+   "published": "Fri, 04 Dec 2026 09:45:43 GMT",
+   "snippet": "온디바이스 AI 경쟁, 수출 성과로 번진다… 딥엑스 'DX-M1' 앞세워 200만불 수출의 탑 에이빙",
+   "score": 8.0,
+   "why": "국산 NPU 양산 및 실물 탑재 성과",
+   "category_hint": "엣지AI·칩",
+   "summary": "딥엑스가 온디바이스 AI 칩인 'DX-M1'을 앞세워 200만 불 수출의 탑을 수상하며 글로벌 시장에서 성과를 거두고 있습니다. 이번 수출 성과는 엣지 AI 칩 분야의 양산 및 상용화 단계가 순조롭게 진행되고 있음을 보여줍니다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [
+    "수요·시장성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "딥엑스",
+      "evidence": "딥엑스 'DX-M1' 앞세워 200만불 수출의 탑"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "200만불 수출의 탑"
+    },
+    "numbers": [
+     {
+      "value": "200만불",
+      "evidence": "200만불 수출의 탑"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정이나 공정상의 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목이나 공급망 이슈를 유추할 만한 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "해외 수출 물량이 늘어나는 만큼 칩 패키징과 테스트 공정에서 납기와 수율을 안정적으로 맞출 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "a3f0b2a05e01",
+   "title": "국산 NPU 글로벌 상용화 가속… 수출 500% 성장 및 차세대 AI 시장 공략 - 올포칩",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QeTIyZkI0TlFPdHg2R3BHZ3ZNclRTR3huaVdEeG9uVVM4cUtkaElIWXgtX2JKYU8zSlhOT3pHQ3NRTkE0M3dVVTR6WE9md0hTTUxMMVlMc1JDOUdmYzBTcg?oc=5",
+   "source": "올포칩",
+   "published": "Fri, 04 Dec 2026 18:14:48 GMT",
+   "snippet": "국산 NPU 글로벌 상용화 가속… 수출 500% 성장 및 차세대 AI 시장 공략 올포칩",
+   "score": 7.0,
+   "why": "NPU 칩 글로벌 상용화와 물량 성장",
+   "category_hint": "엣지AI·칩",
+   "summary": "국산 NPU가 글로벌 상용화를 가속화하며 수출이 급증하고 차세대 AI 시장을 공략하고 있습니다. 구체적인 양산 수량이나 공정 관련 세부 정보는 확인되지 않습니다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "올포칩",
+      "evidence": "시장 공략 올포칩"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "글로벌 상용화 가속"
+    },
+    "numbers": [
+     {
+      "value": "수출 500% 성장",
+      "evidence": "수출 500% 성장"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 NPU 제조 공정이나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 수 있는 세부 수급 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "수출 500% 성장을 뒷받침할 팹리스 파운드리 팹(Fab) 캐파와 패키징 수율은 안정적으로 받쳐주고 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "ac7e6b5f7810",
+   "title": "Top 10 Electronics Manufacturing Services (EMS) Companies for AI Servers, Telecom and Consumer Electronics in 2027 - TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNE0zclUtdzY0WU41T3IydU5nQS1Ud25NSEV4TGZ6TFVZSzkyUU4wQ2Q2YlVkYTlRRC1hWmFaQXZaeldjTmo4bUQ1cWhGWVZXdmg4eS1XSWNGQ2hwTGZZYS1naklfb0dDMzFpMzNTWW9WVS1jQ1M2c2ZENndqcURjc2w1TFhiMEJiQTVtVGJmRmZXTDFHUHMzcE1ZaTh3TVZuUDVZRU5heDNBOFVGUHh2YWpCWWM1Nll1TGFybDgxZEE5N2lpenRwcWVwaEZ1UFluazd6TktXYjRuRjlxVU1JMzZWSm96VHdfT2fSAfIBQVVfeXFMT0picmtEWG5CV3ByVE40LWFBY3lhc1ROMTFqa0xXZ3FOOXBYeDdhV1dzVUx0NDBMZ2ZHMWxFTThTdTZGeVlLVGhYeGxMc1ZIYk5uRm1yaU5rdGZUNFEyaXFaS2NXYzJnLTBtTFBMSUt2WVB1NHhfQlVuSUJfSl81Rm5KS3pkYmZZVnVnRkNrRndjN2MtODJOR1liVWdfSDlBaW9uYWh5a0FNUkp4V3BtTEZxV0I5RFVnRDBJMmtDYUVCQjFiQlNWZkprZXhYZnNleEhMOUg2d0dsUmw1M3ozLWtrNkZtU3RkM2ZhRFhlQTRCeUE?oc=5",
+   "source": "TelecomLead",
+   "published": "Fri, 04 Dec 2026 16:25:33 GMT",
+   "snippet": "Top 10 Electronics Manufacturing Services (EMS) Companies for AI Servers, Telecom and Consumer Electronics in 2027 TelecomLead",
+   "score": 7.0,
+   "why": "AI 서버 및 가전 EMS 기업 전망",
+   "category_hint": "외주생산·EMS",
+   "summary": "2027년 AI 서버와 통신 및 가전 분야의 주요 전자제조서비스(EMS) 기업 10곳을 다룬 내용입니다. 구체적인 양산 계획이나 수치 정보는 제시되지 않았습니다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 난이도를 판단할 수 있는 구체적인 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 내용이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 순위에 오른 EMS 업체들에 AI 서버 물량을 맡길 때 기존 가전 조립 라인과 비교해 어떤 공정 능력을 먼저 확인해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "d9ca77060895",
+   "title": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'② 中 완성차 업체 본격 참전 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BUnVULXBWeFBRUS1VeTMwTHE3NGdfaUhRMnpkN3ZiUEJ6cHRla0FoaDJGQnBfM1NuZHZUM1lwVVF5eHlkV2JBUzdfYi1oZ2hzY0piZXNHTHpBRFlP?oc=5",
+   "source": "뉴스핌",
+   "published": "Thu, 03 Dec 2026 22:00:00 GMT",
+   "snippet": "[GAM]테슬라가 앞당긴 '휴머노이드 로봇 전쟁'② 中 완성차 업체 본격 참전 뉴스핌",
+   "score": 3.0,
+   "why": "완성차 업체의 로봇 참전 시황 기사",
+   "category_hint": "로봇",
+   "summary": "테슬라의 휴머노이드 로봇 양산 가속화에 발맞추어 중국 완성차 업체들도 관련 시장에 본격적으로 참전하고 있습니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "테슬라",
+      "evidence": "테슬라가 앞당긴"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 구체적인 공급망이나 제조 관련 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "중국 완성차 업체들이 휴머노이드 로봇 시장에 뛰어들 때 기존 자동차 부품 공급망을 로봇 부품 생산으로 얼마나 전환할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "14e02c265b7e",
+   "title": "Why Is Advanced Micro Devices (NASDAQ:AMD) Down 7% as the OpenAI Revenue Report Rattles AI Stocks? - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHpueGpsVWlCVXJYUlF2YWlRVEVuam5xNjZVWS1tTjJ2bHhtc1J5WWF1MU92OVBSRU9sc1RheTRrMGxDTVhyMUJPWVoxakJNQjdfN1c0c1YyNmxTMHI4N1c1WjU1eXZza1FsamIwX0V6TllxaGhOQkkyX05ESnJQRnJMYmxsSTEwblp3WjhtX3E4bi1TWDRLZlVIOWlCU0dVQVZWaGtuUlF1cFdGckhyZUtZdVJma1VHRUtSRTBkeVNWT2o1NEMw?oc=5",
+   "source": "kalkine.ca",
+   "published": "Fri, 04 Dec 2026 19:23:00 GMT",
+   "snippet": "Why Is Advanced Micro Devices (NASDAQ:AMD) Down 7% as the OpenAI Revenue Report Rattles AI Stocks? kalkine.ca",
+   "score": 0.0,
+   "why": "주가 및 실적 루머 관련 시황 기사",
+   "category_hint": "기타",
+   "summary": "오픈AI의 매출 보고서 발표 여파로 AI 관련 주식들이 흔들리면서 AMD의 주가가 7% 하락했습니다. AI 시장의 변동성과 투자 심리 변화가 주가 하락의 배경으로 작용했습니다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Advanced Micro Devices",
+      "evidence": "Advanced Micro Devices"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "7%",
+      "evidence": "Down 7%"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 및 양산 공정에 대한 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목에 대한 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "오픈AI 매출 보고서가 AI 반도체 칩 제조사의 실제 수주 물량 감소로 이어질까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
