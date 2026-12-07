@@ -1,23 +1,23 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T11:28+09:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T11:43+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "a52ef6c8d854",
+   "id": "6519f6e4de0f",
    "title": "현대모비스, 로봇 부품 양산 채비···본업 개선에 주가 반등 기대 - 뉴스웨이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5TzY4aXNhY0Y4dkhXam95WUNFN3NsUmVuOVExb1pteDdKVGV6bUs4cEFSQnRuS3Q3X1IzMjhmcTZZZnJmU1ZxaUV3UlMwYlQ0VHRTU1dNbkJtS0VwVnhPb1pjRTNKa0cy?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMYlJFV1JOX19qeFJ1UklyV0liOXpTUHBfbnZ3RXpqNWRuYjZ2VWdPaWNiRW01MXQ2R0pYTUVhNnEtMEdlcmgyMkxtdTMyWk9sMHEtOTF3WFFOdER2UEJSM0MyYjdaVFprOVE?oc=5",
    "source": "뉴스웨이",
    "published": "Sat, 05 Dec 2026 21:54:42 GMT",
    "snippet": "현대모비스, 로봇 부품 양산 채비···본업 개선에 주가 반등 기대 뉴스웨이",
    "score": 8.0,
-   "why": "로봇 부품 양산 채비 및 공급망 관련",
+   "why": "로봇 부품 양산 관련 소식",
    "category_hint": "로봇",
-   "summary": "현대모비스가 로봇 부품 양산을 위한 준비에 나서며 주가 반등에 대한 기대감이 커지고 있습니다. 본업의 실적 개선과 함께 신사업으로 로봇 부품 영역 확장을 추진하고 있습니다.",
+   "summary": "현대모비스가 로봇 부품 양산 채비를 갖추며 본업 실적 개선과 함께 주가 반등의 기대를 모으고 있다.",
    "category": "로봇",
    "ai_lenses": [
     "부품 수급",
-    "설계 양산성"
+    "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
@@ -35,34 +35,82 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "reason": "원문에 부품의 종류나 구체적인 양산 공정에 대한 상세 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 만한 생산 관련 상세 내용이 없다.",
+     "reason": "공급망이나 양산 단계에서의 구체적인 병목 요인을 파악할 근거가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "현대모비스가 기존 자동차 부품 라인에서 로봇 부품을 함께 만들 때 전용 설비 투자가 얼마나 필요할까?",
+   "review_question": "현대모비스가 기존 자동차 부품 라인에서 로봇 부품으로 전환할 때 어떤 공정 라인과 설비 투자가 먼저 필요할까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
   },
   {
-   "id": "059a0b7405c8",
-   "title": "Countries again delay decision on global fee for shipping emissions - Manistee News Advocate",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblRrOG5wMG5sQmkyaWFiSnJBNmdVU1hNYkktdjNBZXZUdm54R09ZNk12enJwOFBocDFIb1ZOM2RaX1ZkeFpLY1BtaVF4SUhJdDBNNFM5eWJNWGhwUHVEYVJpYndjNTVSZlIyNm94ZDNGNVdZRDB5UjRBOWpRalp0LUFPUk1KaUh1TE5ZOWlNRzZHT1ozRUI4Qmlta01kUFdJbVV0VjBJMUdCajQ?oc=5",
-   "source": "Manistee News Advocate",
-   "published": "Fri, 04 Dec 2026 15:31:36 GMT",
-   "snippet": "Countries again delay decision on global fee for shipping emissions Manistee News Advocate",
-   "score": 0.0,
-   "why": "하드웨어 양산과 무관함",
-   "category_hint": "기타",
-   "summary": "국가들이 해운 배출가스 글로벌 수수료 부과 결정을 다시 연기했습니다.",
-   "category": "기타",
+   "id": "f3ec999f5323",
+   "title": "AI가 바꾸는 전자부품 조달시장…59% 도입 - 에너지안전신문",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UdmtYN1ZCeWkwX3hwYWVQY2Znb2RLeGpxTlNaZUhfalpjTmh6RmhETzVGTHY0RUpGY3dqS0YzcnpLanZmVDdIdDJpTUZzS1hXS3ROdktLckV2MW9UVW1SRGtYMDU?oc=5",
+   "source": "에너지안전신문",
+   "published": "Mon, 07 Dec 2026 00:57:43 GMT",
+   "snippet": "AI가 바꾸는 전자부품 조달시장…59% 도입 에너지안전신문",
+   "score": 3.0,
+   "why": "AI 도입 소프트웨어 기사임",
+   "category_hint": "부품·공급망",
+   "summary": "인공지능 기술이 전자부품 조달 시장에 도입되면서 관련 업계의 변화가 나타나고 있습니다. 조사에 따르면 상당수 비율의 기업이 이를 도입해 활용하고 있습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "59%",
+      "evidence": "59% 도입"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 공정의 난이도나 세부 양산 과정에 대한 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 구체적인 근거가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "실제 전자부품 조달에 AI를 도입했을 때 리드타임이나 부품 수급 안정성에 얼마나 실질적인 효과가 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
+  },
+  {
+   "id": "46e350bac158",
+   "title": "[르포] 로봇이 일상 스며든 中선전…공원에선 드론 배달 - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBha3ZINk9ZZ3NfVUg3aHdJeUVEOU5tOTZKOHN4eEg2Sml3dnNOTUNlaEtmZHRTS0VjRHJrbHVQR0VrY0lmMndadUJaR2Ewb0JlUUZzSURkRkRFYTh6Q1ltNNIBYEFVX3lxTFBha3ZINk9ZZ3NfVUg3aHdJeUVEOU5tOTZKOHN4eEg2Sml3dnNOTUNlaEtmZHRTS0VjRHJrbHVQR0VrY0lmMndadUJaR2Ewb0JlUUZzSURkRkRFYTh6Q1ltNA?oc=5",
+   "source": "연합뉴스",
+   "published": "Sun, 06 Dec 2026 02:15:06 GMT",
+   "snippet": "[르포] 로봇이 일상 스며든 中선전…공원에선 드론 배달 연합뉴스",
+   "score": 2.0,
+   "why": "단순 현장 르포성 기사임",
+   "category_hint": "로봇",
+   "summary": "중국 선전 지역에서 로봇과 드론 배달 등 일상 속 로봇 기술 도입이 활발하게 이뤄지고 있습니다. 현지 공원 등에서 로봇과 드론이 실제로 서비스에 활용되는 모습이 확인되었습니다.",
+   "category": "로봇",
    "ai_lenses": [],
    "extracted": {
     "companies": [],
@@ -72,55 +120,18 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 제조 및 양산 관련 내용이 없습니다.",
+     "reason": "원문에 로봇이나 드론의 구체적인 제조 공정이나 양산 관련 정보가 언급되지 않았습니다.",
      "confidence": "높음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 근거가 없습니다.",
+     "reason": "병목 현상을 유추할 수 있는 구체적인 운영 데이터나 공급망 언급이 없습니다.",
      "confidence": "높음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "해운 규제 지연이 선박 장비나 관련 제조 공급망에 어떤 영향을 미칠까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "856804765556",
-   "title": "Hormuz disruption to delay Qatar's North Field expansion, says minister - Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZTg2eGhnRVRwbllsNGczNkhCN2hOQ1MzMEdkYlk5WERVRng3UFNBNGktbFJNaWQzVlVjYlFQTFo4UkZhcnV0bExXYzZUNmJVU2N0bWpzWWMyaWN4YTJ3MmhXQks0UV9rb3lqUjc3U3lCV01HZWNJQkYtbWZXMHhKYldWNHppd0VGSDBsNUVpcFZQWkdhTDZMYTNEQk0wOG9wS0JHeXd5QUxSWUkxXzh1MHFKRGJnN3Y0elZuZHRaSXVPSW5FTERUaE9sS0NRQUZm0gHWAUFVX3lxTE9YQkpsUFRtRWU3cm9rdXItbWVhS1pvTC1va1B2MUdncDkwTU5aNkxtMnJKV1c3ODNLR3B3N1JwX3g2dDNFT21LYTRhRERIcG9MaHkwVFVnWUN5MVgtNTh2Q0lxdGthNmw0YjJYQ0J1Y1VvZUVIV2pyajRlUlB3Z0RDallVa3V5YWpVdk5IRDJBRGtXWUh3WXNsZEZYaTRiYnFXU2tTdjJsTkd3OVRwMERYcy1McXlIeG5JdFlMaUY1ZzJna2FqMEo4Tm0zNHJiXzZNSTFZeFE?oc=5",
-   "source": "Business Standard",
-   "published": "Sat, 05 Dec 2026 11:31:44 GMT",
-   "snippet": "Hormuz disruption to delay Qatar's North Field expansion, says minister Business Standard",
-   "score": 0.0,
-   "why": "AI 하드웨어와 무관함",
-   "category_hint": "기타",
-   "summary": "호르무즈 해협의 차질로 인해 카타르의 노스필드 확장 사업이 지연될 것이라고 장관이 밝혔습니다. 지정학적 리스크가 대규모 에너지 인프라 프로젝트의 일정에 차질을 빚고 있습니다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 및 양산 공정에 대한 구체적인 언급이 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 현상을 유발하는 구체적인 공정이나 공급망 문제가 기재되어 있지 않다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "호르무즈 해협 물류 차질이 실제 장비 반입과 프로젝트 일정에 어느 정도 타격을 줄까?",
+   "review_question": "중국 선전의 드론 배달 및 로봇 서비스 현장이 국내 도입될 때 가장 먼저 부딪힐 규제나 인증 장벽은 무엇일까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
