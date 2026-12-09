@@ -1,62 +1,20 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T16:10+09:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T14:56+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "3b8c0cc55ba1",
-   "title": "전기차 이어 로봇도 중국이 양산 주도권···현대차 추격전 시작 - 뉴스웨이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13TG5wWDVOQlQ1N3dQMGJoUElrWFFySHE5UzRhLVhkeDV4a0xYWVI4MmNNcDVoOHZYcTgzTlNtYlpRSHZsYmtURXVpOHZ6b1J5M0NXTUdqcTFtUTRiX3RyT1Q3Qk9MNW8yVlE?oc=5",
-   "source": "뉴스웨이",
-   "published": "Mon, 07 Dec 2026 07:40:47 GMT",
-   "snippet": "전기차 이어 로봇도 중국이 양산 주도권···현대차 추격전 시작 뉴스웨이",
-   "score": 5.0,
-   "why": "로봇 양산 경쟁과 공급망 관점",
-   "category_hint": "로봇",
-   "summary": "중국이 로봇 양산 주도권을 쥐고 있는 가운데, 현대차가 추격전에 나서고 있다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차 추격전 시작"
-     }
-    ],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정과 관련된 수치나 설명이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 수 있는 정보가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "중국 로봇과의 가격 경쟁력과 양산 속도를 따라잡으려면 우리 부품 공급망을 어떻게 재편해야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "96b89c82bd99",
-   "title": "[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록 - 매일경제 마켓",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lN2R6WkhZZHRaRV85Vmp5QU9sLV9MQVNnZDYxQ1FqYmZ6MFJXdlFraVRaZ2RwQzltVFFlNjVlcGJpUk54WFRCb0FGcjBSM3F1dFE?oc=5",
-   "source": "매일경제 마켓",
-   "published": "Tue, 08 Dec 2026 00:51:46 GMT",
-   "snippet": "[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록 매일경제 마켓",
-   "score": 3.0,
-   "why": "주가 상승 기사이나 양산 가속화 언급 있음",
-   "category_hint": "로봇",
-   "summary": "에스피지가 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감으로 주가 상승세를 보이고 있다. 관련 주가 상승률은 35.05%를 기록했다.",
-   "category": "로봇",
+   "id": "326fcfefd441",
+   "title": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYTDU1QzdDNGFIclVMWk1uRW5iWlpwZldiVE5rQmNYMEZSREJpWmo1V3prclJrb19QeEtaYkozdVNJQ1ZuMnZxSG9vMXYtdnNBZWI4QTJOdE5wZw?oc=5",
+   "source": "한국경제",
+   "published": "Wed, 09 Dec 2026 05:05:41 GMT",
+   "snippet": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 한국경제",
+   "score": 9.0,
+   "why": "로봇 감속기 양산라인 국내 구축",
+   "category_hint": "부품·공급망",
+   "summary": "자동차 기어 전문 기업 네오오토가 국내 최대 규모의 로봇 감속기 양산라인을 구축하고 본격적인 투자에 나섰다. 로봇 핵심 부품의 국내 공급망 확보에 긍정적인 영향을 미칠 것으로 예상된다.",
+   "category": "부품·공급망",
    "ai_lenses": [
     "부품 수급",
     "외주 조립·납기"
@@ -64,52 +22,139 @@
    "extracted": {
     "companies": [
      {
-      "value": "에스피지",
-      "evidence": "에스피지, 로봇용 정밀감속기 및 액추에이터 양산"
+      "value": "네오오토",
+      "evidence": "네오오토, 국내 최대 로봇 감속기 양산라인 구축"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "양산 가속화 기대감"
+     "evidence": "양산라인 구축"
     },
-    "numbers": [
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "대규모 감속기 양산라인을 새로 구축하는 단계로 초기 수율 안정화와 품질 확보가 관건이다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "초기 양산 라인 수율 안정화 및 정밀 가공 품질 확보",
+     "reason": "고정밀 로봇 감속기는 가공 및 조립 오차에 민감하여 양산 초기 불량률을 잡는 것이 핵심 병목이다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "네오오토가 자동차 기어 가공 노하우를 로봇 감속기로 전환할 때 초기 가공 수율과 정밀도를 얼마나 빠르게 잡을 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "4f427da66efc",
+   "title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
+   "source": "한국경제",
+   "published": "Tue, 08 Dec 2026 09:03:48 GMT",
+   "snippet": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 한국경제",
+   "score": 7.0,
+   "why": "로봇 협력사 쟁탈전과 부품 수급",
+   "category_hint": "부품·공급망",
+   "summary": "삼성의 휴머노이드 로봇 개발 참여로 인해 관련 로봇 협력사를 확보하기 위한 경쟁이 치열해지고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
      {
-      "value": "35.05%",
-      "evidence": "상승률 35.05% 기록"
+      "value": "삼성",
+      "evidence": "삼성 휴머노이드 참전에"
      }
-    ]
+    ],
+    "stage": null,
+    "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 정밀감속기 및 액추에이터 양산 과정에서의 구체적인 기술적 난이도나 공정 정보가 없다.",
+     "reason": "구체적인 생산 공정이나 부품 스펙에 대한 언급이 없어 양산 난이도를 판단하기 어렵다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "생산 병목 현상이나 부품 수급 관련 구체적인 내용이 기재되어 있지 않다.",
+     "reason": "협력사 쟁탈전 기사 제목 외에 구체적인 공급망 제약 요인이 제시되지 않았다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "에스피지가 정밀감속기 양산을 가속화할 때 자체 공정 수율과 외주 부품 공급망은 안정적으로 받쳐주고 있을까?",
+   "review_question": "삼성의 휴머노이드 부품 물량을 소화할 만한 국내 협력사들의 캐파와 전용 라인 확보가 실제로 가능한가?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
   },
   {
-   "id": "87da0c02a640",
-   "title": "수술보조로봇 ‘SARAM-H’ 지역 수술실 환경 개선할까 - 부산일보",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54MVRlTGRkbXA2VGkzMjBuNnZmbjhNdlcwQW13X1Q5NW04TFJVV2FfdEI3Yk9uNjdvR0l4XzNOMzNQNDFtejhpbFg2SXRqOGw2aFlLWlQ1cG5iZmpDSzhGM0JUQ3FUUlptb1FFSU04WUlTUDV1?oc=5",
-   "source": "부산일보",
-   "published": "Mon, 07 Dec 2026 08:31:38 GMT",
-   "snippet": "수술보조로봇 ‘SARAM-H’ 지역 수술실 환경 개선할까 부산일보",
-   "score": 2.0,
-   "why": "로봇 도입 기사로 양산 정보 부족",
+   "id": "d294bb4af56a",
+   "title": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 - IT조선",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43M0U4MURDYUlTR0dzWXhJYXU1RUtYU1dFTVByZTlzSXVPUmk1ckVBdUk1cXk3XzlmS01uY2E2WWE2TGx6RnBPS0I4eXQwQWVQaWg4VjFmRlpBdWlEWXI1WDhkcjJMdGtLRklma2gzekPSAXRBVV95cUxORElfQ1phdUREX0NaQVEzYmhZTklEWThoQUhwWUNHa1ZKZGo0SWsyN2luZWkxZUhuRGRTbTBqeEZIcjlQVy1FTG5Yal9aUG81TTZKWXJHM2tCOFRVWEZ3S0FmeWg2Yi1Uejh3eWs0V3hhZXhfUQ?oc=5",
+   "source": "IT조선",
+   "published": "Wed, 09 Dec 2026 05:27:45 GMT",
+   "snippet": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 IT조선",
+   "score": 6.0,
+   "why": "로봇 양산 경쟁과 제조 경쟁력 이슈",
    "category_hint": "로봇",
-   "summary": "부산일보 기사에 따르면 지역 수술실 환경 개선을 위한 수술보조로봇 'SARAM-H'가 소개되었습니다.",
+   "summary": "중국이 전기차에 이어 로봇 양산 주도권까지 잡으면서 현대차그룹의 제조 경쟁력 확보에 비상이 걸렸습니다.",
    "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹, 제조 경쟁력 확보 비상"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정과 설계 스펙이 언급되지 않아 판단할 수 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 상세 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "중국산 로봇 부품과 양산 공정에 대응해 우리 라인은 어떤 부품 조달과 외주 전략을 수정해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "d1e57a8bbcf7",
+   "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV9sVjg3d2MzYjRaTFhVMzVPVTBJcnJtX3JVNkM1NGF3NWh4SDgzUmROUDhBb01ObmZtblpUVjdSSExhN2pSamdnTm12TFVxV1I4NE9CV0I2eTVPMEdmN2xjUnJCV0VuNlc1VG8zNDJrV3J5YVlselh6aHZFN1pabEtB?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "Tue, 08 Dec 2026 21:35:00 GMT",
+   "snippet": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” 글로벌이코노믹",
+   "score": 4.0,
+   "why": "중국 반도체 생태계 관련 거시 기사",
+   "category_hint": "엣지AI·칩",
+   "summary": "휴머노이드 로봇 시장의 성장이 중국의 AI 및 제어 반도체 생태계 확장의 중요한 돌파구가 되고 있다는 분석이다.",
+   "category": "엣지AI·칩",
    "ai_lenses": [],
    "extracted": {
     "companies": [],
@@ -119,63 +164,70 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 양산 난이도를 판단할 수 있는 구체적인 내용이 없다.",
+     "reason": "원문에 제조 난이도나 수량에 대한 구체적인 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 수 있는 정보가 없다.",
+     "reason": "원문에 생산 병목 현상에 대한 근거가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "이 의료용 로봇을 실제 병원 수술실에 보급하려면 어떤 인증과 양산 체계를 거쳐야 할까?",
+   "review_question": "중국산 AI·제어 반도체가 실제 휴머노이드 로봇 양산 라인에 적용될 때 수율과 성능 안정성이 확보될 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
   },
   {
-   "id": "2a67f93897b9",
-   "title": "Anything AI App Builder Shutdown: 3 Dates to Know - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEFSVTdDaGQwWUdMLW5ISWJoUk4zVzBGSFRiX0ZSN1FDdUhzSDhoaWNzRHk4My1ZQzdHQlJ3MzB5LU9raFJYZ3dxRGMxU2dPRTZnOElsQUpKRUVtMXJIc2JBenROdDhEMW5JWjdpMld6aVhqWVhrQ2hlSXJkZWM1N19zWTFwSEc5VkI3YU5FWlNEMWhZamxNQg?oc=5",
-   "source": "shattered.io",
-   "published": "Mon, 07 Dec 2026 07:19:24 GMT",
-   "snippet": "Anything AI App Builder Shutdown: 3 Dates to Know shattered.io",
+   "id": "5281c4c4f0b8",
+   "title": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement - CNET",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXhBQUpHcHV6YnAtMHZvVm1RSjM3X0Zlc2Y4ZW1HZlN5U21HNkM0UDNUdFd6ZTF5Q1I3Vy1WTjB5cFZLdlJ6TGNWcTNMSzZPaC1GNXdYRUp2cllqQ0c4NFIyck9LUnMzU3p2MnNiZzZyTkNhSE9TUHg5WGpQU0owMHVFa3J4eFJmT2pMXzN5TVFQNnZjQ1hOUnBOUnQ?oc=5",
+   "source": "CNET",
+   "published": "Mon, 07 Dec 2026 19:36:00 GMT",
+   "snippet": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement CNET",
    "score": 0.0,
-   "why": "소프트웨어 서비스 종료 기사",
+   "why": "소비자 집단소송 보상금 신청 기사",
    "category_hint": "기타",
-   "summary": "Anything AI App Builder가 서비스를 종료하며 알아야 할 3가지 날짜가 공개되었습니다. 정확한 세부 내용과 사유는 원문에서 제공되지 않습니다.",
+   "summary": "애플의 아이폰 관련 집단소송 합의금 청구 마감일이 12월 21일로 임박했다. 대상자는 해당일까지 보상 청구를 완료해야 한다.",
    "category": "기타",
    "ai_lenses": [],
    "extracted": {
-    "companies": [],
+    "companies": [
+     {
+      "value": "Apple",
+      "evidence": "Apple’s $250M iPhone Settlement"
+     }
+    ],
     "stage": null,
     "numbers": [
      {
-      "value": "3",
-      "evidence": "3 Dates to Know"
+      "value": "$250M",
+      "evidence": "Apple’s $250M iPhone Settlement"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 하드웨어 제조나 양산 관련 언급이 없다.",
+     "reason": "원문에 양산 공정과 관련된 내용이 없다.",
      "confidence": "높음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 현상을 유추할 만한 실무 정보가 없다.",
+     "reason": "원문에 병목 현상을 유추할 정보가 없다.",
      "confidence": "높음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "소프트웨어 서비스 종료 공지인데 제조 운영 관점에서 어떤 점을 확인해야 할까?",
+   "review_question": "이번 합의금 지급 규모가 향후 부품 공급망이나 원가 절감 계획에 어떤 영향을 줄까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "불량·수율"
+   ]
   }
  ]
 }

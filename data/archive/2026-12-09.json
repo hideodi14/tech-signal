@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T14:56+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "326fcfefd441",
+   "title": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYTDU1QzdDNGFIclVMWk1uRW5iWlpwZldiVE5rQmNYMEZSREJpWmo1V3prclJrb19QeEtaYkozdVNJQ1ZuMnZxSG9vMXYtdnNBZWI4QTJOdE5wZw?oc=5",
+   "source": "한국경제",
+   "published": "Wed, 09 Dec 2026 05:05:41 GMT",
+   "snippet": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 한국경제",
+   "score": 9.0,
+   "why": "로봇 감속기 양산라인 국내 구축",
+   "category_hint": "부품·공급망",
+   "summary": "자동차 기어 전문 기업 네오오토가 국내 최대 규모의 로봇 감속기 양산라인을 구축하고 본격적인 투자에 나섰다. 로봇 핵심 부품의 국내 공급망 확보에 긍정적인 영향을 미칠 것으로 예상된다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "네오오토",
+      "evidence": "네오오토, 국내 최대 로봇 감속기 양산라인 구축"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산라인 구축"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "대규모 감속기 양산라인을 새로 구축하는 단계로 초기 수율 안정화와 품질 확보가 관건이다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "초기 양산 라인 수율 안정화 및 정밀 가공 품질 확보",
+     "reason": "고정밀 로봇 감속기는 가공 및 조립 오차에 민감하여 양산 초기 불량률을 잡는 것이 핵심 병목이다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "네오오토가 자동차 기어 가공 노하우를 로봇 감속기로 전환할 때 초기 가공 수율과 정밀도를 얼마나 빠르게 잡을 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "4f427da66efc",
+   "title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
+   "source": "한국경제",
+   "published": "Tue, 08 Dec 2026 09:03:48 GMT",
+   "snippet": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 한국경제",
+   "score": 7.0,
+   "why": "로봇 협력사 쟁탈전과 부품 수급",
+   "category_hint": "부품·공급망",
+   "summary": "삼성의 휴머노이드 로봇 개발 참여로 인해 관련 로봇 협력사를 확보하기 위한 경쟁이 치열해지고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성",
+      "evidence": "삼성 휴머노이드 참전에"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "구체적인 생산 공정이나 부품 스펙에 대한 언급이 없어 양산 난이도를 판단하기 어렵다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "협력사 쟁탈전 기사 제목 외에 구체적인 공급망 제약 요인이 제시되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "삼성의 휴머노이드 부품 물량을 소화할 만한 국내 협력사들의 캐파와 전용 라인 확보가 실제로 가능한가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "d294bb4af56a",
+   "title": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 - IT조선",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43M0U4MURDYUlTR0dzWXhJYXU1RUtYU1dFTVByZTlzSXVPUmk1ckVBdUk1cXk3XzlmS01uY2E2WWE2TGx6RnBPS0I4eXQwQWVQaWg4VjFmRlpBdWlEWXI1WDhkcjJMdGtLRklma2gzekPSAXRBVV95cUxORElfQ1phdUREX0NaQVEzYmhZTklEWThoQUhwWUNHa1ZKZGo0SWsyN2luZWkxZUhuRGRTbTBqeEZIcjlQVy1FTG5Yal9aUG81TTZKWXJHM2tCOFRVWEZ3S0FmeWg2Yi1Uejh3eWs0V3hhZXhfUQ?oc=5",
+   "source": "IT조선",
+   "published": "Wed, 09 Dec 2026 05:27:45 GMT",
+   "snippet": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 IT조선",
+   "score": 6.0,
+   "why": "로봇 양산 경쟁과 제조 경쟁력 이슈",
+   "category_hint": "로봇",
+   "summary": "중국이 전기차에 이어 로봇 양산 주도권까지 잡으면서 현대차그룹의 제조 경쟁력 확보에 비상이 걸렸습니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹, 제조 경쟁력 확보 비상"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정과 설계 스펙이 언급되지 않아 판단할 수 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 상세 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "중국산 로봇 부품과 양산 공정에 대응해 우리 라인은 어떤 부품 조달과 외주 전략을 수정해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "d1e57a8bbcf7",
+   "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” - 글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV9sVjg3d2MzYjRaTFhVMzVPVTBJcnJtX3JVNkM1NGF3NWh4SDgzUmROUDhBb01ObmZtblpUVjdSSExhN2pSamdnTm12TFVxV1I4NE9CV0I2eTVPMEdmN2xjUnJCV0VuNlc1VG8zNDJrV3J5YVlselh6aHZFN1pabEtB?oc=5",
+   "source": "글로벌이코노믹",
+   "published": "Tue, 08 Dec 2026 21:35:00 GMT",
+   "snippet": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” 글로벌이코노믹",
+   "score": 4.0,
+   "why": "중국 반도체 생태계 관련 거시 기사",
+   "category_hint": "엣지AI·칩",
+   "summary": "휴머노이드 로봇 시장의 성장이 중국의 AI 및 제어 반도체 생태계 확장의 중요한 돌파구가 되고 있다는 분석이다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 난이도나 수량에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목 현상에 대한 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "중국산 AI·제어 반도체가 실제 휴머노이드 로봇 양산 라인에 적용될 때 수율과 성능 안정성이 확보될 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "5281c4c4f0b8",
+   "title": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement - CNET",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXhBQUpHcHV6YnAtMHZvVm1RSjM3X0Zlc2Y4ZW1HZlN5U21HNkM0UDNUdFd6ZTF5Q1I3Vy1WTjB5cFZLdlJ6TGNWcTNMSzZPaC1GNXdYRUp2cllqQ0c4NFIyck9LUnMzU3p2MnNiZzZyTkNhSE9TUHg5WGpQU0owMHVFa3J4eFJmT2pMXzN5TVFQNnZjQ1hOUnBOUnQ?oc=5",
+   "source": "CNET",
+   "published": "Mon, 07 Dec 2026 19:36:00 GMT",
+   "snippet": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement CNET",
+   "score": 0.0,
+   "why": "소비자 집단소송 보상금 신청 기사",
+   "category_hint": "기타",
+   "summary": "애플의 아이폰 관련 집단소송 합의금 청구 마감일이 12월 21일로 임박했다. 대상자는 해당일까지 보상 청구를 완료해야 한다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Apple",
+      "evidence": "Apple’s $250M iPhone Settlement"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "$250M",
+      "evidence": "Apple’s $250M iPhone Settlement"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 공정과 관련된 내용이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이번 합의금 지급 규모가 향후 부품 공급망이나 원가 절감 계획에 어떤 영향을 줄까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "불량·수율"
+   ]
+  }
+ ]
+}
