@@ -1,20 +1,20 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T14:56+09:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T18:49+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "326fcfefd441",
-   "title": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYTDU1QzdDNGFIclVMWk1uRW5iWlpwZldiVE5rQmNYMEZSREJpWmo1V3prclJrb19QeEtaYkozdVNJQ1ZuMnZxSG9vMXYtdnNBZWI4QTJOdE5wZw?oc=5",
-   "source": "한국경제",
-   "published": "Wed, 09 Dec 2026 05:05:41 GMT",
-   "snippet": "[단독] 기어 강자의 공격적 투자…네오오토, 국내 최대 로봇 감속기 양산라인 구축 한국경제",
+   "id": "138c667e2b18",
+   "title": "브이원텍, 딥엑스와 AI NPU 기반 엣지 디바이스 양산 협력… 피지컬 AI 로봇으로 확대 적용 추진 - 로봇신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iQUVtNGwyYlkzZ3YwUlM4NUJpVFJOZmFHYmJxNkdZdXRQMVdVZnJucXNUQ3pRbEZJeEhsSnNGVW9YRkozcDRDRW1PRG01QlhqZTFNRXR0OFVfaWt3cXFMMWlRV3BLQXBNZGhnQw?oc=5",
+   "source": "로봇신문",
+   "published": "Thu, 10 Dec 2026 02:06:00 GMT",
+   "snippet": "브이원텍, 딥엑스와 AI NPU 기반 엣지 디바이스 양산 협력… 피지컬 AI 로봇으로 확대 적용 추진 로봇신문",
    "score": 9.0,
-   "why": "로봇 감속기 양산라인 국내 구축",
-   "category_hint": "부품·공급망",
-   "summary": "자동차 기어 전문 기업 네오오토가 국내 최대 규모의 로봇 감속기 양산라인을 구축하고 본격적인 투자에 나섰다. 로봇 핵심 부품의 국내 공급망 확보에 긍정적인 영향을 미칠 것으로 예상된다.",
-   "category": "부품·공급망",
+   "why": "국산 NPU 기반 엣지 디바이스 양산 협력",
+   "category_hint": "엣지AI·칩",
+   "summary": "브이원텍과 딥엑스가 AI NPU 기반 엣지 디바이스 양산을 위해 협력하며, 피지컬 AI 로봇 분야로 적용 확대를 추진한다. 양사는 이번 협력을 통해 로봇용 AI 디바이스의 상용화 및 공급망 구축을 본격화할 예정이다.",
+   "category": "엣지AI·칩",
    "ai_lenses": [
     "부품 수급",
     "외주 조립·납기"
@@ -22,31 +22,352 @@
    "extracted": {
     "companies": [
      {
-      "value": "네오오토",
-      "evidence": "네오오토, 국내 최대 로봇 감속기 양산라인 구축"
+      "value": "브이원텍",
+      "evidence": "브이원텍, 딥엑스와"
+     },
+     {
+      "value": "딥엑스",
+      "evidence": "딥엑스와 AI NPU"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "양산라인 구축"
+     "evidence": "엣지 디바이스 양산 협력"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "중간",
-     "reason": "대규모 감속기 양산라인을 새로 구축하는 단계로 초기 수율 안정화와 품질 확보가 관건이다.",
+     "reason": "AI NPU 칩과 엣지 디바이스의 양산 연계 과정에서 초기 수율 확보와 부품 호환성 검증이 필요하다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "AI NPU 칩 수급 및 외주 조립 라인과의 양산 연동",
+     "reason": "신규 NPU 칩을 적용한 엣지 디바이스를 양산할 때 부품 조달과 조립 공정 안정화가 관건이기 때문이다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "딥엑스 NPU를 브이원텍의 엣지 디바이스에 탑재해 양산할 때, 초기 칩 수급 리드타임과 외주 조립라인의 SMT 수율은 어떻게 잡을 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "58ce82ecf99c",
+   "title": "브이원텍, 딥엑스와 AI NPU 엣지 디바이스 양산 협력…피지컬 AI 로봇 확대 적용 - 파이낸스스코프",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDeXZ6T19RZk1OMTNBTXFkQ0ZGc0VadWd5WEJQMGl5aGJRbkgwWGFmdzBsb1N6MkRyR1pUT0xUeUV0WFlLUW9nel92SGRBZGM5dmM0d25fdWVJZWlRTkUwY0tQbUVlTHZ6alE?oc=5",
+   "source": "파이낸스스코프",
+   "published": "Wed, 09 Dec 2026 23:38:00 GMT",
+   "snippet": "브이원텍, 딥엑스와 AI NPU 엣지 디바이스 양산 협력…피지컬 AI 로봇 확대 적용 파이낸스스코프",
+   "score": 9.0,
+   "why": "NPU 엣지 디바이스 및 로봇 양산 협력",
+   "category_hint": "엣지AI·칩",
+   "summary": "브이원텍과 딥엑스가 AI NPU 엣지 디바이스 양산을 위해 협력하며 피지컬 AI 로봇에 적용을 확대한다. 양사는 이를 통해 로봇 분야에서 AI 기술 적용을 가속화할 계획이다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "브이원텍",
+      "evidence": "브이원텍, 딥엑스와 AI NPU"
+     },
+     {
+      "value": "딥엑스",
+      "evidence": "딥엑스와 AI NPU 엣지 디바이스 양산"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "엣지 디바이스 양산 협력"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 내용이 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "브이원텍의 생산 라인에 딥엑스 NPU를 실장할 때 표면실장공정(SMT)에서 수율 잡기가 까다롭지 않을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "d0d0261b91f4",
+   "title": "GPU 버리고 국산 칩 품었다…브이원텍 AI 로봇 양산 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14VG9YVWppcW1NSUhZUTNsbDJXWjBtT29rVmNjZm1DNmdXOFBWa080Y2JHRVBOVUE2NlhsRmFZQUY4d2QwOUxQTHFCNWVSRl9COHZoclh3OHhmQQ?oc=5",
+   "source": "한국경제",
+   "published": "Thu, 10 Dec 2026 01:16:48 GMT",
+   "snippet": "GPU 버리고 국산 칩 품었다…브이원텍 AI 로봇 양산 한국경제",
+   "score": 9.0,
+   "why": "국산 칩 채택한 AI 로봇 본격 양산",
+   "category_hint": "로봇",
+   "summary": "브이원텍이 외산 GPU를 배제하고 국산 칩을 적용한 AI 로봇 양산에 돌입했습니다. 공급망 다변화와 국산 부품 적용을 통한 양산 체제 전환이 주목됩니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "브이원텍",
+      "evidence": "브이원텍 AI 로봇 양산"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "브이원텍 AI 로봇 양산"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 국산 칩 전환에 따른 설계 변경이나 조립 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 공정이나 공급망 이슈를 유추할 만한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "GPU에서 국산 칩으로 메인 프로세서를 바꾸면서 기존 기판 설계와 소프트웨어 호환성 검증에 시간이 얼마나 걸렸을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "b4d63c5e809c",
+   "title": "브이원텍, 딥엑스와 NPU 탑재 엣지 디바이스 양산 협약 - 더스탁(The Stock)",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95cmw3RzB6Q3JuYVcyQVRIZTdFV2xqYTVJQmE1bVhBYktPZHFIcmpvX3ZGQXRycjh2U0pUWXB6RXBBbkVtVEpIV3dMU21YX29fY09fb1BTUmFCZFJ4UjNNZzJrVVV2TTZYZ0E?oc=5",
+   "source": "더스탁(The Stock)",
+   "published": "Thu, 10 Dec 2026 05:12:02 GMT",
+   "snippet": "브이원텍, 딥엑스와 NPU 탑재 엣지 디바이스 양산 협약 더스탁(The Stock)",
+   "score": 9.0,
+   "why": "NPU 탑재 엣지 디바이스 양산 협약 체결",
+   "category_hint": "엣지AI·칩",
+   "summary": "브이원텍과 딥엑스가 NPU를 탑재한 엣지 디바이스의 양산을 위해 협약을 체결했습니다. 양사 협력을 통해 실질적인 양산 체제 구축 단계로 진입할 것으로 보입니다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "브이원텍",
+      "evidence": "브이원텍, 딥엑스와 NPU 탑재 엣지 디바이스 양산 협약"
+     },
+     {
+      "value": "딥엑스",
+      "evidence": "브이원텍, 딥엑스와 NPU 탑재 엣지 디바이스 양산 협약"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "엣지 디바이스 양산 협약"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 수율 관련 정보가 없습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 내용이 없습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "브이원텍이 딥엑스 NPU를 받아 디바이스를 조립할 때 초도 물량 수율은 잡혀 있는가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "94b89d953f24",
+   "title": "미국 수술 로봇 센서 양산 위해 앱코·일신바이오 위탁생산 손잡았다 - 데이터투자",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56akJiRWh0TmlYczBZTjVJalVydFpfM1djOWJIaTVpNkVOODhPaEZZQ0VQQ2lRWi1pMGJucGFFWmhpN1ZTcWpZYlN1Q0o4aVVjaW9YS2JvS0I0dGpPZWFIMFZMa1lSZmFjNk1RVmZCbHVHeTQ?oc=5",
+   "source": "데이터투자",
+   "published": "Thu, 10 Dec 2026 01:06:48 GMT",
+   "snippet": "미국 수술 로봇 센서 양산 위해 앱코·일신바이오 위탁생산 손잡았다 데이터투자",
+   "score": 9.0,
+   "why": "수술 로봇 센서 양산을 위한 위탁생산 제휴",
+   "category_hint": "외주생산·EMS",
+   "summary": "미국 수술 로봇 센서 양산을 위해 앱코와 일신바이오가 위탁생산에 손을 잡았다. 수술 로봇용 센서의 안정적인 양산 체제 구축을 위한 협력이 진행될 예정이다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "앱코",
+      "evidence": "앱코·일신바이오 위탁생산 손잡았다"
+     },
+     {
+      "value": "일신바이오",
+      "evidence": "앱코·일신바이오 위탁생산 손잡았다"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "수술 로봇 센서 양산 위해"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 공정 난이도나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 수 있는 세부 공정 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "앱코와 일신바이오가 의료용 센서 위탁생산을 맡을 만큼의 관련 클린룸이나 품질 인증 라인을 확보하고 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "8c534827041f",
+   "title": "클로봇, '모베드' 양산 1호기 실증부터 휴머노이드 AI까지…\"로봇 솔루션 기업 본격 전환\" - 프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xSUVWdThOZlZPVTVQMEpmeVRLaDRqRVZTSVM4MHdCU3RKRWFMZDZuMFhkVmd1eldZSnh1R1Z1NlZ1b2w0UGxlR1lJRHR2TE5iQmY2Q2RZOEtDY243amp0anVrY2RBTk5iTlAwYg?oc=5",
+   "source": "프라임경제",
+   "published": "Wed, 09 Dec 2026 23:51:26 GMT",
+   "snippet": "클로봇, '모베드' 양산 1호기 실증부터 휴머노이드 AI까지…\"로봇 솔루션 기업 본격 전환\" 프라임경제",
+   "score": 8.0,
+   "why": "모베드 양산 1호기 실증 돌입",
+   "category_hint": "로봇",
+   "summary": "클로봇이 모베드 양산 1호기 실증을 진행하며 휴머노이드 AI 분야까지 확장하여 로봇 솔루션 기업으로 전환을 선언했다. 본격적인 양산 체제와 실증 단계에 진입하면서 관련 솔루션 고도화를 추진하고 있다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "클로봇",
+      "evidence": "클로봇, '모베드' 양산 1호기 실증"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "모베드' 양산 1호기 실증"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "모베드 양산 1호기 실증 단계로 초기 양산 공정 안정화가 필요하다.",
      "confidence": "중간"
     },
     "likely_bottleneck": {
-     "value": "초기 양산 라인 수율 안정화 및 정밀 가공 품질 확보",
-     "reason": "고정밀 로봇 감속기는 가공 및 조립 오차에 민감하여 양산 초기 불량률을 잡는 것이 핵심 병목이다.",
+     "value": "양산 1호기 실증 과정에서의 조립 품질 및 부품 수급 안정화",
+     "reason": "초기 양산 라인 가동 시 부품 정합성과 조립 수율을 검증해야 하기 때문이다.",
      "confidence": "중간"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "네오오토가 자동차 기어 가공 노하우를 로봇 감속기로 전환할 때 초기 가공 수율과 정밀도를 얼마나 빠르게 잡을 수 있을까?",
+   "review_question": "모베드 양산 1호기 실증 과정에서 초도품 불량이 발생할 경우 외주 조립 라인과 설계 변경 중 어디를 먼저 손봐야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "32ba9cc5c43b",
+   "title": "씨메스로보틱스, 삼성家 레인보우로보틱스와 양팔 로봇 협력…200억 조달해 휴머노이드 양산 대응 - 파이낸셜포스트",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yZk16b21tVFBEMU9LX0QxSVN0ZTV5dHJHZ3JBMW52VlVXZE1PM0RuN1p3ZDZWNFpBc29qZHNDZFQwMVhfSW5tXzhUSmM2RWZhSl9WYThfU1FhejdiZ1RzaVNKZ24zYVBtSzFFdzROcE0xYXFG?oc=5",
+   "source": "파이낸셜포스트",
+   "published": "Thu, 10 Dec 2026 04:44:47 GMT",
+   "snippet": "씨메스로보틱스, 삼성家 레인보우로보틱스와 양팔 로봇 협력…200억 조달해 휴머노이드 양산 대응 파이낸셜포스트",
+   "score": 8.0,
+   "why": "휴머노이드 양산 대응 위한 자금 조달",
+   "category_hint": "로봇",
+   "summary": "씨메스로보틱스가 200억 원의 자금을 조달해 레인보우로보틱스와의 양팔 로봇 협력을 바탕으로 휴머노이드 양산에 대응한다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "씨메스로보틱스",
+      "evidence": "씨메스로보틱스"
+     },
+     {
+      "value": "레인보우로보틱스",
+      "evidence": "레인보우로보틱스와"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "휴머노이드 양산 대응"
+    },
+    "numbers": [
+     {
+      "value": "200억",
+      "evidence": "200억 조달해"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "휴머노이드 양산을 위해 대규모 자금 조달과 협력이 필요하므로 제조 난이도가 높을 것으로 추정된다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "양팔 로봇 및 휴머노이드 부품 수급과 조립 공정 안정화",
+     "reason": "신규 휴머노이드 양산 과정에서 부품 공급망과 외주 조립 라인 구축이 병목이 될 수 있다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "200억 원의 자금으로 휴머노이드 양산 라인을 구축할 때 부품 수급과 조립 공정 중 어느 쪽 예산 소모가 더 클까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
@@ -54,60 +375,71 @@
    ]
   },
   {
-   "id": "4f427da66efc",
-   "title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
-   "source": "한국경제",
-   "published": "Tue, 08 Dec 2026 09:03:48 GMT",
-   "snippet": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열 한국경제",
+   "id": "36d3288be90e",
+   "title": "딥엑스, CES서 로봇 양산 지원 플랫폼 첫선…2나노 AI칩도 공개 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PT2FZQk5VUVpmY0MyNlBHN1pkY1NRektkX0dxR1NPcWhsclBtc255YldfYUJxNzYxd1BYaThMQ3lldTF4Nmh1V01RTVF3WlVta1ZnZ0k2dFZWOV9QcU0zVtIBeEFVX3lxTE9VNlp5eTNGOUViUkVqclpsN1o3c1lKN3BXTTEtNC1DRk42SFBlcFp2RzFVQ3JXT3VyWDVHeEtQMkdMc0lWcHhqN25VZVozRnNKSDl0REU0WDlzWXR2bE9HZ2tiOVh4OWlkYWpKb19JSFpFWnRtc1JfZQ?oc=5",
+   "source": "뉴시스",
+   "published": "Thu, 10 Dec 2026 02:15:45 GMT",
+   "snippet": "딥엑스, CES서 로봇 양산 지원 플랫폼 첫선…2나노 AI칩도 공개 뉴시스",
    "score": 7.0,
-   "why": "로봇 협력사 쟁탈전과 부품 수급",
-   "category_hint": "부품·공급망",
-   "summary": "삼성의 휴머노이드 로봇 개발 참여로 인해 관련 로봇 협력사를 확보하기 위한 경쟁이 치열해지고 있다.",
-   "category": "부품·공급망",
+   "why": "로봇 양산 지원 플랫폼 및 AI칩 공개",
+   "category_hint": "엣지AI·칩",
+   "summary": "딥엑스가 CES에서 로봇 양산 지원 플랫폼과 2나노 AI칩을 최초로 선보인다. 엣지 AI 칩 기술을 활용해 로봇 양산 생태계 지원을 확대할 것으로 보인다.",
+   "category": "엣지AI·칩",
    "ai_lenses": [
-    "부품 수급"
+    "설계 양산성"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "삼성",
-      "evidence": "삼성 휴머노이드 참전에"
+      "value": "딥엑스",
+      "evidence": "딥엑스, CES서 로봇 양산 지원"
      }
     ],
-    "stage": null,
-    "numbers": []
+    "stage": {
+     "value": "시제품",
+     "evidence": "2나노 AI칩도 공개"
+    },
+    "numbers": [
+     {
+      "value": "2나노",
+      "evidence": "2나노 AI칩도 공개"
+     }
+    ]
    },
    "estimated": {
     "production_difficulty": {
-     "value": "판단불가",
-     "reason": "구체적인 생산 공정이나 부품 스펙에 대한 언급이 없어 양산 난이도를 판단하기 어렵다.",
-     "confidence": "낮음"
+     "value": "높음",
+     "reason": "2나노 미세 공정 기반 AI 칩 설계는 양산 수율 확보와 검증 과정에서 기술적 난도가 높다.",
+     "confidence": "중간"
     },
     "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "협력사 쟁탈전 기사 제목 외에 구체적인 공급망 제약 요인이 제시되지 않았다.",
-     "confidence": "낮음"
+     "value": "2나노 AI칩 양산 수율 및 팹 파운드리 확보",
+     "reason": "최첨단 미세 공정 칩의 경우 초기 생산 공정 안정화가 병목이 될 수 있다.",
+     "confidence": "중간"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "삼성의 휴머노이드 부품 물량을 소화할 만한 국내 협력사들의 캐파와 전용 라인 확보가 실제로 가능한가?",
+   "review_question": "2나노 AI칩의 실제 파운드리 공정 수율이 확보되지 않으면 로봇 양산 지원 플랫폼 일정에도 차질이 생기지 않을까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "양산 단가",
+    "수요·시장성"
+   ]
   },
   {
-   "id": "d294bb4af56a",
-   "title": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43M0U4MURDYUlTR0dzWXhJYXU1RUtYU1dFTVByZTlzSXVPUmk1ckVBdUk1cXk3XzlmS01uY2E2WWE2TGx6RnBPS0I4eXQwQWVQaWg4VjFmRlpBdWlEWXI1WDhkcjJMdGtLRklma2gzekPSAXRBVV95cUxORElfQ1phdUREX0NaQVEzYmhZTklEWThoQUhwWUNHa1ZKZGo0SWsyN2luZWkxZUhuRGRTbTBqeEZIcjlQVy1FTG5Yal9aUG81TTZKWXJHM2tCOFRVWEZ3S0FmeWg2Yi1Uejh3eWs0V3hhZXhfUQ?oc=5",
-   "source": "IT조선",
-   "published": "Wed, 09 Dec 2026 05:27:45 GMT",
-   "snippet": "전기차 이어 로봇도 中이 양산 주도권… 현대차그룹, 제조 경쟁력 확보 비상 IT조선",
-   "score": 6.0,
-   "why": "로봇 양산 경쟁과 제조 경쟁력 이슈",
+   "id": "8d37f0ff7536",
+   "title": "네오오토, 글로벌 기업 휴머노이드 본격 양산 '수혜'…\"로봇 매출 3년 만에 10배 성장\" - 프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nZk96cHJaNTk2VWtyZGoyMEJMOWNaWGlWai1Ua3V1NjBCamZweGdIVm8xTVB5bmlONEtaN2lBOEJwdm1GNkxYbXNwVkhRRi1PTTJJcDNkVkZpMHplVzhodmFUS0dGVk9uS0htRjhiQ0tldw?oc=5",
+   "source": "프라임경제",
+   "published": "Wed, 09 Dec 2026 22:30:56 GMT",
+   "snippet": "네오오토, 글로벌 기업 휴머노이드 본격 양산 '수혜'…\"로봇 매출 3년 만에 10배 성장\" 프라임경제",
+   "score": 7.0,
+   "why": "휴머노이드 본격 양산에 따른 매출 성장",
    "category_hint": "로봇",
-   "summary": "중국이 전기차에 이어 로봇 양산 주도권까지 잡으면서 현대차그룹의 제조 경쟁력 확보에 비상이 걸렸습니다.",
+   "summary": "네오오토가 글로벌 기업의 휴머노이드 본격 양산에 따른 수혜로 로봇 매출이 급성장할 것으로 전망된다. 3년 만에 10배 성장을 목표로 하고 있다.",
    "category": "로봇",
    "ai_lenses": [
     "외주 조립·납기"
@@ -115,119 +447,84 @@
    "extracted": {
     "companies": [
      {
-      "value": "현대차그룹",
-      "evidence": "현대차그룹, 제조 경쟁력 확보 비상"
+      "value": "네오오토",
+      "evidence": "네오오토, 글로벌 기업 휴머노이드"
      }
     ],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정과 설계 스펙이 언급되지 않아 판단할 수 없다.",
-     "confidence": "낮음"
+    "stage": {
+     "value": "양산",
+     "evidence": "본격 양산 '수혜'"
     },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정을 유추할 만한 상세 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "중국산 로봇 부품과 양산 공정에 대응해 우리 라인은 어떤 부품 조달과 외주 전략을 수정해야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "양산 단가"
-   ]
-  },
-  {
-   "id": "d1e57a8bbcf7",
-   "title": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” - 글로벌이코노믹",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOV9sVjg3d2MzYjRaTFhVMzVPVTBJcnJtX3JVNkM1NGF3NWh4SDgzUmROUDhBb01ObmZtblpUVjdSSExhN2pSamdnTm12TFVxV1I4NE9CV0I2eTVPMEdmN2xjUnJCV0VuNlc1VG8zNDJrV3J5YVlselh6aHZFN1pabEtB?oc=5",
-   "source": "글로벌이코노믹",
-   "published": "Tue, 08 Dec 2026 21:35:00 GMT",
-   "snippet": "가스구 “휴머노이드 로봇 성장이 ‘中 AI·제어 반도체 생태계’ 돌파구 열었다” 글로벌이코노믹",
-   "score": 4.0,
-   "why": "중국 반도체 생태계 관련 거시 기사",
-   "category_hint": "엣지AI·칩",
-   "summary": "휴머노이드 로봇 시장의 성장이 중국의 AI 및 제어 반도체 생태계 확장의 중요한 돌파구가 되고 있다는 분석이다.",
-   "category": "엣지AI·칩",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 난이도나 수량에 대한 구체적인 언급이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 생산 병목 현상에 대한 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "중국산 AI·제어 반도체가 실제 휴머노이드 로봇 양산 라인에 적용될 때 수율과 성능 안정성이 확보될 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "5281c4c4f0b8",
-   "title": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement - CNET",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXhBQUpHcHV6YnAtMHZvVm1RSjM3X0Zlc2Y4ZW1HZlN5U21HNkM0UDNUdFd6ZTF5Q1I3Vy1WTjB5cFZLdlJ6TGNWcTNMSzZPaC1GNXdYRUp2cllqQ0c4NFIyck9LUnMzU3p2MnNiZzZyTkNhSE9TUHg5WGpQU0owMHVFa3J4eFJmT2pMXzN5TVFQNnZjQ1hOUnBOUnQ?oc=5",
-   "source": "CNET",
-   "published": "Mon, 07 Dec 2026 19:36:00 GMT",
-   "snippet": "Get on It: Dec. 21 Is the Last Day to File a Claim for Apple’s $250M iPhone Settlement CNET",
-   "score": 0.0,
-   "why": "소비자 집단소송 보상금 신청 기사",
-   "category_hint": "기타",
-   "summary": "애플의 아이폰 관련 집단소송 합의금 청구 마감일이 12월 21일로 임박했다. 대상자는 해당일까지 보상 청구를 완료해야 한다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "Apple",
-      "evidence": "Apple’s $250M iPhone Settlement"
-     }
-    ],
-    "stage": null,
     "numbers": [
      {
-      "value": "$250M",
-      "evidence": "Apple’s $250M iPhone Settlement"
+      "value": "3년 만에 10배",
+      "evidence": "로봇 매출 3년 만에 10배 성장"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 양산 공정과 관련된 내용이 없다.",
-     "confidence": "높음"
+     "reason": "원문에 제조 공정이나 부품 스펙에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 정보가 없다.",
-     "confidence": "높음"
+     "reason": "생산 병목을 유추할 수 있는 정보가 원문에 없다.",
+     "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "이번 합의금 지급 규모가 향후 부품 공급망이나 원가 절감 계획에 어떤 영향을 줄까?",
+   "review_question": "글로벌 기업의 휴머노이드 양산 물량을 맞추기 위해 네오오토의 현재 생산 라인과 외주 조립 캐파가 충분히 확보되어 있을까?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": [
-    "불량·수율"
-   ]
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "4fe025de6304",
+   "title": "로옴, ‘Solist-AI 스타터 키트’ 출시…산업기기·가전 이상 탐지 개발 지원 - e4ds news",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OFFDMFJTeUxnLXZnVWJRY3l2bmI4aVRVRzktRmpXall4OEtjdjdoeFpicXhMcUJzcjJscl8taGpic21KaXZSUFJ2VHlBb2FaUEExTXh3?oc=5",
+   "source": "e4ds news",
+   "published": "Thu, 10 Dec 2026 02:47:22 GMT",
+   "snippet": "로옴, ‘Solist-AI 스타터 키트’ 출시…산업기기·가전 이상 탐지 개발 지원 e4ds news",
+   "score": 6.0,
+   "why": "가전 이상 탐지 스타터 키트 출시",
+   "category_hint": "AI기기·가전",
+   "summary": "로옴이 산업기기와 가전의 이상 탐지 개발을 지원하는 'Solist-AI 스타터 키트'를 출시했다. 개발자들이 AI 기능을 쉽게 적용할 수 있도록 돕는 솔루션이다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "로옴",
+      "evidence": "로옴, ‘Solist-AI 스타터 키트’"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "‘Solist-AI 스타터 키트’ 출시"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "스타터 키트 출시 소식 외에 양산 제조 공정에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 스타터 키트에 적용된 AI 칩셋과 부품들의 향후 2~3년간 수급 리스크는 없을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
   }
  ]
 }
