@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T20:16+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "3f013bb692fd",
+   "title": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81cDU4TElVUEdOQW9lNEttVi0yRGlyelJ6NjdEY01PeDlSNGJuQ1o0MExKcWRfWWFIRTYxYnlERFU0d0duUmJUbWUzdTRUaFJTby11Nw?oc=5",
+   "source": "이투데이",
+   "published": "Fri, 11 Dec 2026 22:00:00 GMT",
+   "snippet": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 이투데이",
+   "score": 4.0,
+   "why": "로봇 부품 양산 계획 다뤘으나 시황 중심",
+   "category_hint": "로봇",
+   "summary": "삼성의 시장 진입과 미중 갈등에 따른 탈중국 기조가 맞물려 국내 로봇 부품주의 대규모 양산이 2027년에 집중될 전망이다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성",
+      "evidence": "삼성 참전"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "2027년 양산 빅뱅"
+    },
+    "numbers": [
+     {
+      "value": "2027년",
+      "evidence": "2027년 양산 빅뱅"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "제목과 짧은 스니펫 외에 구체적인 양산 난이도나 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공급망이나 부품 수급 관련 구체적인 병목 구간이 언급되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "2027년 양산 목표에 맞춰 국내 부품사들이 중국산 부품을 대체할 수급망과 품질을 그 안에 확보할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "ec482cd66391",
+   "title": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' - 뉴스웨이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUFFwRGFkQnh1a1hMTVlhb3BMQVpaUDItbGI0X0o2LVF3SFN6Q0lObHhrWDlEQkJCd1F1Wk9GQWpJa0Q1d2pxRmpIUVhEVEh3NW40QzU3ZTVjVDB0X014ems1M2NJVG8xc1E?oc=5",
+   "source": "뉴스웨이",
+   "published": "Fri, 11 Dec 2026 21:30:53 GMT",
+   "snippet": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' 뉴스웨이",
+   "score": 3.0,
+   "why": "양산 언급 있으나 주가 및 행사 홍보성 기사",
+   "category_hint": "로봇",
+   "summary": "삼성과 현대차를 중심으로 로봇 양산 경쟁이 본격화되며 CES를 앞두고 차기 주도주로 기대를 모으고 있습니다. 대기업들의 참전으로 시장 성장세가 가속화될 전망입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성",
+      "evidence": "삼성·현대차發 로봇 양산 경쟁"
+     },
+     {
+      "value": "현대차",
+      "evidence": "삼성·현대차發 로봇 양산 경쟁"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 경쟁"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 현장 데이터나 수급 이슈가 언급되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "삼성과 현대차가 본격적으로 물량을 풀기 시작하면 협력사들의 부품 수급과 조립 라인 캐파가 먼저 버텨낼 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}

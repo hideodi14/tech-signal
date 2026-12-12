@@ -1,477 +1,111 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T19:57+09:00",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T20:16+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "f5a8dbca9434",
-   "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FT3JzNjV4MndVb3lZNHhsaHM4Z2szaHl1WnV4eWhHVVFoU1FRcTRkR05VaXNocWthV2NXajNyZzZ3bFVtdnNmWVU1YjVJcGJ4cVRKWkRQYnJhS0hn?oc=5",
-   "source": "뉴스핌",
-   "published": "Fri, 11 Dec 2026 00:34:00 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 뉴스핌",
-   "score": 8.0,
-   "why": "로봇 부품 양산 공급",
+   "id": "3f013bb692fd",
+   "title": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 - 이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81cDU4TElVUEdOQW9lNEttVi0yRGlyelJ6NjdEY01PeDlSNGJuQ1o0MExKcWRfWWFIRTYxYnlERFU0d0duUmJUbWUzdTRUaFJTby11Nw?oc=5",
+   "source": "이투데이",
+   "published": "Fri, 11 Dec 2026 22:00:00 GMT",
+   "snippet": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 이투데이",
+   "score": 4.0,
+   "why": "로봇 부품 양산 계획 다뤘으나 시황 중심",
    "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 양산 공급업체로 선정되었다. 본격적인 양산 납품 과정에서 부품 수급과 조립 품질 유지가 핵심 과제가 될 것으로 보인다.",
+   "summary": "삼성의 시장 진입과 미중 갈등에 따른 탈중국 기조가 맞물려 국내 로봇 부품주의 대규모 양산이 2027년에 집중될 전망이다.",
    "category": "로봇",
    "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
+    "부품 수급"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠"
+      "value": "삼성",
+      "evidence": "삼성 참전"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "양산 공급업체 선정"
+     "evidence": "2027년 양산 빅뱅"
     },
-    "numbers": []
+    "numbers": [
+     {
+      "value": "2027년",
+      "evidence": "2027년 양산 빅뱅"
+     }
+    ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 스펙 정보가 부족하여 난이도를 판단하기 어렵다.",
+     "reason": "제목과 짧은 스니펫 외에 구체적인 양산 난이도나 공정 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "구체적인 병목 구간을 유추할 만한 원문 정보가 없다.",
+     "reason": "공급망이나 부품 수급 관련 구체적인 병목 구간이 언급되지 않았다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "미국 휴머노이드 로봇 초도 물량을 납품할 때 현지 요구 스펙에 맞춰 외주 조립 라인의 수율을 어떻게 잡을 것인가?",
+   "review_question": "2027년 양산 목표에 맞춰 국내 부품사들이 중국산 부품을 대체할 수급망과 품질을 그 안에 확보할 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "외주 조립·납기",
+    "부품 수급",
     "수요·시장성"
    ]
   },
   {
-   "id": "a6526fb66f29",
-   "title": "한국피아이엠, 美 휴머노이드 로봇 기업 양산 공급업체로 선정 - 팍스경제TV",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SHVjOVBmU00tWHFDZmpRZHR0UlNBaUl2V0VoalFjMkJQUWltS1NsMzVZXzFMYjFETmx1NERqcTRWQW40Rmp5RmJIVUR5bEdEVy1IMENrYlRlSWdLWjA4cHdKUFRZY1pu?oc=5",
-   "source": "팍스경제TV",
-   "published": "Fri, 11 Dec 2026 04:42:43 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 로봇 기업 양산 공급업체로 선정 팍스경제TV",
-   "score": 8.0,
-   "why": "로봇 부품 양산 공급",
+   "id": "ec482cd66391",
+   "title": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' - 뉴스웨이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUFFwRGFkQnh1a1hMTVlhb3BMQVpaUDItbGI0X0o2LVF3SFN6Q0lObHhrWDlEQkJCd1F1Wk9GQWpJa0Q1d2pxRmpIUVhEVEh3NW40QzU3ZTVjVDB0X014ems1M2NJVG8xc1E?oc=5",
+   "source": "뉴스웨이",
+   "published": "Fri, 11 Dec 2026 21:30:53 GMT",
+   "snippet": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' 뉴스웨이",
+   "score": 3.0,
+   "why": "양산 언급 있으나 주가 및 행사 홍보성 기사",
    "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 기업의 양산 공급업체로 선정되었습니다. 로봇 부품의 본격적인 공급과 양산 과정에서의 협력이 예상됩니다.",
+   "summary": "삼성과 현대차를 중심으로 로봇 양산 경쟁이 본격화되며 CES를 앞두고 차기 주도주로 기대를 모으고 있습니다. 대기업들의 참전으로 시장 성장세가 가속화될 전망입니다.",
    "category": "로봇",
    "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 공급업체"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 공급 물량이나 납기 일정 등 병목을 판단할 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "미국 휴머노이드 로봇 기업의 양산 물량을 맞추려면 한국피아이엠의 현장 라인 증설과 부품 리드타임은 얼마나 걸릴까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "8756f4aa9fa8",
-   "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 - 데일리바이트",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVh1cDJBMVpfbHRzM3UtbWJieWxLTXNCOGxKaXRsalp2dDRkWjJlVlpIcXBiZ3hXZFpUZnpFRk56aU9IZzhvdkRsUnJ5V3c4eWtDaHh3dHBTX3ZWU0haaGRpTWw5ZllfbEJBdXBMRk5iTDVmQTZja0xTQWlybGQ2RWV5TXgzS0dfcUUzQWQxMEJlS1ZzU3c?oc=5",
-   "source": "데일리바이트",
-   "published": "Fri, 11 Dec 2026 00:34:36 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정 데일리바이트",
-   "score": 8.0,
-   "why": "로봇 부품 양산 공급",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇의 양산 공급업체로 선정되었다. 로봇 부품의 본격적인 양산 공급이 진행될 예정이다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 공급업체 선정"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "중간",
-     "reason": "휴머노이드 로봇 양산 공급업체로 선정되었으나 구체적인 공정 난이도나 수율 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "부품 수급",
-     "reason": "해외 로봇 업체로의 양산 부품 납품 시 초기 리드타임과 부품 수급 관리가 중요하기 때문이다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "미국 휴머노이드 로봇 양산 물량을 맞추려면 초기 부품 리드타임과 외주 조립 라인의 대응 속도가 어디까지 확보되어야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
     "외주 조립·납기",
-    "부품 수급"
-   ]
-  },
-  {
-   "id": "ae04fa50468e",
-   "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록 - 파이낸스스코프",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kT19lNUh6UUpIdzFkV1h3X0dmbmtiYVAtY1RlaVdQUUVJMWhnUWlZRktDeFdjUkFLRXhuRzQwYzRGb2x6VmxBR1dUVFItc29vM3R1TEdtWGNEYXVwbjhBVlNxSjBla0NHdHc?oc=5",
-   "source": "파이낸스스코프",
-   "published": "Fri, 11 Dec 2026 01:56:00 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 등록 파이낸스스코프",
-   "score": 8.0,
-   "why": "로봇 부품 양산 공급",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 선도기업의 양산 공급업체로 등록되었습니다. 향후 해당 로봇의 부품 양산 공급이 진행될 것으로 예상됩니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 공급업체 등록"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 만한 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "미국 휴머노이드 선도기업의 초도 양산 물량을 맞추려면 한국피아이엠의 현장 라인 증설과 부품 수급 리드타임은 얼마나 걸릴까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "외주 조립·납기"
-   ]
-  },
-  {
-   "id": "b786d7fddbee",
-   "title": "한국피아이엠, 북미 휴머노이드 밸류체인 진입 - 마켓인",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ca0I3Rld0M2ZhRFNCdUI5UHYyNkhyYjFkaEF5VnQ0eDlubE9DQjJRT1lKa0pOVDlkR2YxSjc1cDhXTzg5YV80N3hVazJZb3V3bDJuY3N3c2Z6VnBFbkpvcjhWTVpWU24wNXdpSmg0Tno5U00?oc=5",
-   "source": "마켓인",
-   "published": "Fri, 11 Dec 2026 00:44:43 GMT",
-   "snippet": "한국피아이엠, 북미 휴머노이드 밸류체인 진입 마켓인",
-   "score": 8.0,
-   "why": "로봇 밸류체인 진입",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 북미 휴머노이드 로봇 밸류체인에 진입했다. 구체적인 양산 일정이나 부품 스펙은 원문에 제시되지 않았다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠"
-     }
-    ],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 생산 난이도를 판단할 수 있는 공정이나 스펙 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 공급망이나 생산 병목을 유추할 만한 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "북미 밸류체인에 들어간 품목이 감속기나 액츄에이터 같은 핵심 부품이라면 양산 초기 수율을 어떻게 맞출 예정일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "47d107478ded",
-   "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 '공식 등록'…\"초정밀 소재 최적화\" - 프라임경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3RDJVZWg0Z2dvdDJheTZrX2Y4QW1VaVByZThvV3RfS3B2NjZHMVJFb2VYdUFBZVNEWk5CS3ZDWDM2T0xISVRqTlUwZDN3d0QtS2VyQVlITG9sZ2lfemdGcEVuTlJSVUh2T19GMw?oc=5",
-   "source": "프라임경제",
-   "published": "Fri, 11 Dec 2026 00:45:07 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급업체 '공식 등록'…\"초정밀 소재 최적화\" 프라임경제",
-   "score": 8.0,
-   "why": "로봇 부품 양산 등록",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 선도기업의 양산 공급업체로 공식 등록되었습니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠, 美 휴머노이드"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 공급업체 '공식 등록'"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 난이도에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 공급 물량이나 병목 공정을 유추할 만한 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "미국 휴머노이드 선도기업에 초정밀 소재 부품을 납품할 때 요구되는 품질 기준과 리드타임을 맞출 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "a0273c5f0d47",
-   "title": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iZk5Gamo1TURTZGxyT0hFSlVmenFKQzFUc0J1SVJ6UV9fUXprTzR3SXdiM2FGSURLcHFKdFlmMVN1S1cwa2E4ejVWWW1Wbi1UcGFPb0hQb1hYSEtvb0had9IBeEFVX3lxTE0zcmctZnVobEpTUDM2c0psSlJmdEJuX1A0OVlHZy1WdFZ5VGZheXI1SllRTVZDeUx4bDV6SGZZaWtKVThkYXMwRDBUd25ERG96dXJKdTMyQ0djODVQcHUzX1hjQldkRlEydkFWcjRrSEUxUmhVc1Zzdg?oc=5",
-   "source": "뉴시스",
-   "published": "Fri, 11 Dec 2026 00:44:11 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정 뉴시스",
-   "score": 8.0,
-   "why": "로봇 부품 양산 공급",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 기업의 양산 공급업체로 선정되었습니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠, 美 휴머노이드 기업 양산 공급업체 선정"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "양산 공급업체 선정"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 수량이나 공정 난이도에 대한 정보가 없습니다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 만한 세부 공정 내용이 없습니다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "미국 휴머노이드 로봇 양산에 필요한 초도 물량 납기와 품질 기준을 맞추기 위해 어떤 공정 라인을 먼저 정비해야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "91d25557caf3",
-   "title": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10YlpSTm9jWW53cmdSY3NnR3lFaVpuRFoxX3NGYktfdFdjR1VQTmI4Q0g0V2JPcm1nR3dXdUViQU9saEZpa1llZWZ6a2d0WS1JQkhkdw?oc=5",
-   "source": "이투데이",
-   "published": "Fri, 11 Dec 2026 00:43:00 GMT",
-   "snippet": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입 이투데이",
-   "score": 8.0,
-   "why": "로봇 부품 공급망 진입",
-   "category_hint": "로봇",
-   "summary": "한국피아이엠이 미국 휴머노이드 로봇 선도 기업의 양산 공급망에 진입했습니다. 부품 공급을 통해 본격적인 양산 단계로 진입할 것으로 보입니다.",
-   "category": "로봇",
-   "ai_lenses": [
     "부품 수급"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠, 美 휴머노이드 선도기업 양산 공급망 진입"
+      "value": "삼성",
+      "evidence": "삼성·현대차發 로봇 양산 경쟁"
+     },
+     {
+      "value": "현대차",
+      "evidence": "삼성·현대차發 로봇 양산 경쟁"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "양산 공급망 진입"
+     "evidence": "로봇 양산 경쟁"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "reason": "구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 공정을 유추할 수 있는 세부 내용이 없다.",
+     "reason": "병목 공정을 유추할 만한 현장 데이터나 수급 이슈가 언급되지 않았다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "미국 휴머노이드 선도기업의 양산 물량이 본격적으로 늘어날 때 한국피아이엠의 생산 라인과 부품 납기 대응에 무리가 없을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급",
-    "외주 조립·납기"
-   ]
-  },
-  {
-   "id": "cfe5e7bf2ac7",
-   "title": "휴머노이드 ‘개발’서 ‘양산’으로…CES 2027서 로봇 패권 경쟁 막 오른다 - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tWnNlanNGX0NjQ2YtTHNQVHZSdDRJV0t6SXhOelNNTHVWSC1PTnF2SzROUkowNnBNTkxRckVzaUUwUFZ5UFdOSFFsRTEta3dBM1HSAVNBVV95cUxOMkFEc3NWamRrZ0ZBVUZkekVINXR4aW5Cd1picmRjYmpOQlkyeUJYWG9lcEJzbUtQZC12LXdfUGNzYkV3SXA4d2wyX0k5VDRYS0hlQQ?oc=5",
-   "source": "서울경제",
-   "published": "Fri, 11 Dec 2026 01:59:36 GMT",
-   "snippet": "휴머노이드 ‘개발’서 ‘양산’으로…CES 2027서 로봇 패권 경쟁 막 오른다 서울경제",
-   "score": 6.0,
-   "why": "로봇 양산 전환 트렌드",
-   "category_hint": "로봇",
-   "summary": "CES 2027에서는 휴머노이드 로봇이 단순한 개발 단계를 넘어 양산 경쟁으로 전환될 전망입니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": {
-     "value": "양산",
-     "evidence": "휴머노이드 ‘개발’서 ‘양산’으로"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "양산 전환에 대한 구체적인 공정이나 설계 정보가 언급되지 않았습니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 현상을 유발할 만한 부품 수급이나 생산 관련 제약 사항이 기재되어 있지 않습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "실제 양산 라인 구축 과정에서 핵심 부품 수급과 조립 수율을 어떤 방식으로 확보할 계획일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "4e65b819a6d9",
-   "title": "CES 2027 화두는 ‘AI 실용화’…로봇도 기술 시연 넘어 양산 경쟁 - 이데일리",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNoTGFaZ292RklMaWVuYlpvVERaQlBGQnhnVkF1QW5nbWpHY2hFNjZkU1Jrb2dkdmZOSzJ6ZWlzSDlJeEpaYjBLRE5rcUFLRU1kZkV5aTREb05LVWU1MXV3ZGN5X2hKUHVTeWlrdVlmR1l0eVdtdTBKY1NDbU9RMA?oc=5",
-   "source": "이데일리",
-   "published": "Thu, 10 Dec 2026 15:34:43 GMT",
-   "snippet": "CES 2027 화두는 ‘AI 실용화’…로봇도 기술 시연 넘어 양산 경쟁 이데일리",
-   "score": 6.0,
-   "why": "로봇 양산 경쟁 화두",
-   "category_hint": "로봇",
-   "summary": "CES 2027의 주요 화두는 AI 실용화로, 로봇 산업 역시 단순한 기술 시연 단계를 넘어 본격적인 양산 경쟁에 돌입하고 있습니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": {
-     "value": "양산",
-     "evidence": "로봇도 기술 시연 넘어 양산 경쟁"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "양산 경쟁에 돌입한다는 언급만 있고 구체적인 제조 공정이나 설계 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 현상을 유추할 만한 세부 공급망이나 생산 정보가 부족하다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "시연 단계를 넘어 양산 경쟁에 진입할 때 외주 EMS 업체의 라인 증설과 부품 수급 계획은 어떻게 잡혀 있을까?",
+   "review_question": "삼성과 현대차가 본격적으로 물량을 풀기 시작하면 협력사들의 부품 수급과 조립 라인 캐파가 먼저 버텨낼 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
