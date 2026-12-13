@@ -1,111 +1,190 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T20:16+09:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T18:11+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "3f013bb692fd",
-   "title": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE81cDU4TElVUEdOQW9lNEttVi0yRGlyelJ6NjdEY01PeDlSNGJuQ1o0MExKcWRfWWFIRTYxYnlERFU0d0duUmJUbWUzdTRUaFJTby11Nw?oc=5",
-   "source": "이투데이",
-   "published": "Fri, 11 Dec 2026 22:00:00 GMT",
-   "snippet": "삼성 참전·미중 ‘탈중국’ 맞물린 K로봇 부품주, 2027년 양산 빅뱅 이투데이",
-   "score": 4.0,
-   "why": "로봇 부품 양산 계획 다뤘으나 시황 중심",
-   "category_hint": "로봇",
-   "summary": "삼성의 시장 진입과 미중 갈등에 따른 탈중국 기조가 맞물려 국내 로봇 부품주의 대규모 양산이 2027년에 집중될 전망이다.",
-   "category": "로봇",
+   "id": "df64a6465eb1",
+   "title": "오픈AI, AI기기 출시 내년으로 연기…中공급망관리 자회사 설립 - 미주한국일보",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiLTIxU2VkUjZ1bDhaZ2pLbjZCMVhQcURMM3BzSjRHMXNNM0pYc1p2NHdSSVlkUUtiR3lzRldyUWF3bkd6MXNMTW1IM0oydzB6WUdKbmh3?oc=5",
+   "source": "미주한국일보",
+   "published": "Sat, 12 Dec 2026 05:17:49 GMT",
+   "snippet": "오픈AI, AI기기 출시 내년으로 연기…中공급망관리 자회사 설립 미주한국일보",
+   "score": 9.0,
+   "why": "출시 연기와 중국 공급망 자회사 설립",
+   "category_hint": "부품·공급망",
+   "summary": "오픈AI가 AI 기기 출시 시점을 내년으로 연기하고, 안정적인 부품 조달을 위해 중국에 공급망 관리 자회사를 설립합니다. 하드웨어 양산을 앞두고 부품 수급과 공급망 안정화에 집중하는 모양새입니다.",
+   "category": "부품·공급망",
    "ai_lenses": [
-    "부품 수급"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "삼성",
-      "evidence": "삼성 참전"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "2027년 양산 빅뱅"
-    },
-    "numbers": [
-     {
-      "value": "2027년",
-      "evidence": "2027년 양산 빅뱅"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "제목과 짧은 스니펫 외에 구체적인 양산 난이도나 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "공급망이나 부품 수급 관련 구체적인 병목 구간이 언급되지 않았다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "2027년 양산 목표에 맞춰 국내 부품사들이 중국산 부품을 대체할 수급망과 품질을 그 안에 확보할 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
     "부품 수급",
-    "수요·시장성"
-   ]
-  },
-  {
-   "id": "ec482cd66391",
-   "title": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' - 뉴스웨이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUFFwRGFkQnh1a1hMTVlhb3BMQVpaUDItbGI0X0o2LVF3SFN6Q0lObHhrWDlEQkJCd1F1Wk9GQWpJa0Q1d2pxRmpIUVhEVEh3NW40QzU3ZTVjVDB0X014ems1M2NJVG8xc1E?oc=5",
-   "source": "뉴스웨이",
-   "published": "Fri, 11 Dec 2026 21:30:53 GMT",
-   "snippet": "삼성·현대차發 로봇 양산 경쟁···CES 앞두고 차기 주도주 기대감 '솔솔' 뉴스웨이",
-   "score": 3.0,
-   "why": "양산 언급 있으나 주가 및 행사 홍보성 기사",
-   "category_hint": "로봇",
-   "summary": "삼성과 현대차를 중심으로 로봇 양산 경쟁이 본격화되며 CES를 앞두고 차기 주도주로 기대를 모으고 있습니다. 대기업들의 참전으로 시장 성장세가 가속화될 전망입니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "부품 수급"
+    "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "삼성",
-      "evidence": "삼성·현대차發 로봇 양산 경쟁"
-     },
-     {
-      "value": "현대차",
-      "evidence": "삼성·현대차發 로봇 양산 경쟁"
+      "value": "오픈AI",
+      "evidence": "오픈AI, AI기기 출시 내년으로 연기…中공급망관리"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "로봇 양산 경쟁"
+     "evidence": "AI기기 출시 내년으로 연기"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "reason": "원문에 구체적인 하드웨어 설계 구조나 공정 난이도에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 공정을 유추할 만한 현장 데이터나 수급 이슈가 언급되지 않았다.",
+     "reason": "출시 연기의 구체적인 병목 공정이 본문에 명시되지 않았다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "삼성과 현대차가 본격적으로 물량을 풀기 시작하면 협력사들의 부품 수급과 조립 라인 캐파가 먼저 버텨낼 수 있을까?",
+   "review_question": "오픈AI가 자회사를 세워 직접 공급망을 관리한다고 해도, 첫 하드웨어 양산 때 부품 리드타임과 초도 물량 납기를 맞출 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
+  },
+  {
+   "id": "f1beea4682fc",
+   "title": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약 - MTN 머니투데이방송",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVRjFOeEd0T091RkNTdzBlYVE5c1dIRVR0Rm8wOUtabFZKNU5pYTlweDlzTmxlZzJJTVlSNjIwVDNXdlRMaWdSQ3FsSF9tU3AzTnBMd2pRdElWVEFkTUJJ?oc=5",
+   "source": "MTN 머니투데이방송",
+   "published": "Sun, 13 Dec 2026 03:00:30 GMT",
+   "snippet": "피지컬 AI 강국 꿈꾸는 韓…'로봇의 감각' 센서 반도체 양산 기반 취약 MTN 머니투데이방송",
+   "score": 9.0,
+   "why": "로봇 센서 반도체 양산 기반 취약",
+   "category_hint": "부품·공급망",
+   "summary": "한국이 피지컬 AI 강국을 꿈꾸고 있으나, 핵심 부품인 로봇용 센서 반도체의 양산 기반은 여전히 취약한 상태입니다. 국내 로봇 산업의 안정적인 성장을 위해서는 센서 반도체 자립화와 공급망 확충이 시급합니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 정보가 없습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문 제목 외에 병목 현상을 유추할 세부 내용이 없습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "국내 로봇 센서 반도체의 해외 의존도가 높은 상황에서, 핵심 부품 공급이 막힐 경우 대체선을 어떻게 확보할 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "306e25effe7c",
+   "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" - AI타임스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SmtYUkstUWs4c3JvM3JmNjFVTUptWTdtMndlQmFmOGhuWGo4a3VNVk1Bdkk0XzIxT1VLekRncndQV3hsalphNWIxWXRhbjhJaHdFN1E3V3R5ekh6UGpSZXByYmg4c1hEeFE?oc=5",
+   "source": "AI타임스",
+   "published": "Sun, 13 Dec 2026 01:24:17 GMT",
+   "snippet": "오픈AI, 첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\" AI타임스",
+   "score": 8.0,
+   "why": "AI 기기 출시 연기 및 양산 일정 반영",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI가 첫 번째 인공지능 기기의 공개 시점을 내년으로 연기했다. 다만 해당 기기의 디자인은 이미 확정된 상태다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 첫 AI 기기 공개 내년으로 연기"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "첫 AI 기기 공개 내년으로 연기...\"디자인은 이미 확정\""
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "디자인 확정 및 공개 연기 사실 외에 양산 공정과 관련된 구체적인 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공개 연기의 구체적인 원인이 원문에 기재되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "디자인만 확정된 상태에서 공개를 내년으로 미뤘다면, 양산 전까지 하드웨어 수급이나 금형 수정에서 문제가 터질까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "161d131bdd50",
+   "title": "오픈AI 첫 AI 기기 공개 2027년으로 연기…중국 법인 설립 - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12WHBuaWdlbDhRQTZiM3d0Tl9FcmhBa0RTTlcySWRpZUJORUpvTVBlOHNzUmdxZlptcE9rOVlJYjVKMVRPYXEtNDBncw?oc=5",
+   "source": "재경일보",
+   "published": "Sat, 12 Dec 2026 19:11:00 GMT",
+   "snippet": "오픈AI 첫 AI 기기 공개 2027년으로 연기…중국 법인 설립 재경일보",
+   "score": 8.0,
+   "why": "AI 기기 일정 연기 및 법인 설립",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 첫 번째 AI 기기 공개 일정이 2027년으로 연기되었으며, 중국 법인 설립을 추진하고 있다. 구체적인 양산 계획이나 부품 수급 상황은 원문에 언급되지 않았다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI 첫 AI 기기"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "2027년",
+      "evidence": "2027년으로 연기"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 기기 스펙이나 제조 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공개 연기의 구체적인 원인이나 병목 구간에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "공개 일정이 2027년으로 연기된 진짜 이유가 하드웨어 설계 변경 때문일까, 아니면 소프트웨어 완성도 때문일까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
