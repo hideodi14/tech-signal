@@ -1,108 +1,57 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T18:34+09:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T00:31+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "918458872eea",
-   "title": "오픈AI, 첫 AI 기기 공개 2026년에서 2027년으로 연기 - AI 매터스",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LT1lsXzJPSlp3NXdCb21kUmdEQUVzN1VZQVZIQ0tXT1RSYlZzZVhGdm1oTThlODVqNjBxdURGaXJ3ZmxkTFh1dDBJd052R1IxeG5DbA?oc=5",
-   "source": "AI 매터스",
-   "published": "Mon, 14 Dec 2026 07:35:17 GMT",
-   "snippet": "오픈AI, 첫 AI 기기 공개 2026년에서 2027년으로 연기 AI 매터스",
+   "id": "78d954be5356",
+   "title": "한국피아이엠, 美 휴머노이드 로봇사 초정밀 소재 2종 양산 수주 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LbHpFRVZIaXZ5ZzJmWkp5eFlIN2FHTldjUW9TSXNnblVtdXpfTjFVcWxrWHV2SDV3SDl5UzNsaEpzZjlOUEJReHRZNTFhR1Q0MWdvTGlDR3RGMldY?oc=5",
+   "source": "뉴스핌",
+   "published": "Tue, 15 Dec 2026 00:44:00 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 로봇사 초정밀 소재 2종 양산 수주 뉴스핌",
    "score": 9.0,
-   "why": "출시 일정 연기",
-   "category_hint": "AI기기·가전",
-   "summary": "오픈AI의 첫 번째 인공지능 기기 공개 시점이 기존 2026년에서 2027년으로 미뤄졌다. 하드웨어 양산 및 출시 일정이 조정됨에 따라 관련 공급망 계획에도 차질이 생길 것으로 보인다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [],
+   "why": "로봇 부품 초도 양산 수주",
+   "category_hint": "로봇",
+   "summary": "한국피아이엠이 미국 휴머노이드 로봇 기업으로부터 초정밀 소재 2종에 대한 양산 수주를 확보했다. 로봇 양산에 필요한 핵심 부품 및 소재 공급이 본격화될 것으로 보인다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
    "extracted": {
     "companies": [
      {
-      "value": "오픈AI",
-      "evidence": "오픈AI, 첫 AI 기기 공개"
-     }
-    ],
-    "stage": {
-     "value": "시제품",
-     "evidence": "첫 AI 기기 공개"
-    },
-    "numbers": [
-     {
-      "value": "2026년",
-      "evidence": "2026년에서 2027년"
-     },
-     {
-      "value": "2027년",
-      "evidence": "2026년에서 2027년으로 연기"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 제조 공정이나 설계 복잡성에 대한 언급이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "일정 연기의 구체적인 원인(부품 수급, 설계 변경 등)이 제시되지 않았다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "공개 시점이 1년 연기되었다면 양산 라인 셋업과 초도 물량 발주 일정도 함께 뒤로 밀리겠네.",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "4889e1400e71",
-   "title": "OpenAI Device Ships No Earlier Than March 2027: Filing - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVldfVzduNW91dTVDeEJsWWE0X2UxeHdwX202U3I4ZkR6ZHRfZjRvYTlWZnFJYmNFZFFfNXFLdXFqVF9xUzNHR1Bha01od1NzcE9ZaGl6eXg2U3dzN3lab2UybFNDY3hsaTZUcW02My1Bazk4NERtUW5RTzhGXy1zVXM5bGRIdGJaa050bGk5ekhPT2pSdUZRdHFkZXp4cTR1OE9vcTMyRQ?oc=5",
-   "source": "shattered.io",
-   "published": "Mon, 14 Dec 2026 07:21:26 GMT",
-   "snippet": "OpenAI Device Ships No Earlier Than March 2027: Filing shattered.io",
-   "score": 9.0,
-   "why": "디바이스 출시 일정",
-   "category_hint": "AI기기·가전",
-   "summary": "OpenAI의 신규 디바이스가 2027년 3월 이전에는 출시되지 않을 것으로 전해졌습니다. 관련 서류를 통해 기기의 출시 시점이 구체화되고 있습니다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "OpenAI",
-      "evidence": "OpenAI Device"
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "Ships No Earlier Than March 2027"
+     "evidence": "양산 수주"
     },
     "numbers": [
      {
-      "value": "2027년 3월",
-      "evidence": "March 2027"
+      "value": "2종",
+      "evidence": "소재 2종"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 디바이스의 양산 난이도를 판단할 수 있는 구체적인 정보가 없습니다.",
+     "reason": "원문에 소재의 구체적인 가공 방식이나 양산 난이에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 예상 병목 공정을 유추할 만한 근거가 없습니다.",
+     "reason": "병목 공정에 대한 정보가 원문에 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "출시 시점이 2027년으로 잡혀 있는데, 하드웨어 스펙과 폼팩터 확정은 언제까지 끝나야 이 일정을 맞출 수 있을까?",
+   "review_question": "미국 휴머노이드 로봇사에 공급하는 초정밀 소재 2종의 초기 불량률과 양산 수율을 어떻게 맞출 것인가?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
@@ -110,63 +59,323 @@
    ]
   },
   {
-   "id": "77c8db307d94",
-   "title": "[S-이슈] 中 로봇 수출통제 D-15…삼성·LG·현대차, 부품 확보 경쟁 - S저널",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rcGRCUlF1Tmx4aDAtQ1RLTjRocDdXU2l3WGc3WDB5Zm5wOVpHQUY1ekNLYnZhVk1vZzhET3MtSE9LM1U5aVVGZm9EUTBWdE1SLVVFT2ItZGtQNHRxeF9nNW9IczdKNTRQYVdLZ1RR?oc=5",
-   "source": "S저널",
-   "published": "Mon, 14 Dec 2026 05:29:29 GMT",
-   "snippet": "[S-이슈] 中 로봇 수출통제 D-15…삼성·LG·현대차, 부품 확보 경쟁 S저널",
-   "score": 8.0,
-   "why": "부품 수급 및 리드타임",
-   "category_hint": "부품·공급망",
-   "summary": "중국의 로봇 관련 부품 수출통제를 앞두고 국내 대기업들이 핵심 부품 확보에 나서고 있습니다. 공급망 리스크에 대응해 선제적인 자재 조달과 대체선 확보가 시급한 시점입니다.",
-   "category": "부품·공급망",
+   "id": "dc19221e62d2",
+   "title": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주 - 팍스경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lbmk2U0JMNUhHbm9QWG9acHlfTnlYUXlsQlRJVTNjVm5ucllhMkJtRktldlRBMG9RSHhXbDJOeWZVemNsWnc4dk5TY3F1dXA5SW9sSUljT3BDNTFCSXZFUjVyT1RfcFFE?oc=5",
+   "source": "팍스경제TV",
+   "published": "Tue, 15 Dec 2026 07:01:23 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주 팍스경제TV",
+   "score": 9.0,
+   "why": "로봇 관절 소재 첫 양산",
+   "category_hint": "로봇",
+   "summary": "한국피아이엠이 미국 휴머노이드 로봇용 관절 소재의 첫 양산 물량을 수주했다. 로봇 관절 부품의 양산 단계 진입에 따른 공급 체계가 본격화될 것으로 보인다.",
+   "category": "로봇",
    "ai_lenses": [
     "부품 수급"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "삼성",
-      "evidence": "삼성·LG·현대차, 부품 확보 경쟁"
-     },
-     {
-      "value": "LG",
-      "evidence": "삼성·LG·현대차, 부품 확보 경쟁"
-     },
-     {
-      "value": "현대차",
-      "evidence": "삼성·LG·현대차, 부품 확보 경쟁"
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "첫 양산 수주"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 관절 소재의 구체적인 가공 난이도나 양산 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 공급망 제약이나 생산 병목을 유추할 만한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "미국 로봇사로 향하는 관절 소재 물량이 늘어날 때 현지 납기와 품질 기준을 맞추려면 어떤 공정적 준비가 필요할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "7241a4c71ef0",
+   "title": "한국피아이엠, 북미 휴머노이드 로봇용 초정밀 소재 2종 초도 양산 수주 - 파이낸스스코프",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNY1hOUUhYOUtVXzBPdzNzdlpMRHV5b0EyU1V1cWdHbktwWFlVN19HbXdudTE3RU8tX0JMQTZvTmtNNi1ZWW1aaTlxUngzNFBLNG14bkw2bldYT1RrT3BrNU5IZkw4SF9Wc0E?oc=5",
+   "source": "파이낸스스코프",
+   "published": "Tue, 15 Dec 2026 00:59:00 GMT",
+   "snippet": "한국피아이엠, 북미 휴머노이드 로봇용 초정밀 소재 2종 초도 양산 수주 파이낸스스코프",
+   "score": 9.0,
+   "why": "북미 로봇용 초도 양산",
+   "category_hint": "로봇",
+   "summary": "한국피아이엠이 북미 휴머노이드 로봇용 초정밀 소재 2종의 초도 양산 물량을 수주했다. 로봇 양산에 필요한 핵심 소재 공급이 본격화되는 단계다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, 북미 휴머노이드 로봇용 초정밀 소재 2종 초도 양산 수주"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "초도 양산 수주"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "소재 2종을 수주했다는 사실 외에 세부 양산 공정이나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "초도 양산 물량이 본격적으로 늘어날 때 소재 납기나 단가 맞추기가 원청 요구에 맞게 버텨줄 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "82305f7d1dfa",
+   "title": "한국피아이엠, 美 휴머노이드 선도기업향 '로봇 관절 핵심' 초정밀 소재 2종 본격 양산 - 프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55OFJSeUpQVTFZZWwyaFI5MUZ4SUtjbkZ1QmNNMHRoUkplQVlqaUNXQWJhakRYYjlFNi12UWNjS2VncGN4bVZaaEttRXRPQVpaTjdYbklpeGE2Ym8yX2pVaHBPdV9MRGptYXh6dA?oc=5",
+   "source": "프라임경제",
+   "published": "Tue, 15 Dec 2026 00:40:45 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 선도기업향 '로봇 관절 핵심' 초정밀 소재 2종 본격 양산 프라임경제",
+   "score": 9.0,
+   "why": "로봇 관절 핵심 소재 양산",
+   "category_hint": "로봇",
+   "summary": "한국피아이엠이 미국 휴머노이드 로봇 기업에 공급할 관절 핵심 초정밀 소재 2종의 본격적인 양산에 돌입했다. 이번 양산은 로봇 관절 부품의 공급망과 제조 완성도를 높이는 계기가 될 것으로 보인다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, 美 휴머노이드 선도기업향"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "본격 양산"
+    },
     "numbers": [
      {
-      "value": "D-15",
-      "evidence": "中 로봇 수출통제 D-15"
+      "value": "소재 2종",
+      "evidence": "초정밀 소재 2종 본격 양산"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
-     "value": "높음",
-     "reason": "중국의 로봇 부품 수출통제 임박으로 핵심 자재 조달에 차질이 생길 우려가 크다.",
-     "confidence": "높음"
+     "value": "판단불가",
+     "reason": "원문에 초정밀 소재의 구체적인 가공 난이도나 수율 관련 정보가 없다.",
+     "confidence": "낮음"
     },
     "likely_bottleneck": {
-     "value": "핵심 로봇 부품 수급",
-     "reason": "중국 수출통제로 인해 특정 부품의 리드타임이 길어지고 품귀가 발생할 수 있기 때문이다.",
-     "confidence": "높음"
+     "value": "판단불가",
+     "reason": "원문에 생산 라인이나 공급망의 구체적인 병목 구간에 대한 언급이 없다.",
+     "confidence": "낮음"
     }
    },
    "program_ids": [],
-   "failure_case": {
-    "cause_tags": [
-     "부품수급"
-    ],
-    "evidence": "中 로봇 수출통제 D-15…삼성·LG·현대차, 부품 확보 경쟁"
+   "failure_case": null,
+   "review_question": "미국 휴머노이드 선도기업 향으로 초정밀 소재를 본격 양산할 때, 초기 불량률과 까다로운 납기 일정을 맞추기 위한 현장 대응 체계는 어떻게 갖춰져 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "6fcfe5d50049",
+   "title": "CES 2027, 한·미·중 로봇 격돌…양산 전쟁 막 오른다 - 엠에스투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhNEJiTHN0NkhGc2FDUFlqcXk3NDdDVmplWER1bVJBU3ctVFNQYWVya29RRnhZNGRjM0RVdXl5MGN4dVdOY244NTdkNUd3b2p3RHZDanI5UGlZa2sxcElnQWJMTzBFWkhZaUF6Z9IBcEFVX3lxTFBSS2JOdmxHclg1LW05U0lrYloyUzNJejZuNDNuS1FrSWM5ZG5GYVktY19BM1MxQmJjNjhCbmtyRUVnYWpFQUNRRHhIVWhsSWppNllZSi1BOGpVa19jNVlaUi1wQnFDUVlwd3R4SmhYSnk?oc=5",
+   "source": "엠에스투데이",
+   "published": "Tue, 15 Dec 2026 07:41:15 GMT",
+   "snippet": "CES 2027, 한·미·중 로봇 격돌…양산 전쟁 막 오른다 엠에스투데이",
+   "score": 8.0,
+   "why": "로봇 양산 전쟁 본격화",
+   "category_hint": "로봇",
+   "summary": "CES 2027에서 한국, 미국, 중국 간 로봇 양산 경쟁이 본격화될 전망이다. 로봇 시장의 상용화와 대량 생산을 위한 기술 각축전이 예상된다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
    },
-   "review_question": "통제 시행 전까지 필요한 재고를 확보하지 못하면 대체 공급처로 전환하는 데 리드타임이 얼마나 걸릴까?",
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "CES 2027에서 각국이 공개할 로봇들이 실제 양산 라인에서 조립하기에 적합한 구조일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "d4b8554bf4cb",
+   "title": "[만나봤더니] 우선범 네오오토 연구소장 \"로봇 관절 핵심은 기어\"…투트랙 시장 공략 - 딜사이트",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JU1V3czV3YlBFZWFESUJocDZYRXE5a0NUVmszTFJRNWN4S0psUFFReWtGZ1JTZTQya1NyZmNUdE5oek0xSlZFaW12NTVicUU?oc=5",
+   "source": "딜사이트",
+   "published": "Mon, 14 Dec 2026 22:01:30 GMT",
+   "snippet": "[만나봤더니] 우선범 네오오토 연구소장 \"로봇 관절 핵심은 기어\"…투트랙 시장 공략 딜사이트",
+   "score": 7.0,
+   "why": "로봇 기어 부품 분석",
+   "category_hint": "로봇",
+   "summary": "네오오토는 로봇 관절의 핵심 부품인 기어에 집중하여 투트랙 전략으로 시장을 공략하고 있습니다. 로봇 부품의 양산과 공급을 위한 기술 개발을 추진 중입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "네오오토",
+      "evidence": "우선범 네오오토 연구소장"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 수량이나 공정 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "네오오토가 개발하는 로봇용 기어가 기존 차량용 기어 생산 라인과 공정을 얼마나 공유할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "adbaee4779bb",
+   "title": "오픈AI, 첫 AI 기기 공개 내년으로 연기...애플과 소송전 부담 - 메트로신문",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PN2k5RGZVZ2lEdTRXd3RCcUNvTmtSaURhYWNST1JuNHRYOHRTQXAtTWMwa2hfYi1jNGw1WUVmZTAxa0RwTHhrNFdHSTd5YmNaZUNpd0cwVW9Yd3JHOUdWUw?oc=5",
+   "source": "메트로신문",
+   "published": "Tue, 15 Dec 2026 01:41:36 GMT",
+   "snippet": "오픈AI, 첫 AI 기기 공개 내년으로 연기...애플과 소송전 부담 메트로신문",
+   "score": 6.0,
+   "why": "AI 기기 출시 일정 연기",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI가 첫 AI 기기의 공개를 내년으로 연기했습니다. 애플과의 소송전이 부담으로 작용한 것으로 전해집니다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 첫 AI 기기 공개 내년으로 연기"
+     },
+     {
+      "value": "애플",
+      "evidence": "애플과 소송전 부담"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "첫 AI 기기 공개 내년으로 연기"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 하드웨어 생산 난이도에 대한 언급이 없습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 병목 공정에 대한 정보가 없습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "기기 공개 연기가 실제 양산 스케줄과 부품 발주 일정에도 직접적인 차질을 줄까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "4d46f9d4eecd",
+   "title": "폴더블 성장론과 부품 차익 매물 충돌…핸드셋 수급 양극화 뚜렷 - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDTWk5Qzlmal9OakNhYVJWdFp6ekt3M1V6SF9qeXdMLUtNYjByaFU3bWdkaDRaU0FrTzRtbVhiQTdlZ25oVFFkNlp5U0RxWElFYVN3QmZFcXo0VlBCSVhnQk1ZQ2V4d05VcElUNjJibDR3XzDSAXdBVV95cUxQWFptTEQ0U0lscHdydVBLSkVONkZQQmJuelFOSHBnMnRkSmdfdi1DWGZOVHphYk4wdUFHdXJzcWVhYzBJa3Bfb3Fnc1hETlhlbXU3aFJGRHdFWWRMbmpvNURnQ0JMb1dZTzZyVl92bllYMlJfSkp2QQ?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "Tue, 15 Dec 2026 05:58:30 GMT",
+   "snippet": "폴더블 성장론과 부품 차익 매물 충돌…핸드셋 수급 양극화 뚜렷 핀포인트뉴스",
+   "score": 4.0,
+   "why": "부품 수급 및 양극화",
+   "category_hint": "부품·공급망",
+   "summary": "폴더블폰 시장의 성장 기대감과 부품 관련 차익 실현 매물이 부딪히면서 핸드셋 부품 수급의 양극화 현상이 뚜렷하게 나타나고 있습니다. 공급망 전반에서 종목별 수급 흐름이 갈리는 모습입니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "핸드셋 부품 수급 양극화가 실제 협력사들의 부품 공급 리드타임과 재고 관리에는 어떤 영향을 미칠까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
@@ -174,296 +383,51 @@
    ]
   },
   {
-   "id": "f4917dfe3704",
-   "title": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머노이드 상용화 시동] - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJSVBITkc4Y2ZBSmJEUDg5WlpZQVhaRWszbElRTWlmSHJBWU52bDl6UU1NMmtubElrYUtXRUFxa3dHMFVRMWxlMWRMV2FPeExxdVZMMA?oc=5",
-   "source": "이투데이",
-   "published": "Sun, 13 Dec 2026 20:00:00 GMT",
-   "snippet": "“車보다 돈 되는 로봇”…글로벌 완성차, 휴머노이드 패권 경쟁 [휴머노이드 상용화 시동] 이투데이",
-   "score": 5.0,
-   "why": "로봇 상용화 및 양산",
-   "category_hint": "로봇",
-   "summary": "글로벌 완성차 업체들이 미래 먹거리로 휴머노이드 로봇 시장에 뛰어들며 패권 경쟁을 벌이고 있다.",
+   "id": "1d16a1cdc811",
+   "title": "양산부산대병원 박성우 교수 비뇨로봇수술 2,000례 달성 - 메디칼타임즈",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SektuMWR2alVSMFFFOThWZkNlbzNsLXpYemVyb0Fud0MzVThLcG9JbWh0U0tMaktaZURiakZZNHlXb0UwNWp5enlvTXVqcHNLd0lZVVRTRVFLaTljNTBPN21CdENDU2xuMDdib0JSOUY?oc=5",
+   "source": "메디칼타임즈",
+   "published": "Mon, 14 Dec 2026 09:38:45 GMT",
+   "snippet": "양산부산대병원 박성우 교수 비뇨로봇수술 2,000례 달성 메디칼타임즈",
+   "score": 0.0,
+   "why": "병원 수술실적 기사",
+   "category_hint": "기타",
+   "summary": "양산부산대병원이 비뇨로봇수술 2,000례를 달성했다. 의료 현장에서 로봇을 활용한 수술 성과가 지속적으로 축적되고 있다.",
    "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 난이도나 설계 구조에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 생산 병목을 유추할 수 있는 구체적인 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "완 완성차 업체들이 휴머노이드 양산에 나설 때 기존 자동차 부품 공급망과 로봇 전용 부품 수급을 어떻게 조율할 것인가?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "319ba42ae09d",
-   "title": "라이드플럭스, 국내 첫 운전석 무인택시 운행…AI·가전업계 신기술 경쟁 확대 - 팝콘뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FbWZ4dUszYXpkbWpUVDQtUlZia3VOeXgxWGl2TXdmelZpY2R0OFVpV2RkTHM3Um9oUHIwOWNXbFhubUJoc2lqenRjRGRjUVJCdVNDV0N3NVB1Wk9rMlRUcEV5SlNPdWlWVk05UnJB0gFyQVVfeXFMT1NuNklscHppVkFIdVd5U3dvZzJaaXl3UzBxWVRKWW91MVB6NWdjVjUzZS01czlpZVJaSVdiRlpMRXhYUWxwV2x1NS1aYXJFOWhjR0RMNFdHT1lYZW5pRzdSd2JYR0VuY05Sd0RSQWtRLXV3?oc=5",
-   "source": "팝콘뉴스",
-   "published": "Mon, 14 Dec 2026 00:43:23 GMT",
-   "snippet": "라이드플럭스, 국내 첫 운전석 무인택시 운행…AI·가전업계 신기술 경쟁 확대 팝콘뉴스",
-   "score": 3.0,
-   "why": "양산과 무관한 서비스",
-   "category_hint": "기타",
-   "summary": "라이드플럭스가 국내 최초로 운전석 무인택시를 운행하며 관련 기술 경쟁이 확대되고 있습니다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "라이드플럭스",
-      "evidence": "라이드플럭스, 국내 첫 운전석 무인택시 운행"
-     }
-    ],
-    "stage": {
-     "value": "상용판매",
-     "evidence": "국내 첫 운전석 무인택시 운행"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 및 양산 난이도에 대한 정보가 없습니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 현상에 대한 단서가 없습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "이 무인택시에 적용된 자율주행 하드웨어와 센서들이 실제 양산 차량 수준의 신뢰성과 원가를 맞출 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "cf9d0fe92618",
-   "title": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' - 한국경제",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wNDY5eG5sQjRLNXFfRTNkMWc2SEZfSFhfOERIbFd3LWZvZ0tNTlZrLU1IN25nbGE0eXRSMklZOXp0WEQ0VHowUzd2Y05DTDBhUm8zZncyQjZPUQ?oc=5",
-   "source": "한국경제",
-   "published": "Sun, 13 Dec 2026 09:12:48 GMT",
-   "snippet": "로봇 양산 경쟁 본격화…휴머노이드 ETF '질주' 한국경제",
-   "score": 2.0,
-   "why": "주가 및 금융 기사",
-   "category_hint": "기타",
-   "summary": "휴머노이드 로봇의 양산 경쟁이 본격화되면서 관련 ETF 상품들이 주목받고 있습니다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": {
-     "value": "양산",
-     "evidence": "로봇 양산 경쟁 본격화"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없습니다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 현상을 유추할 수 있는 공급망이나 생산 관련 정보가 없습니다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "실제 로봇 양산에 돌입한 기업들의 부품 공급망과 수율은 어떻게 안정화되고 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "27451b417b6c",
-   "title": "양산부산대병원 박성우 교수, 부울경 로봇수술 2000례 달성 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZNmJGLWw3SUZnQmlWOWl0dXpzSVZWWXgwd0lCbnZvd29RdVNCLWM1Y2w1OV9wcWI4bnpBQ2lMSEJLM0JXNjg0X2RLbElNSm9CQW93YTlrVS1BVTU2Wmt3ZtIBeEFVX3lxTE01WjJLaTFWekFFbE9fSkhsRWNsN2gtSWZPejR5ZlNuUHg2R21KWUtObFFoNTBNRGJoTWdHQkVFMGNydTFmaG1rNzZVTXRRYnprdjBfX19xSEJpZkFfR1BGN1g4Qk9HbndUZU1hY3d6ZDdjcmZsbW1SNQ?oc=5",
-   "source": "뉴시스",
-   "published": "Mon, 14 Dec 2026 04:26:58 GMT",
-   "snippet": "양산부산대병원 박성우 교수, 부울경 로봇수술 2000례 달성 뉴시스",
-   "score": 0.0,
-   "why": "의료 및 병원 소식",
-   "category_hint": "기타",
-   "summary": "양산부산대병원의 박성우 교수가 부울경 지역 최초로 로봇수술 2000례를 달성했다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "2000례",
-      "evidence": "로봇수술 2000례 달성"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 로봇 양산이나 제조에 대한 내용이 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 현상에 대한 근거가 없다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "의료용 로봇의 수술 건수 증가가 향후 장비 소모품 수급이나 유지보수 외주 계약에 어떤 영향을 줄까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "1778535e9016",
-   "title": "양산부산대병원 박성우 교수, 비뇨의학과 로봇수술 개인 2000례 달성 - MEDI:GATE NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mQVdFVkxtTm94ZXdVQ0lBbmhZdTg1QThrMGswenBZeE9iUU05dlNLOGFGRUFfSzYwNGlIYmhNcTJNNUtlamVzYlJCb1NRZWFVckVobXZrQQ?oc=5",
-   "source": "MEDI:GATE NEWS",
-   "published": "Mon, 14 Dec 2026 00:01:00 GMT",
-   "snippet": "양산부산대병원 박성우 교수, 비뇨의학과 로봇수술 개인 2000례 달성 MEDI:GATE NEWS",
-   "score": 0.0,
-   "why": "의료 및 병원 소식",
-   "category_hint": "기타",
-   "summary": "양산부산대병원의 박성우 교수가 비뇨의학과 로봇수술 개인 2000례를 달성했습니다. 의료 현장에서 로봇수술 실적이 꾸준히 축적되고 있습니다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "2000례",
-      "evidence": "비뇨의학과 로봇수술 개인 2000례 달성"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 및 양산 난이도와 관련된 내용이 없습니다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 생산 병목에 대한 단서가 없습니다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "병원에서 활용하는 로봇 장비의 유지보수나 소모품 수급에 이슈는 없을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "5bc6e8ea3122",
-   "title": "박성우 양산부산대병원 교수, 로봇수술 2000례 달성 - 경남도민일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pR0daNV9iNXJhUkJSd1Ezd1hSbmFfaUxIT0ltRzVDSHdzMG9abktmLTAyVThzdEt6Y2pGZlE5bHNpZjFqS3Q0OFdYZFdCUjh4QlpsaENIYWZUN0pNQ3dYaTk2NHFFX1JlT3c?oc=5",
-   "source": "경남도민일보",
-   "published": "Mon, 14 Dec 2026 02:04:54 GMT",
-   "snippet": "박성우 양산부산대병원 교수, 로봇수술 2000례 달성 경남도민일보",
-   "score": 0.0,
-   "why": "의료 및 병원 소식",
-   "category_hint": "기타",
-   "summary": "양산부산대병원의 박성우 교수가 로봇수술 2000례를 달성했다는 소식이다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "2000례",
-      "evidence": "로봇수술 2000례 달성"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 의료 수술 건수 외에 양산 제조와 관련된 내용이 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 제조 병목 현상을 유추할 만한 정보가 없다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "이 기사와 관련된 의료용 로봇 장비의 유지보수나 부품 수급 이슈가 따로 있나?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "d20fda656f6c",
-   "title": "양산부산대병원 박성우 교수, 로봇수술 2,000례…부울경 비뇨의학과 최초 - 울산매일 - 울산최초, 최고의 조간신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqVktqOTVDSFBsakNBcTZQTDkyVWtUYWNlcjljeEdLQWVZZ09PVWdQQ2JGRV9LUmJtal9ab1JvLUJKTHdKYWx6M1pVOTE0WWNxM3NmV1h5cElPaVRTdmF2U0F1ekFYMXJ0N1HSAW5BVV95cUxPQlBJT0Uzdmg3aGtmcFFEdnktbmtkcUlwREdjYkFPaTBwQ1JUZGR2U1BZYlVnMld2UzJoc0VYSTVwVTgzMWowdTBWcFJkNHRqbDBmLWRwMEF1aGhsWFZRU3lBcDlMTEZuUGJaSmttQQ?oc=5",
-   "source": "울산매일 - 울산최초, 최고의 조간신문",
-   "published": "Mon, 14 Dec 2026 06:32:31 GMT",
-   "snippet": "양산부산대병원 박성우 교수, 로봇수술 2,000례…부울경 비뇨의학과 최초 울산매일 - 울산최초, 최고의 조간신문",
-   "score": 0.0,
-   "why": "의료 및 병원 소식",
-   "category_hint": "기타",
-   "summary": "양산부산대병원의 박성우 교수가 부울경 비뇨의학과 최초로 로봇수술 2,000례를 달성했다. 해당 의료진은 풍부한 로봇수술 경험을 바탕으로 환자 치료를 이어가고 있다.",
-   "category": "기타",
    "ai_lenses": [],
    "extracted": {
     "companies": [
      {
       "value": "양산부산대병원",
-      "evidence": "양산부산대병원 박성우 교수"
+      "evidence": "양산부산대병원 박성우 교수 비뇨로봇수술 2,000례 달성"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "상용판매",
+     "evidence": "비뇨로봇수술 2,000례 달성"
+    },
     "numbers": [
      {
       "value": "2,000례",
-      "evidence": "로봇수술 2,000례"
+      "evidence": "비뇨로봇수술 2,000례 달성"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 의료 기기 양산이나 제조 공정에 대한 언급이 없다.",
-     "confidence": "낮음"
+     "reason": "원문에 제조, 양산, 부품 관련 정보가 없다.",
+     "confidence": "높음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병원의 의료 시술 관련 내용으로 제조·생산 병목을 추정할 근거가 없다.",
-     "confidence": "낮음"
+     "reason": "원문에 병목 현상에 대한 언급이 없다.",
+     "confidence": "높음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "이 기사가 의료 기기 부품이나 제조 공정 이슈와 어떤 관련이 있을까?",
+   "review_question": "병원에서 로봇 수술 건수가 늘어날 때 장비 소모품 수급이나 유지보수 리드타임은 문제가 안 되나?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
