@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T00:31+09:00",
+ "generated_at": "2026-12-16T18:32+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
@@ -431,6 +431,513 @@
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
+  },
+  {
+   "id": "65e0493d11a0",
+   "title": "Ming-Chi Kuo: OpenAI's First AI Hardware to Enter Mass Production in Q2 Next Year, Full-Year Shipments Seen at Up to 7 Million Units - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YcFZ1NGJmX2psOG9DUGY1a1hXc2pDb2xoYzFBMjJPM3duUFpNNXRRRUQ2VTVzZkJramZHWUJlRHRKaWM2NkJTWkdldjRmZjRIMG8yRmZadnJzZWhmZ0NPcjRQV205YzVLMUVRc01iN01fZkMtOUE?oc=5",
+   "source": "BigGo Finance",
+   "published": "Tue, 15 Dec 2026 12:35:00 GMT",
+   "snippet": "Ming-Chi Kuo: OpenAI's First AI Hardware to Enter Mass Production in Q2 Next Year, Full-Year Shipments Seen at Up to 7 Million Units BigGo Finance",
+   "score": 10.0,
+   "why": "오픈AI 하드웨어 양산 일정",
+   "category_hint": "AI기기·가전",
+   "summary": "OpenAI의 첫 번째 AI 하드웨어가 내년 2분기에 양산에 돌입하며 연간 최대 700만 대 출하될 것으로 전망된다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "양산 단가",
+    "수요·시장성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI's First AI Hardware"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "Enter Mass Production in Q2 Next Year"
+    },
+    "numbers": [
+     {
+      "value": "7 Million Units",
+      "evidence": "Up to 7 Million Units"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 설계 구조나 제조 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "초기 생산 라인 구축 및 부품 수급에 대한 언급이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "연간 700만 대 물량을 소화하려면 외주 EMS 업체를 어디로 잡고 부품 SMT 라인을 어떻게 깔아야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "ce1963070520",
+   "title": "OpenAI AI Device: Kuo Sees Q2 2027 Mass Production - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZUM3FwZDNvNE9rRW10d3ctZUZfUnMxRlhxc1VZc29zTjlKZkdwMWlXbnJWcE0tMWFSZmtFRFBFZy1FY3JVdTBtVWhFS3V6cTBSLWlwb0xLeGE4RjEyVkVJd2RiWUhEMFo1ZGJ0dEdNbmI3bEpVZVdYTzhwZF9Kb3NOWHFXTjF5Q0wzMWIzRThRdW4taU14Zw?oc=5",
+   "source": "shattered.io",
+   "published": "Tue, 15 Dec 2026 11:36:46 GMT",
+   "snippet": "OpenAI AI Device: Kuo Sees Q2 2027 Mass Production shattered.io",
+   "score": 10.0,
+   "why": "오픈AI 디바이스 양산 시점",
+   "category_hint": "AI기기·가전",
+   "summary": "궈밍치에 따르면 OpenAI의 AI 디바이스가 2027년 2분기 양산에 들어갈 전망이다. 구체적인 하드웨어 스펙이나 제조 파트너는 아직 알려지지 않았다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "설계 양산성",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI AI Device"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "Q2 2027 Mass Production"
+    },
+    "numbers": [
+     {
+      "value": "Q2 2027",
+      "evidence": "Q2 2027 Mass Production"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "양산 시점 외에 하드웨어 구조나 폼팩터에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "개발 초기 단계로 예상되어 구체적인 병목 공정을 특정할 수 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "OpenAI가 직접 하드웨어를 설계하는 구조라면 초기 시제품 검증과 양산 이관 과정에서 어느 EMS 업체와 손을 잡을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "0f12e6822148",
+   "title": "NN(NNBR), 휴머노이드 로봇 모션 제어 부품 양산 시작…2027년 실적 기여 전망 - 인포스탁데일리",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93ZFR3TEdMUTRWV3I3eWstN3gtcUgzS3VqbjU0amx5QjA0LW9WdXdBaEx4SHFxNTlvLU1sOEt0RFJZdjh6QWdSS1dyMUoyMFlDbTJEM09iZktYMFVvMnFHcEZsa1lYOHEyWXR0dzFJOW8zWnBWMXc?oc=5",
+   "source": "인포스탁데일리",
+   "published": "Wed, 16 Dec 2026 07:54:26 GMT",
+   "snippet": "NN(NNBR), 휴머노이드 로봇 모션 제어 부품 양산 시작…2027년 실적 기여 전망 인포스탁데일리",
+   "score": 9.0,
+   "why": "로봇 부품 실제 양산 시작",
+   "category_hint": "부품·공급망",
+   "summary": "엔엔(NNBR)이 휴머노이드 로봇 모션 제어 부품의 양산을 시작하며, 2027년 실적에 기여할 것으로 전망된다. 로봇 핵심 부품의 공급망 변화가 본격화되고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "NN",
+      "evidence": "NN(NNBR), 휴머노이드 로봇 모션 제어 부품 양산 시작"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "휴머노이드 로봇 모션 제어 부품 양산 시작"
+    },
+    "numbers": [
+     {
+      "value": "2027년",
+      "evidence": "2027년 실적 기여 전망"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 부품의 구체적인 양산 난이도나 세부 스펙에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 공정이나 공급 리스크에 대한 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "모션 제어 부품 양산 물량이 늘어날 때 외주 조립 라인에서 품질 편차가 발생할 가능성은 없을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "42b183325ebb",
+   "title": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주 - 팍스경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIR19hcUlZTU1mN09lc2ZKT3ptTE9yX09KcllEM3VscFUwUHFUWnBOZ3lhZFdhZXd6THcwXzR5SklYWldoc1BERkxRdkpuczhZamdPRU5IMmU0bGhLbjlPdERIeWRrUzA?oc=5",
+   "source": "팍스경제TV",
+   "published": "Tue, 15 Dec 2026 07:01:23 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재 첫 양산 수주 팍스경제TV",
+   "score": 9.0,
+   "why": "로봇 관절 소재 첫 양산 수주",
+   "category_hint": "부품·공급망",
+   "summary": "한국피아이엠이 미국 휴머노이드 로봇용 관절 소재의 첫 양산 수주를 확보했습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, 美 휴머노이드 로봇용 관절 소재"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "관절 소재 첫 양산 수주"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 제조 공정이나 양산 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 공급망이나 생산 병목을 유추할 만한 상세 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "첫 양산 물량이 본격적으로 출하될 때 소재의 수율과 초기 품질 관리는 어떻게 대응할 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "3b0500088c66",
+   "title": "日 아톰-DNP, 일본산 휴머노이드 로봇 개발·양산 및 사회 구현 공동 추진 - 로봇신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tdk9FY0dLREotS0xqY1F1T2xqOGJyWmNCZEN0b0dzdERITnppOE5YMEVRVlZIYmNRakpmVG9VTHNpeDA5M2lvZFEyTkcwVkhEVmFkQ3lCS1hTTW5KNWZsaEotOEpjWHpLMHZfUw?oc=5",
+   "source": "로봇신문",
+   "published": "Wed, 16 Dec 2026 02:38:28 GMT",
+   "snippet": "日 아톰-DNP, 일본산 휴머노이드 로봇 개발·양산 및 사회 구현 공동 추진 로봇신문",
+   "score": 8.0,
+   "why": "로봇 개발 및 양산 추진",
+   "category_hint": "로봇",
+   "summary": "일본의 아톰과 DNP가 일본산 휴머노이드 로봇의 개발부터 양산 및 사회 구현까지 공동으로 추진하기로 했다. 양사는 협력을 통해 로봇의 실증과 보급을 가속화할 계획이다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "아톰",
+      "evidence": "日 아톰-DNP"
+     },
+     {
+      "value": "DNP",
+      "evidence": "아톰-DNP, 일본산"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "개발·양산 및 사회 구현 공동 추진"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 설계나 공정 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "아톰과 DNP가 각각 개발과 양산 중 어느 역할을 맡고, 부품 공급망은 어떻게 짤 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "bee67ef801af",
+   "title": "기계·로보틱스 | 삼성전자 휴머노이드 진출, 2027년 부품 공급망 재편이 관건 - 네이버 프리미엄콘텐츠",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRXWVV4NHJRT0xJdzVFZ1pOdzlhV3JsQy10cmpsX0xLYXZwaDg3bTV0ZUZ0MGxxX1JjakZlMUctSGwyd0tCNXVkRk5oZ2xEemJwSFlfY3M0UkVxM2pxdU5IamJiZUpIRzg2czcwYmtfcXc4bmlQS2syZkRKYURmS0JfOHVkYnFD?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "Wed, 16 Dec 2026 06:55:00 GMT",
+   "snippet": "기계·로보틱스 | 삼성전자 휴머노이드 진출, 2027년 부품 공급망 재편이 관건 네이버 프리미엄콘텐츠",
+   "score": 8.0,
+   "why": "휴머노이드 부품 공급망 분석",
+   "category_hint": "부품·공급망",
+   "summary": "삼성전자가 휴머노이드 로봇 시장 진출을 추진하는 가운데, 2027년까지 부품 공급망을 어떻게 재편하느냐가 핵심 과제로 꼽히고 있다. 안정적인 부품 수급과 공급망 확보 여부가 양산의 성패를 가를 전망이다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성전자",
+      "evidence": "삼성전자 휴머노이드 진출"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "2027년",
+      "evidence": "2027년 부품 공급망 재편이 관건"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 설계 구조에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공급망 재편이 관건이라고만 언급되었을 뿐 구체적인 병목 구간은 제시되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "삼성전자가 휴머노이드 양산을 시작할 때 핵심 부품의 리드타임을 맞추기 위해 어떤 벤더 이원화 전략을 쓸까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
+  },
+  {
+   "id": "a42e0651d2d2",
+   "title": "몸값 높아진 로봇 부품사들...삼성·LG·현대차가 쟁탈전 벌이는 곳은 - 뉴스버스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4RTNXNGpsaVZLZU5tLTZlZWpTd3Q5am40Zko0RHJmRTJ6WFZJQ0pIbGZtZkwtTXdQeU11eGptUEFWcGU1ZkNwZDYwV2pxYWlOU1lwWVczLW9zZkVGclVqOG9BalVMTnJUclHSAW5BVV95cUxPYmZ0WjdRZmFUa3hTTTBtYzZJbi1jekhCN2FsVndLOHBSMXJCWjRieWpYWEZiNG5EYmhhNWRXUUdyQnNJLVFxejZnUExGbHkyNzlCUVktY3lOSEUtczBvZlFucS1ISmhZMWdGRW05Zw?oc=5",
+   "source": "뉴스버스",
+   "published": "Tue, 15 Dec 2026 16:36:01 GMT",
+   "snippet": "몸값 높아진 로봇 부품사들...삼성·LG·현대차가 쟁탈전 벌이는 곳은 뉴스버스",
+   "score": 8.0,
+   "why": "로봇 부품사 쟁탈전과 수급",
+   "category_hint": "부품·공급망",
+   "summary": "삼성, LG, 현대차 등 대기업들이 로봇 부품사 확보를 위해 치열한 쟁탈전을 벌이고 있다. 로봇 부품의 중요성이 커지면서 관련 공급망의 가치가 높아지고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼성",
+      "evidence": "삼성"
+     },
+     {
+      "value": "LG",
+      "evidence": "LG"
+     },
+     {
+      "value": "현대차",
+      "evidence": "현대차"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정과 관련된 수급 난이도에 대한 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 병목 공정이나 부품 공급 차질에 대한 언급이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이들 대기업이 쟁탈전을 벌이는 핵심 부품의 실제 외주 납기 리드타임은 얼마나 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "5ef5ff159304",
+   "title": "현대모비스, 로봇 부품 생산 시작…제품군 확대·고객 다변화 목표 - 한국아이닷컴",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBidGhPUko3U0lnZGRaeVVvamRfNmlXSURrQ2RLNDZ2VzhnaGV0MVVVelRoejV5WjA4M1RIc0xZVWhZamFURjVLNnFGczhWcTFQVGJwaTRLbGpFRzBKd3hlY3EtMzk1SE5sVU1B0gFvQVVfeXFMTlc1ZzEwX2hoUmh2TkV1elNOY0lSLS05NWkyUlJReFBVUkx6NVBTX0t1cTcwS3NNdm9uX2x3YXEzQkdCaTJvSzhEcG9hUkVmNjBNQVV0THkybmtPT0FpMkg1REhpZmNUU2tRcGVYdVB3?oc=5",
+   "source": "한국아이닷컴",
+   "published": "Wed, 16 Dec 2026 06:50:04 GMT",
+   "snippet": "현대모비스, 로봇 부품 생산 시작…제품군 확대·고객 다변화 목표 한국아이닷컴",
+   "score": 8.0,
+   "why": "로봇 부품 양산 및 생산 개시",
+   "category_hint": "로봇",
+   "summary": "현대모비스가 로봇 부품 생산을 본격적으로 시작하며 제품군 확대와 고객 다변화를 추진한다. 이를 통해 로봇 관련 사업 영역을 넓혀갈 계획이다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대모비스",
+      "evidence": "현대모비스, 로봇 부품 생산 시작"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 부품 생산 시작"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 부품의 종류나 구체적인 양산 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "현대모비스가 기존 차량용 부품 라인에서 로봇 부품을 어떻게 혼류 생산할지, 초기 라인 전환 시 수율은 얼마나 나올까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "bb0db9ff2f34",
+   "title": "[만나봤더니] 우선범 네오오토 연구소장 \"로봇 관절 핵심은 기어\"…투트랙 시장 공략 : 네이버 블로그 - Naver Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXFYYjd5cTZnbGFFOVJPUHprVXVJX0MzYU9YNFNwcFQtM21sRS1hZ3BlTlF1NGlrNER0ZkV4N2RZVzd1TW1lNkNXdzdOS3JCRUNEajV1dTJxSnFraGc1cGFILXFlc1BCajM4Z090clN3OUNMSlg0WWRWZTFOVmNfdk1ZZXBJSEVrMXRfdjI5UQ?oc=5",
+   "source": "Naver Blog",
+   "published": "Wed, 16 Dec 2026 05:40:45 GMT",
+   "snippet": "[만나봤더니] 우선범 네오오토 연구소장 \"로봇 관절 핵심은 기어\"…투트랙 시장 공략 : 네이버 블로그 Naver Blog",
+   "score": 7.0,
+   "why": "로봇 관절 핵심 기어 인터뷰",
+   "category_hint": "부품·공급망",
+   "summary": "네오오토는 로봇 관절의 핵심 부품인 기어 시장을 공략하기 위해 투트랙 전략을 추진하고 있습니다. 연구소를 통해 관련 기술 개발과 양산 준비를 진행 중입니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "네오오토",
+      "evidence": "우선범 네오오토 연구소장"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "우선범 네오오토 연구소장"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목 구간을 유추할 수 있는 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "로봇 관절용 기어를 자체 양산할 때 기존 차량용 부품 공정 라인을 그대로 쓸 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "25b646aa37fc",
+   "title": "Siri Recap Delay: Apple Pulls 2 Watch AI Features - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU2h2ZVMwS3h2LVN1NlZiYlNQOEVGU21Ka3JwOUZoc1hDWi0wb21OVXZpSGZSeXpGNmFTYkF4Wmc1MVBIQmQxNXJSZm1Fb3hTMFpUN3VmQ0RMQXZ5YVRlYkg0RHQwWm1nVXQ4QlRGdHlZbi1rMWJacmM1bFgwZnc4MHpoQlR0QQ?oc=5",
+   "source": "shattered.io",
+   "published": "Tue, 15 Dec 2026 03:51:46 GMT",
+   "snippet": "Siri Recap Delay: Apple Pulls 2 Watch AI Features shattered.io",
+   "score": 7.0,
+   "why": "애플 AI 기능 지연 사례",
+   "category_hint": "AI기기·가전",
+   "summary": "애플이 애플워치의 AI 기능 두 가지를 연기하거나 철회했다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Apple",
+      "evidence": "Apple Pulls 2 Watch AI Features"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 난이도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "소프트웨어 기능 연기가 실제 하드웨어 양산 일정이나 펌웨어 검증에 어떤 영향을 미칠까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성"
+   ]
   }
  ]
 }
