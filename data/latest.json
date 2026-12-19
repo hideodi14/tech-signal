@@ -1,19 +1,75 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T09:49+09:00",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T09:44+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "fcd1fd3a21fc",
-   "title": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월 밀려 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80a3NZN3lvdTBoZ0ZQbUExTGlnSlNhRzRfM2Q2b1h6NDd4cHdORFBoQV9xNElCU21jVnFUWm52SllOUFhtUXA4U3Z4VXZVb0xuMjBSNF8tVXZwSGPSAWBBVV95cUxNYnEwcllfbHRva3J0VWo4QlhiNWc0dkFsQzE5WjdtZUxMMjBxUkdPZUtGSW1RdE4zLWQ5aDNERHhlZ2RlSi0wd0VYTEV3Zks3N1oyXzRGbVRxWVhBY2MtMjY?oc=5",
-   "source": "연합뉴스",
-   "published": "Fri, 18 Dec 2026 00:00:45 GMT",
-   "snippet": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월 밀려 연합뉴스",
+   "id": "4aa4a76b2122",
+   "title": "오픈AI, 스마트 스피커 출시 연기…애플과 공급망 갈등에 발목 - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5bVJfOVFvMWF5TnNiM3JvU3F5c1FSeGN0TE1CYVZ2ZmJUMjZtNUVMWVpLb1ZXX2tERWw5UjlRQWY3b3d2ZVp2QXdZTmhVUjg3d09FNVBiVmtJeVRUdlJxbVBWUmV2cmhaTGo1VF93QkxYWTA?oc=5",
+   "source": "디지털투데이",
+   "published": "Fri, 18 Dec 2026 04:45:26 GMT",
+   "snippet": "오픈AI, 스마트 스피커 출시 연기…애플과 공급망 갈등에 발목 디지털투데이",
+   "score": 10.0,
+   "why": "공급망 갈등으로 인한 출시 연기",
+   "category_hint": "부품·공급망",
+   "summary": "오픈AI가 애플과의 공급망 갈등 문제로 스마트 스피커 출시를 연기했습니다. 구체적인 부품 수급 상황이나 양산 일정은 원문에 언급되지 않았습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 스마트 스피커"
+     },
+     {
+      "value": "애플",
+      "evidence": "애플과 공급망 갈등에 발목"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙이 나와 있지 않아 제조 난이도를 판단할 수 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "공급망 갈등",
+     "reason": "애플과의 공급망 갈등으로 인해 출시가 연기되었다고 언급되어 있다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "부품수급"
+    ],
+    "evidence": "애플과 공급망 갈등에 발목"
+   },
+   "review_question": "애플과의 공급망 갈등이 구체적으로 어떤 부품 조달이나 협력사 라인에 차질을 빚게 한 것일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "88b5edc5e5ab",
+   "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진 - AI타임스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjMGxHcWJpQ196dmVyZzh4VWxlRzRyU2UzZkxUUlhQelkyeG83enVwYTZCZjhad0k5cGoxdzdmQzB6emRkT1k1OGlJallXOGVOZ2VvTVYxN2twOVJVU2FPTjVzTE5RRnFjVXc?oc=5",
+   "source": "AI타임스",
+   "published": "Fri, 18 Dec 2026 07:22:43 GMT",
+   "snippet": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진 AI타임스",
    "score": 9.0,
-   "why": "AI 기기 출시 일정 연기",
+   "why": "하드웨어 출시 일정 연기",
    "category_hint": "AI기기·가전",
-   "summary": "오픈AI의 첫 번째 AI기기 출시가 내년 2월에서 3~4월로 한 차례 더 연기되었습니다. 하드웨어 생산 및 양산 일정에 차질이 생겼을 가능성이 있습니다.",
+   "summary": "오픈AI의 첫 AI 스피커 출시일이 내년 3~4월로 연기되었으며, 기업용 기능 도입도 함께 추진되고 있습니다. 하드웨어 양산 일정에 차질이 생긴 만큼 부품 수급이나 조립 과정에서의 변동 여부를 주시해야 합니다.",
    "category": "AI기기·가전",
    "ai_lenses": [
     "외주 조립·납기"
@@ -22,24 +78,376 @@
     "companies": [
      {
       "value": "오픈AI",
-      "evidence": "오픈AI, 첫 AI기기 출시 또 연기"
+      "evidence": "오픈AI, 첫 AI 스피커"
      }
     ],
     "stage": {
-     "value": "상용판매",
-     "evidence": "첫 AI기기 출시 또 연기"
+     "value": "시제품",
+     "evidence": "첫 AI 스피커 출시 내년 3~4월로 연기"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 제조 및 양산 공정상의 어려움이 언급되지 않았다.",
+     "reason": "원문에 구체적인 양산 공정이나 설계 난이도에 대한 정보가 없습니다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "출시 연기의 구체적인 원인(부품 수급, 조립, 인증 등)이 기재되지 않았다.",
+     "reason": "출시 연기의 구체적인 원인(부품 수급, 외주 생산 등)이 기재되지 않았습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시 일정이 미뤄진 진짜 이유는 초도 물량의 외주 조립 납기 때문일까, 아니면 소프트웨어와 연동된 부품 수급 문제 때문일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "70fc88c0b232",
+   "title": "오픈AI, 첫 AI 기기 출시 또 연기…내년 3∼4월 전망 - BBS불교방송",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYUk1PS2NNdFp3NUphTnZXNUJLNF9PYkRmLS0tZ0M0NU1qV3dZSE4zdjFJd3lIeTNMMDBLSnpZWmdYS3pzTUNuWDhGWm5xaExXcXRIMnNFZmJuNThvTkFPRzBWSVNFZ1dTa05J?oc=5",
+   "source": "BBS불교방송",
+   "published": "Fri, 18 Dec 2026 00:57:48 GMT",
+   "snippet": "오픈AI, 첫 AI 기기 출시 또 연기…내년 3∼4월 전망 BBS불교방송",
+   "score": 9.0,
+   "why": "AI 기기 출시 일정 연기",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 첫 번째 인공지능 하드웨어 기기 출시 시기가 내년 3월에서 4월 사이로 연기될 전망입니다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "설계 양산성",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 첫 AI 기기 출시 또 연기"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "첫 AI 기기 출시 또 연기"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 제조 공정이나 설계 난점에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "출시 연기의 구체적인 원인(부품, 수율, 소프트웨어 등)이 제시되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시가 연기된 진짜 이유가 하드웨어 설계 변경 때문인지, 아니면 부품 수급이나 소프트웨어 완성도 문제인지 파악해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "fcb38502e122",
+   "title": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월로 - KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IVWxSTzduNGVWWldza3hFSG5iWXBuY3lkejZnU21iQmdUWWF4RVNub1g2bUNMZm03YXVtQjVkZlBLUTRtcG9DX1NLb2tuNC03ZUxvcFp2NUFUakk?oc=5",
+   "source": "KBS 뉴스",
+   "published": "Fri, 18 Dec 2026 00:45:00 GMT",
+   "snippet": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월로 KBS 뉴스",
+   "score": 9.0,
+   "why": "첫 하드웨어 양산 및 출시 연기",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 첫 번째 AI기기 출시 일정이 내년 2월에서 3~4월로 다시 연기되었습니다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "출시 또 연기"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 및 양산 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 출시 연기의 구체적인 병목 원인이 기재되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시가 두 차례 연기된 진짜 이유는 부품 수급 문제일까, 아니면 소프트웨어 완성도나 양산 설계 변경 때문일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "ffae4240c799",
+   "title": "오픈AI 첫 AI 기기 출시 또 늦어져⋯이르면 2027년 3~4월 - 포커스온경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT2N1YVlaM294ZENxbE9DNjhpOGhScndOM3NDZW5yQ0NuMEhqd2dhTG5CVlB5LTRWT05tM0MwdXQwNk5mdllvdzdja2N1V205RmFjdTZfNjNoUGxXR3gyQg?oc=5",
+   "source": "포커스온경제",
+   "published": "Fri, 18 Dec 2026 01:09:00 GMT",
+   "snippet": "오픈AI 첫 AI 기기 출시 또 늦어져⋯이르면 2027년 3~4월 포커스온경제",
+   "score": 9.0,
+   "why": "AI 하드웨어 출시 일정 지연",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 첫 번째 하드웨어 기기 출시 일정이 연기되어 2027년 봄으로 예상되고 있습니다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI 첫 AI 기기"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "2027년 3~4월",
+      "evidence": "2027년 3~4월"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 하드웨어 설계나 양산 난이도에 대한 언급이 없습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 출시 지연의 구체적인 원인이나 병목 구간이 언급되지 않았습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 기기 출시가 계속 밀리는 이유가 하드웨어 설계 수정 때문일까, 아니면 파트너사와의 양산 조율 문제 때문일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "7e3fb7012c7c",
+   "title": "오픈AI, 첫 AI 기기 출시 또 연기...내년 3~4월로 밀려 - www.ppss.kr",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42ZHVzRmNBX0QtdGQ3VjlRM1V4RHR2NEtzWl8zeUstU09IWUJwbFZVYmZDTmwyaW9mbFhseU1Xc2o3QV8ydnBmdVAzc284WXJiVmxnNy1jTTdmMjJXM3FDbEhucGU?oc=5",
+   "source": "www.ppss.kr",
+   "published": "Fri, 18 Dec 2026 02:30:00 GMT",
+   "snippet": "오픈AI, 첫 AI 기기 출시 또 연기...내년 3~4월로 밀려 www.ppss.kr",
+   "score": 9.0,
+   "why": "AI 기기 출시 일정 연기",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 첫 AI 기기 출시 일정이 내년 3~4월로 또다시 연기되었습니다. 하드웨어 양산 및 출시 일정 조정 과정에서 차질이 빚어지고 있는 것으로 보입니다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI, 첫 AI 기기 출시 또 연기"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "첫 AI 기기 출시 또 연기"
+    },
+    "numbers": [
+     {
+      "value": "내년 3~4월",
+      "evidence": "내년 3~4월로 밀려"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 난이도나 공정상의 문제에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "출시 연기의 구체적인 원인(부품, 외주, 설계 등)이 제시되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시 일정이 계속 밀리는 진짜 원인이 부품 수급 문제 때문일까, 아니면 외주 공장에서 초도 물량을 못 뽑아내서일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "fbcf8b9f78ee",
+   "title": "애플 생태계 탈피 노린 오픈AI 하드웨어 지연…'맥락 데이터' 확보와 450억 달러 적자 돌파 과제 - 데일리경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hSjJkX25sMTk2YWlCbGVrUUFoajVJdVRobjM4SGJfZExfcGVySXVseERiZDZjN1MzLUg3eHBxdWU4MDdmd1loXzZHOWVLbl95eU4tX1JPN3diTFNwT3VVU1B3ZENnU0hxdjFQdQ?oc=5",
+   "source": "데일리경제",
+   "published": "Fri, 18 Dec 2026 08:51:36 GMT",
+   "snippet": "애플 생태계 탈피 노린 오픈AI 하드웨어 지연…'맥락 데이터' 확보와 450억 달러 적자 돌파 과제 데일리경제",
+   "score": 8.0,
+   "why": "하드웨어 지연과 공급망 이슈",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈AI의 자체 하드웨어 개발이 지연되고 있으며, 맥락 데이터 확보와 막대한 적자 해소가 주요 과제로 꼽히고 있다. 하드웨어 양산 전 단계에서 전략적 병목 현상이 발생하고 있음을 시사한다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "설계 양산성",
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "오픈AI",
+      "evidence": "오픈AI 하드웨어 지연"
+     },
+     {
+      "value": "애플",
+      "evidence": "애플 생태계 탈피 노린"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "하드웨어 지연…'맥락 데이터' 확보"
+    },
+    "numbers": [
+     {
+      "value": "450억 달러",
+      "evidence": "450억 달러 적자 돌파 과제"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "소프트웨어 중심 기업이 독자 AI 하드웨어를 설계하고 양산 체계로 전환하는 과정에서 기술적·구조적 한계에 부딪혔을 가능성이 높다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "맥락 데이터 확보 및 하드웨어 설계 양산성",
+     "reason": "하드웨어 출시가 지연되는 원인으로 데이터 확보와 양산 설계를 위한 리소스 부족이 꼽힌다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "양산전환",
+     "자금"
+    ],
+    "evidence": "오픈AI 하드웨어 지연…'맥락 데이터' 확보와 450억 달러 적자 돌파 과제"
+   },
+   "review_question": "오픈AI가 자체 하드웨어를 실제로 위탁 생산(EMS)에 넘기기 전에 소프트웨어와 칩셋 설계를 안정화할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "714ad9d7d55c",
+   "title": "OpenAI AI Speaker Delay: 2026 Out, 2027 Reveal, 4 Unknowns - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOXVEZmdCS053YTRRZDRXUHUzQ21KQ0xwbTVZZG5UQzNCcklVOVF0a2FYVTZHZEZNYmliXzI0QWJHalJiTF93bC0ycTFXZjQyRU9zRlhubmlzOEdENjBlVW1BLWt1UmtWbVA3SXNiRDFDeUdTcmhnZ29CWW9NWjJlSjB5SnhlR3ZkMTFIcmJ3?oc=5",
+   "source": "shattered.io",
+   "published": "Fri, 18 Dec 2026 04:32:53 GMT",
+   "snippet": "OpenAI AI Speaker Delay: 2026 Out, 2027 Reveal, 4 Unknowns shattered.io",
+   "score": 8.0,
+   "why": "AI 스피커 출시 지연 분석",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈에이아이의 AI 스피커 출시가 2026년에서 2027년으로 연기되었다는 소식이다. 구체적인 제품 스펙과 양산 일정은 아직 확실치 않다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI AI Speaker"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "2026",
+      "evidence": "2026 Out"
+     },
+     {
+      "value": "2027",
+      "evidence": "2027 Reveal"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정이나 기술적 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "일정 지연의 원인에 대한 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시 일정이 연기된 진짜 이유가 하드웨어 설계 변경 때문일까, 소프트웨어 완성도 때문일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "562b38d6cc0e",
+   "title": "OpenAI AI Speaker Reportedly Faces Launch Delay - remio",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWpCZEplREZqT3hkMHNEemh3UmNMcFBpcFJKUDJYSF9LTFkxbzYwa2NzQ2Y1RVZpQmN1VUY3dGNZYTVKTF9IQ1Jfbmd1NHNsNHdCSFFTR0lZLUFIMzRPQUpWTF9uQW5NLTRfbjB2VGFIdUhhQUIzVXlOa2tFWDVET3JvQQ?oc=5",
+   "source": "remio",
+   "published": "Fri, 18 Dec 2026 03:51:44 GMT",
+   "snippet": "OpenAI AI Speaker Reportedly Faces Launch Delay remio",
+   "score": 8.0,
+   "why": "AI 스피커 런칭 지연 보도",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈에이아이의 AI 스피커 출시가 지연되고 있다는 보도가 나왔다. 구체적인 양산 일정이나 지연 사유는 본문에서 확인할 수 없다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "출시 지연에 대한 구체적인 기술적, 양산적 근거가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상에 대한 언급이 없다.",
      "confidence": "낮음"
     }
    },
@@ -48,141 +456,35 @@
     "cause_tags": [
      "납기지연"
     ],
-    "evidence": "첫 AI기기 출시 또 연기…내년 2월→3∼4월 밀려"
+    "evidence": "Faces Launch Delay"
    },
-   "review_question": "출시가 두 번이나 밀린다면 외주 생산 라인과 부품 발주 계획을 처음부터 다시 짜야 할 텐데, 초도 물량 스케줄은 어떻게 조정되고 있을까?",
+   "review_question": "출시 지연의 원인이 하드웨어 부품 수급 문제인지 소프트웨어 완성도 부족인지 확인되었는가?",
    "dropped": 0,
    "programs": [],
-   "ai_lenses_baseline": []
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
   },
   {
-   "id": "acab4d1c09e2",
-   "title": "삼기, 휴머노이드 상체 프레임 '6배 증가' 추가 발주…\"양산 공급 청신호\" - 프라임경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JcERGNXRreW53MnNCMGFHX1RBUUJWTGdoOUkzMlhHRjZ6RjFad0t2c1hiVmRNekNzV01MTTBBeWVCblNEYUxUWm5MYUlYM2FtbHphUjAxUlpMcHRLUi11SUVDWU9vdjdEbFNiTA?oc=5",
-   "source": "프라임경제",
-   "published": "Thu, 17 Dec 2026 00:03:09 GMT",
-   "snippet": "삼기, 휴머노이드 상체 프레임 '6배 증가' 추가 발주…\"양산 공급 청신호\" 프라임경제",
-   "score": 9.0,
-   "why": "로봇 프레임 추가 발주 양산",
-   "category_hint": "로봇",
-   "summary": "삼기가 휴머노이드 상체 프레임의 추가 발주 물량을 6배 늘리며 양산 공급에 청신호가 켜졌습니다. 부품 공급 확대에 따라 외주 조립 및 양산 체계의 대응 능력이 중요해질 것으로 보입니다.",
-   "category": "로봇",
+   "id": "f23bb50e979d",
+   "title": "Gentex eyes new revenue streams with US electronics manufacturing unit - Crain's Grand Rapids Business",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMEViNU9OU1AxRTBQRWhJd2YzR0dQenhrdFlUanVwZ0NSeFJoazVNNVF5LVIxWkNSWWpsZ3EzVmZ4cEtmQ2ZwWEo4LXJtZkRFTHFkbUpFVVRVZ0toMFprSzVCdzNmWGJnVkxCMUQwX3QwS2t3R09ndDlfa3dQTnlmWUp5OGxQTlhpMlhjWUhuYWJGVmZuWnU1M2Zzd1hCTHA1TjIyMGpBX3FXVnMtVUFLMXlxWV9YSFQ4SkRiMjlGWjA0bmR0dUE?oc=5",
+   "source": "Crain's Grand Rapids Business",
+   "published": "Fri, 18 Dec 2026 13:57:00 GMT",
+   "snippet": "Gentex eyes new revenue streams with US electronics manufacturing unit Crain's Grand Rapids Business",
+   "score": 7.0,
+   "why": "전자제품 위탁 제조 유닛 확장",
+   "category_hint": "외주생산·EMS",
+   "summary": "젠텍스가 미국 전자제품 제조 사업 부문을 통해 새로운 수익원을 모색하고 있다.",
+   "category": "외주생산·EMS",
    "ai_lenses": [
-    "부품 수급",
     "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "삼기",
-      "evidence": "삼기, 휴머노이드 상체 프레임 '6배 증가'"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "\"양산 공급 청신호\""
-    },
-    "numbers": [
-     {
-      "value": "6배",
-      "evidence": "'6배 증가' 추가 발주"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "중간",
-     "reason": "발주 물량이 6배 증가함에 따라 급증한 물량을 맞추기 위한 공정 대응이 필요합니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 병목 공정에 대한 언급이 없습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "상체 프레임 발주가 6배 늘었는데, 우리 외주 라인과 협력사들이 이 물량을 리드타임 안에 소화할 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "양산 단가"
-   ]
-  },
-  {
-   "id": "e1fdae18f5cd",
-   "title": "OpenAI Ive Device Delayed to 2027: What Changes Now - shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTTZXN0ZoQzhUWWJzV0E1bFR4a2lxckFYeC1iUnphWUhveldxZllabjJxbndhUWVBR2tacUdIX25vb0NjMS1nNTcyVi1HSnFKWTdLZUVEendKbmh5VEl1OVZraEFObUhvR2pZOEoxUVlKOURRZld1V1cxWTVrRjlGMFgyY2tKMThLLUNqYTJXOVFuekI1ZkpIam9uQ2hDeEtaWG5v?oc=5",
-   "source": "shattered.io",
-   "published": "Thu, 17 Dec 2026 16:14:39 GMT",
-   "snippet": "OpenAI Ive Device Delayed to 2027: What Changes Now shattered.io",
-   "score": 9.0,
-   "why": "오픈AI 기기 출시 지연",
-   "category_hint": "AI기기·가전",
-   "summary": "OpenAI와 Jony Ive가 협력하여 개발 중인 하드웨어 기기의 출시가 2027년으로 연기되었다. 디자인과 양산 과정에서의 일정 조정이 반영된 것으로 보인다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "OpenAI",
-      "evidence": "OpenAI Ive Device"
-     }
-    ],
-    "stage": {
-     "value": "시제품",
-     "evidence": "Delayed to 2027"
-    },
-    "numbers": [
-     {
-      "value": "2027",
-      "evidence": "Delayed to 2027"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 설계나 양산 공정 관련 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "일정 지연의 구체적인 원인이 언급되지 않았다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "출시 시점이 2027년으로 연기된 주된 원인이 하드웨어 설계 변경에 있는지 부품 수급에 있는지 파악해야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "설계 양산성",
-    "수요·시장성"
-   ]
-  },
-  {
-   "id": "4eedeb3774d5",
-   "title": "기업용 활용 방안 검토로 OpenAI 스마트 스피커 출시가 연기된 것으로 알려져 - Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUEhnbURVLWNDVlhXc0JHUG1taHhHaTlPRVF5ZWp4eGkxSFJIYnMtalJ4Y2Q3LTF3RWl1RzFFNWdnOS1yRFZxeExVVkFBZTIwZV9nckpHRUk1ZEYzZThYTnZlb0dYQjBnUENzVnA2MUV3QVJudU96bXhmcG5aYzFjVU96SDVEYklOblBoVk9acnljYk9PLVE?oc=5",
-   "source": "Unite.AI",
-   "published": "Thu, 17 Dec 2026 22:07:10 GMT",
-   "snippet": "기업용 활용 방안 검토로 OpenAI 스마트 스피커 출시가 연기된 것으로 알려져 Unite.AI",
-   "score": 8.0,
-   "why": "스마트 스피커 출시 연기",
-   "category_hint": "AI기기·가전",
-   "summary": "OpenAI의 스마트 스피커 출시가 기업용 활용 방안 검토로 인해 연기된 것으로 전해졌다. 출시 일정 조정에 따라 향후 양산 및 시장 투입 시점도 영향을 받을 것으로 보인다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "OpenAI",
-      "evidence": "OpenAI 스마트 스피커 출시가"
+      "value": "Gentex",
+      "evidence": "Gentex eyes new revenue streams"
      }
     ],
     "stage": null,
@@ -191,304 +493,18 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "출시 연기 사유가 기업용 활용 방안 검토 때문이며 구체적인 양산 난이도나 설계 정보가 없다.",
+     "reason": "원문에 제조 난이도나 수량에 대한 구체적인 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 수 있는 공정이나 부품 정보가 없다.",
+     "reason": "원문에서 구체적인 생산 병목 구간을 확인할 수 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "출시 연기가 단순 스펙 변경 때문인지, 아니면 양산 라인 재조율까지 포함된 건지 파악해야 외주 생산업체 납기를 맞출 수 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "a23713052c12",
-   "title": "로봇산업 공급망 잇는다…개발·실증·양산의 집적화 - 포쓰저널",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oU1ltNGxfYlBDMXhjUzhUME5hZktRUEVCR3JqOExzbFRZWEV6SXF6VUVfMnJiZHVfYzhQeTVnTEhnUWh1STdfTlZKXzlCNHQtc2FyeWlSNEVMUDZpS2pJUFJNYTM?oc=5",
-   "source": "포쓰저널",
-   "published": "Thu, 17 Dec 2026 09:03:31 GMT",
-   "snippet": "로봇산업 공급망 잇는다…개발·실증·양산의 집적화 포쓰저널",
-   "score": 8.0,
-   "why": "로봇 공급망 및 양산 집적화",
-   "category_hint": "로봇",
-   "summary": "로봇산업의 공급망을 연결하기 위해 개발, 실증, 양산을 집적화하는 방안이 추진된다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 양산 과정에서의 구체적인 난이도 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 병목 구간을 유추할 만한 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "개발부터 양산까지 집적화한다면 외주 부품 수급과 조립 라인 연계에서 어떤 공정이 먼저 병목이 될까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "3619e7c44bc9",
-   "title": "현대차 아틀라스 2028년 투입… 완성차 로봇 양산 경쟁 - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BUjZhWHYzX0lTUkJyV1cwaWNqSVBPTi1VZDBUbWJCSmJETzlvNXc2OGt1a3FxU0lBcnIwZ2t4NHJiNHEyNkhDSjQ5VQ?oc=5",
-   "source": "재경일보",
-   "published": "Thu, 17 Dec 2026 03:50:29 GMT",
-   "snippet": "현대차 아틀라스 2028년 투입… 완성차 로봇 양산 경쟁 재경일보",
-   "score": 8.0,
-   "why": "완성차 로봇 양산 경쟁",
-   "category_hint": "로봇",
-   "summary": "현대차가 2028년 아틀라스 투입을 예고하며 완성차 업계의 로봇 양산 경쟁이 본격화되고 있다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "현대차",
-      "evidence": "현대차 아틀라스 2028년 투입"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "완성차 로봇 양산 경쟁"
-    },
-    "numbers": [
-     {
-      "value": "2028년",
-      "evidence": "아틀라스 2028년 투입"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 양산 과정에서의 기술적 난이도나 세부 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문이 너무 짧아 구체적인 병목 공정을 유추할 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "2028년 투입 목표라면 현재 시제품 단계에서 부품 수급과 양산 라인 설계를 어떻게 준비하고 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "수요·시장성"
-   ]
-  },
-  {
-   "id": "9a968a347323",
-   "title": "Czech CircuitNinja Raises €600K to Produce Prototype Circuit Boards Within 24 Hours - The Recursive",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODZNdTRQVkRkcS0tT2NWR2JieERUZE5TTDJBbG9tWnNxalVRNkZXRk5nZ2taTFUwYkFQUENmUVpyQUVMRUlFTWhVSXFjb1lqZi1lVFl3bFdIRExobkVvUWZRVmhvaWFKQnQ2Y3c5TDJ6dURaTUFOeHRENml0c0NHUGk0eFk0N1JVaVRxSG84TS13U2pvbjFENXFIcGxDd1JwM1B5d0xvRTJKNTBGN1pMQ3VNXy1WZw?oc=5",
-   "source": "The Recursive",
-   "published": "Wed, 16 Dec 2026 15:45:41 GMT",
-   "snippet": "Czech CircuitNinja Raises €600K to Produce Prototype Circuit Boards Within 24 Hours The Recursive",
-   "score": 8.0,
-   "why": "시제품 회로기판 제작 스타트업",
-   "category_hint": "HW스타트업",
-   "summary": "체코의 회로기판 제작 스타트업 CircuitNinja가 24시간 내 프로토타입 회로기판 생산을 위해 60만 유로를 조달했습니다.",
-   "category": "HW스타트업",
-   "ai_lenses": [
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "CircuitNinja",
-      "evidence": "CircuitNinja"
-     }
-    ],
-    "stage": {
-     "value": "시제품",
-     "evidence": "Prototype Circuit Boards"
-    },
-    "numbers": [
-     {
-      "value": "€600K",
-      "evidence": "Raises €600K"
-     },
-     {
-      "value": "24 Hours",
-      "evidence": "Within 24 Hours"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 정보가 없습니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 24시간 내 프로토타입 제작 시 발생할 수 있는 병목 요인이 언급되지 않았습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "24시간 내에 프로토타입 회로기판을 뽑아낸다는데, 소량 다품종 생산에서 부품 수급과 PCB 패널 가공 리드타임은 어떻게 맞출까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "0d94e9f4a133",
-   "title": "LG전자, 애플과 스마트홈 기기 본격 판매…삼성도 오픈AI·구글 협력, 中 추격 속 가전업계 합종연횡 - 뉴시스",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05OU1QeEV3NGpBOXhPUTl3ZUtRVGpXei1hYUMtaU94NHhLdVVQQXBsYkNNUGZ4c1F0ZjdmeW9LZW9tVENaVVVIRzhrcjltaGxTOVVjdzUtSjlzMmZkTEdZNNIBeEFVX3lxTFA4Q21DNXdWV3BnaDlYbXZCWkFWSHlnZEhZQlpsYXpHbTQ1MzdDMDcyQVI4LU0taWZrX2dEcHZ5bFY5LU9ySUszS1hJeFN6U0ZKVVNwcEY0UndvajhiV1VhSXBXUHBSZXNnSUY2RGxoT01XQk11WktlOQ?oc=5",
-   "source": "뉴시스",
-   "published": "Thu, 17 Dec 2026 08:55:45 GMT",
-   "snippet": "LG전자, 애플과 스마트홈 기기 본격 판매…삼성도 오픈AI·구글 협력, 中 추격 속 가전업계 합종연횡 뉴시스",
-   "score": 6.0,
-   "why": "스마트홈 기기 판매 협력",
-   "category_hint": "AI기기·가전",
-   "summary": "LG전자가 애플과 협력하여 스마트홈 기기를 본격적으로 판매하며, 삼성전자도 오픈AI 및 구글과 협력하는 등 가전업계의 합종연횡이 가속화되고 있다. 중국 기업들의 거센 추격 속에서 글로벌 가전사들이 생존을 위한 전략적 제휴를 확대하는 양상이다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [
-    "수요·시장성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "LG전자",
-      "evidence": "LG전자, 애플과 스마트홈 기기"
-     },
-     {
-      "value": "애플",
-      "evidence": "LG전자, 애플과 스마트홈 기기"
-     },
-     {
-      "value": "삼성",
-      "evidence": "삼성도 오픈AI·구글 협력"
-     }
-    ],
-    "stage": {
-     "value": "상용판매",
-     "evidence": "스마트홈 기기 본격 판매"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 및 양산 난이도와 관련된 구체적인 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 생산이나 공급망 병목을 유발할 만한 구체적인 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "애플 및 빅테크와의 플랫폼 연동 과정에서 가전 양산 라인의 소프트웨어 검증 리드타임이 얼마나 늘어날까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "c5da38b92c84",
-   "title": "Avoiding the eCOA Implementation Mistakes That Delay Study Startup - Applied Clinical Trials Online",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUhoTXJ4bE9zWTM5Qm53WjY2R0pEWU1Tald0cHQ5NU1jWVpFMThpRFdRVEZLaGtUaVhoUFJYYkdBZXlMZmJSSllIeHpNbExFUUJXWTM0MU9yNU03cjRNY1pBYmdmOEpESHhDTXNDZjNUelpadzVDeXp1R3BkYmJXcldOMzZEb2dwN1JPVnVQbmF6LVNMU1Nhb25HTHJ5S2FSNzlhcDloT1M2Zw?oc=5",
-   "source": "Applied Clinical Trials Online",
-   "published": "Thu, 17 Dec 2026 18:37:51 GMT",
-   "snippet": "Avoiding the eCOA Implementation Mistakes That Delay Study Startup Applied Clinical Trials Online",
-   "score": 1.0,
-   "why": "임상 시험 소프트웨어 관련",
-   "category_hint": "기타",
-   "summary": "임상 시험 시작을 지연시키는 eCOA 구축 오류를 피하는 방법에 대한 안내입니다. 본문에서는 구체적인 수치나 양산 관련 정보가 언급되지 않습니다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "하드웨어 양산이나 제조와 관련된 내용이 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "제조 및 공급망 병목을 유추할 근거가 없다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "소프트웨어 도입 지연이 하드웨어 제조 일정에 어떤 영향을 미칠까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "46020d10c7a0",
-   "title": "양산부산대병원 김휘곤 교수, 산부인과 로봇수술 1,500례 돌파…부울경 첫 기록 - 인디포커스",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeXFVR3U5MWo3ZnpEYy1qV1VzTHp5NVFGWE9aV2JyeWhrdmlEeG5uc2VURlRzZHdSTzdROVdRVnJqcUJxU0sydHpJMU42TjBkTXBLOF9PWGVrNE5SSHc4OGZrV2Zud0pkZkZDalpUY29BZTNiT181SDBDMHhpY3hHRk04aTR6SVozbXBNQkdoWjg?oc=5",
-   "source": "인디포커스",
-   "published": "Thu, 17 Dec 2026 11:23:00 GMT",
-   "snippet": "양산부산대병원 김휘곤 교수, 산부인과 로봇수술 1,500례 돌파…부울경 첫 기록 인디포커스",
-   "score": 0.0,
-   "why": "병원 로봇수술 실적 기사",
-   "category_hint": "기타",
-   "summary": "양산부산대병원의 김휘곤 교수가 부울경 지역 최초로 산부인과 로봇수술 1,500례를 돌파했다.",
-   "category": "기타",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "양산부산대병원",
-      "evidence": "양산부산대병원 김휘곤 교수"
-     }
-    ],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "1,500례",
-      "evidence": "로봇수술 1,500례 돌파"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조, 양산, 부품 관련 정보가 전혀 없다.",
-     "confidence": "높음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병원 수술 실적에 관한 내용으로 제조 병목과 무관하다.",
-     "confidence": "높음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "의료 장비 도입 및 수술 실적 기사인데 제조·양산 관점에서 어떤 점을 봐야 할까?",
+   "review_question": "미국 내 전자제품 제조 시설을 신설하거나 확장할 때 기존 공급망과 생산 라인 이관에서 어떤 문제가 생길까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
