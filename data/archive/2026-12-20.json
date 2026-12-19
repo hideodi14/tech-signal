@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T08:55+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "3b83ba32bb66",
+   "title": "Gentex eyes new revenue streams with US electronics manufacturing unit - Crain's Detroit Business",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1J3V0xRVkJFSkVtWjFINUkwY2pTNUpZRjJ1VlRJNmpCZ3hDUEdPREJNcjJKcUktWm5QV0VaLUtRYW45SlVuT05iU294N0U5emp3UUctVGtiYnZzSEJ0dzFrRXZ1ZFV1ZDFxN3RnMDV0bmphVmhyLTQ2SDMtUENyRzc1Q1prak0zdDlUX0hROWJmRlhEa3YwdnM2b2ZmYmpOMjM3Zm5MYWwyUXk5MFYwV2JGczBuYmtaSF9oUW9uQS0?oc=5",
+   "source": "Crain's Detroit Business",
+   "published": "Fri, 18 Dec 2026 13:57:00 GMT",
+   "snippet": "Gentex eyes new revenue streams with US electronics manufacturing unit Crain's Detroit Business",
+   "score": 7.0,
+   "why": "전자제조 시설을 통한 양산 확대",
+   "category_hint": "외주생산·EMS",
+   "summary": "젠텍스가 미국 내 전자제품 제조 사업부를 통해 새로운 수익원을 모색하고 있다. 구체적인 양산 계획이나 생산 품목은 원문에 언급되지 않았다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Gentex",
+      "evidence": "Gentex eyes new revenue streams"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 제조 품목과 양산 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 수 있는 정보가 부족하다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 미국 내 전자 제조 시설이 기존 젠텍스 자사 물량을 소화하는 구조인가, 아니면 외부 EMS 수주를 받겠다는 뜻인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "c66d0e2f6494",
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTEo3V2tNRmtyYnN4RFB4REx0QjhoNUlQLTd1V21wdEo5UWNweWdVaGtUcURpaDZ0TklMTl9GcGU2d1VQQ0dYaHoycUl6VFZSYnVqMWtUTWx0bGVmNU15dk5VVk9yTURSWnZxTm0ydjI1LVV2NXNVRFJHSGozOHZ1YUtGOGVLeEh3bUlQLVBhZ1BZVWZVUXNTa1VOMU5oaFBLQ1ZiMTEzZjBRVTMta00wS0l2MWc2LV9DTW14T09aMWRLY0FFRmN5UElxb3hweFduZHJZR0JITmp6Q0wtMnZYRWFoLVRxWWVxVkJlelZSbVNreEFOYURoR1lZelU0cC0xc1FheV9RSExDc2Y1aklnZzU1cVRjNDdzWE9KOFdDYTN0UldBdnlZYVdnbGZpX1AyeTVlUUt3?oc=5",
+   "source": "다나와 자동차",
+   "published": "Sat, 19 Dec 2026 11:38:13 GMT",
+   "snippet": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "score": 0.0,
+   "why": "관련 없는 자동차 플랫폼 광고",
+   "category_hint": "기타",
+   "summary": "다나와 자동차는 자동차 전문 견적 및 가격비교 서비스를 제공하는 플랫폼이다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "제조 및 양산과 관련된 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "생산 병목을 유추할 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 플랫폼과 연계된 제조 부품이나 하드웨어 공급망 정보가 따로 있나?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
