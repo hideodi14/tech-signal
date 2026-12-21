@@ -1,87 +1,208 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T08:55+09:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:32+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "3b83ba32bb66",
-   "title": "Gentex eyes new revenue streams with US electronics manufacturing unit - Crain's Detroit Business",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS1J3V0xRVkJFSkVtWjFINUkwY2pTNUpZRjJ1VlRJNmpCZ3hDUEdPREJNcjJKcUktWm5QV0VaLUtRYW45SlVuT05iU294N0U5emp3UUctVGtiYnZzSEJ0dzFrRXZ1ZFV1ZDFxN3RnMDV0bmphVmhyLTQ2SDMtUENyRzc1Q1prak0zdDlUX0hROWJmRlhEa3YwdnM2b2ZmYmpOMjM3Zm5MYWwyUXk5MFYwV2JGczBuYmtaSF9oUW9uQS0?oc=5",
-   "source": "Crain's Detroit Business",
-   "published": "Fri, 18 Dec 2026 13:57:00 GMT",
-   "snippet": "Gentex eyes new revenue streams with US electronics manufacturing unit Crain's Detroit Business",
-   "score": 7.0,
-   "why": "전자제조 시설을 통한 양산 확대",
-   "category_hint": "외주생산·EMS",
-   "summary": "젠텍스가 미국 내 전자제품 제조 사업부를 통해 새로운 수익원을 모색하고 있다. 구체적인 양산 계획이나 생산 품목은 원문에 언급되지 않았다.",
-   "category": "외주생산·EMS",
+   "id": "aed0794a14c7",
+   "title": "휴머노이드 양산 경쟁 본격화…한국피아이엠, MIM 기술로 글로벌 시장 공략 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBubjFHSWdkWEstY2VnYTBiMHBzZDVhZXRoNE45b0dwSUNlaEwzSDlTekItM3FfcFBTeEZWNVVXbW9PaDduc0c5NmxCNDJlRGR4eHhjNU9LMk5yVzct?oc=5",
+   "source": "뉴스핌",
+   "published": "Sun, 20 Dec 2026 23:52:00 GMT",
+   "snippet": "휴머노이드 양산 경쟁 본격화…한국피아이엠, MIM 기술로 글로벌 시장 공략 뉴스핌",
+   "score": 9.0,
+   "why": "부품 기술과 휴머노이드 양산 직결",
+   "category_hint": "로봇",
+   "summary": "한국피아이엠이 금속 사출 성형(MIM) 기술을 바탕으로 휴머노이드 양산 경쟁에 대응하여 글로벌 시장을 공략하고 있습니다. 로봇 부품 제조 공정의 효율화와 양산성에 기여할 것으로 기대됩니다.",
+   "category": "로봇",
    "ai_lenses": [
-    "외주 조립·납기"
+    "설계 양산성",
+    "양산 단가"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "Gentex",
-      "evidence": "Gentex eyes new revenue streams"
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, MIM 기술로 글로벌 시장 공략"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "휴머노이드 양산 경쟁 본격화"
+    },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 제조 품목과 양산 공정 정보가 없다.",
+     "reason": "원문에 구체적인 양산 난이도나 공정 상의 수율 관련 정보가 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 공정을 유추할 수 있는 정보가 부족하다.",
+     "reason": "원문에 병목 구간을 유추할 만한 상세 내용이 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "이 미국 내 전자 제조 시설이 기존 젠텍스 자사 물량을 소화하는 구조인가, 아니면 외부 EMS 수주를 받겠다는 뜻인가?",
+   "review_question": "MIM 기술로 만든 로봇 부품이 실제 양산 단계에서 요구하는 강도와 정밀도를 얼마나 안정적으로 유지할 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "외주 조립·납기"
+    "양산 단가",
+    "설계 양산성"
    ]
   },
   {
-   "id": "c66d0e2f6494",
-   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPTEo3V2tNRmtyYnN4RFB4REx0QjhoNUlQLTd1V21wdEo5UWNweWdVaGtUcURpaDZ0TklMTl9GcGU2d1VQQ0dYaHoycUl6VFZSYnVqMWtUTWx0bGVmNU15dk5VVk9yTURSWnZxTm0ydjI1LVV2NXNVRFJHSGozOHZ1YUtGOGVLeEh3bUlQLVBhZ1BZVWZVUXNTa1VOMU5oaFBLQ1ZiMTEzZjBRVTMta00wS0l2MWc2LV9DTW14T09aMWRLY0FFRmN5UElxb3hweFduZHJZR0JITmp6Q0wtMnZYRWFoLVRxWWVxVkJlelZSbVNreEFOYURoR1lZelU0cC0xc1FheV9RSExDc2Y1aklnZzU1cVRjNDdzWE9KOFdDYTN0UldBdnlZYVdnbGZpX1AyeTVlUUt3?oc=5",
-   "source": "다나와 자동차",
-   "published": "Sat, 19 Dec 2026 11:38:13 GMT",
-   "snippet": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
-   "score": 0.0,
-   "why": "관련 없는 자동차 플랫폼 광고",
-   "category_hint": "기타",
-   "summary": "다나와 자동차는 자동차 전문 견적 및 가격비교 서비스를 제공하는 플랫폼이다.",
-   "category": "기타",
+   "id": "5321e1fb8093",
+   "title": "삼현, 장중 8만8200원 찍고 하락 전환…로봇 양산 성과가 관건 - CBC뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hMHk1MVdlWGFkR1BTMF9vOTRlQTFweWlVQ3BDQWlQU19Rd2ZLOVR1WTc0RENPTF9ZZm1IcmNLSVFOUG42QjJwVlc1aTdScUhvdm9KR2w0TXJtZkZPZWw2QzhMaDJJY0JP?oc=5",
+   "source": "CBC뉴스",
+   "published": "Sun, 20 Dec 2026 02:48:00 GMT",
+   "snippet": "삼현, 장중 8만8200원 찍고 하락 전환…로봇 양산 성과가 관건 CBC뉴스",
+   "score": 8.0,
+   "why": "실제 양산 성과가 주가와 직결",
+   "category_hint": "부품·공급망",
+   "summary": "삼현의 주가가 장중 하락 전환한 가운데, 향후 로봇 부문의 양산 성과가 주요 변수로 작용할 전망이다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "삼현",
+      "evidence": "삼현, 장중 8만8200원 찍고 하락 전환"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 성과가 관건"
+    },
+    "numbers": [
+     {
+      "value": "8만8200원",
+      "evidence": "장중 8만8200원 찍고 하락 전환"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 로봇 부품의 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상이나 생산 차질을 유발할 구체적인 원인에 대한 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "삼현이 로봇용 부품을 실제 양산 라인에 태울 때 외주 조립품의 수율은 어떻게 잡을 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "c090f7af9b9e",
+   "title": "[로봇 시장 결산] 55만원부터 9억원까지 로봇 양산 '밀물'...다음 무대는 CES 2027 - 빅데이터뉴스",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtZTBPTFM0aC15YzRmVmlmdlJ2aWpoczdGUnJXYWd0LUpubk5kVXBHN2xDOExQamNlNkozcVhySHE1QnFjUGFYQ3p5YS1fZTNCLTFpQXdYV3FGdk5FelhUSW1TM0gyZThpY01fTHdpaDlUYlQzZ1lITnZjenE?oc=5",
+   "source": "빅데이터뉴스",
+   "published": "Sun, 20 Dec 2026 00:00:00 GMT",
+   "snippet": "[로봇 시장 결산] 55만원부터 9억원까지 로봇 양산 '밀물'...다음 무대는 CES 2027 빅데이터뉴스",
+   "score": 7.0,
+   "why": "로봇 양산 트렌드 조명",
+   "category_hint": "로봇",
+   "summary": "로봇 시장에서 다양한 가격대의 제품 양산이 활발하게 이어지고 있다. 다음 주요 무대는 CES 2027이 될 예정이다.",
+   "category": "로봇",
    "ai_lenses": [],
    "extracted": {
     "companies": [],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 '밀물'"
+    },
+    "numbers": [
+     {
+      "value": "55만원",
+      "evidence": "55만원부터"
+     },
+     {
+      "value": "9억원",
+      "evidence": "9억원까지"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정의 기술적 난이도나 세부 공정에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목 구간이나 공급망 문제에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "저가형부터 고가형까지 가격 스펙트럼이 넓은데, 초저가 라인업의 양산 단가를 맞추려면 어떤 부품과 공정을 타협해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "85985731acd3",
+   "title": "DI동일, 섬유·이차전지 이어 로봇 제조업 진출…'DI로보틱스' 설립 - 팍스경제TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OLTFqSl9DOWZYcXdwUklNSW9hWFpfRjNrUi1ZQ3hibGsxcEJsQkFrYUFFNWdXYnI5SkZuRkc1QnVaeUp0UGRvTEU2djA3eWI0V1VsaDJzQ2xOOWFXYmZqVHVMRkloVUU?oc=5",
+   "source": "팍스경제TV",
+   "published": "Mon, 21 Dec 2026 00:25:29 GMT",
+   "snippet": "DI동일, 섬유·이차전지 이어 로봇 제조업 진출…'DI로보틱스' 설립 팍스경제TV",
+   "score": 4.0,
+   "why": "신사업 진출 발표라 지켜봐야 함",
+   "category_hint": "로봇",
+   "summary": "DI동일이 섬유와 이차전지에 이어 로봇 제조업에 진출하기 위해 신규 법인 DI로보틱스를 설립했습니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "DI동일",
+      "evidence": "DI동일, 섬유·이차전지 이어 로봇 제조업 진출"
+     },
+     {
+      "value": "DI로보틱스",
+      "evidence": "'DI로보틱스' 설립"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 제조업 진출…'DI로보틱스' 설립"
+    },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "제조 및 양산과 관련된 정보가 없다.",
-     "confidence": "높음"
+     "reason": "신규 법인 설립 외에 구체적인 로봇 양산 공정이나 부품 수급에 대한 정보가 없다.",
+     "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "생산 병목을 유추할 정보가 없다.",
-     "confidence": "높음"
+     "reason": "생산 라인 구축이나 조립 협력사에 관한 내용이 없다.",
+     "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "이 플랫폼과 연계된 제조 부품이나 하드웨어 공급망 정보가 따로 있나?",
+   "review_question": "신규 법인이 로봇 제조업에 진출할 때 초기 조립 라인과 외주처는 어떻게 확보할 계획일까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
