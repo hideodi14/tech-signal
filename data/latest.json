@@ -1,91 +1,81 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T11:45+09:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:29+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "3302c138e228",
-   "title": "에니아이·DI동일 맞손… 수출용 조리로봇 양산 추진 - IT조선",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tMmhfYVlKV1daV1NkM0Y5RzdJMmdGb0hJUXAyelhhLVMzSjU3enVSWXRKZU44NzU1VWVNM18wU1JQQm1jN05zYUZJb21McFAwSnE4eXRVVEtsWEwxWFJ3d1AwTmstbU11MjBGc2JsSU7SAXRBVV95cUxQNXhWSU5QZkYtdk9Pb1VJZFdqazRuM0ZXeWxtMDlUSlN3NzFTZ1cyWW9wX1ZfTHFFNUdKX1pnZV9xQ0Y3NzBTRzl6RFNmaG1hclpMUTdJcW5pVGVYLThpanVWR1BtR0R4UU02T0N4bDNhendLTQ?oc=5",
-   "source": "IT조선",
-   "published": "Sun, 20 Dec 2026 21:50:00 GMT",
-   "snippet": "에니아이·DI동일 맞손… 수출용 조리로봇 양산 추진 IT조선",
-   "score": 9.0,
-   "why": "조리로봇 실제 양산 추진",
-   "category_hint": "로봇",
-   "summary": "에니아이가 DI동일과 손을 잡고 수출용 조리로봇 양산에 나섭니다. 양사의 협력을 통해 해외 시장을 겨냥한 로봇 생산 체계를 구축할 예정입니다.",
-   "category": "로봇",
+   "id": "b0adca39e607",
+   "title": "Shortage of Precision Semiconductor Parts; Lead Times for Some Japanese Components Reach 40 Months - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVExpYlJrbzBtUjZfeUg3bnFWVUNJMFl3Q0xXdGNoQ2x0aG5GYXFpVmdESjVhNnRmTTNOUExzcGdsV2dGcFdENWE0ampKT19hOTdRTVIxY3ViXzdodm16Zi1n?oc=5",
+   "source": "재경일보",
+   "published": "Tue, 22 Dec 2026 11:00:08 GMT",
+   "snippet": "Shortage of Precision Semiconductor Parts; Lead Times for Some Japanese Components Reach 40 Months 재경일보",
+   "score": 10.0,
+   "why": "반도체 부품 품귀 및 40개월 리드타임",
+   "category_hint": "부품·공급망",
+   "summary": "일부 일본산 정밀 반도체 부품의 품귀 현상으로 인해 리드타임이 최대 40개월에 달하고 있습니다. 안정적인 부품 수급을 위한 공급망 관리와 대체선 확보가 시급한 상황입니다.",
+   "category": "부품·공급망",
    "ai_lenses": [
-    "외주 조립·납기",
-    "양산 단가"
+    "부품 수급"
    ],
    "extracted": {
-    "companies": [
+    "companies": [],
+    "stage": null,
+    "numbers": [
      {
-      "value": "에니아이",
-      "evidence": "에니아이·DI동일 맞손"
-     },
-     {
-      "value": "DI동일",
-      "evidence": "에니아이·DI동일 맞손"
+      "value": "40 Months",
+      "evidence": "Reach 40 Months"
      }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "수출용 조리로봇 양산 추진"
-    },
-    "numbers": []
+    ]
    },
    "estimated": {
     "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 언급이 없다.",
-     "confidence": "낮음"
+     "value": "높음",
+     "reason": "핵심 반도체 부품의 리드타임이 40개월에 달해 원활한 생산 일정 수립이 어렵기 때문입니다.",
+     "confidence": "높음"
     },
     "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 공급망이나 생산 과정의 병목을 유추할 수 있는 정보가 없다.",
-     "confidence": "낮음"
+     "value": "부품 수급",
+     "reason": "일본산 정밀 반도체 부품의 공급 부족과 장기 리드타임이 전체 조립 공정의 병목으로 작용합니다.",
+     "confidence": "높음"
     }
    },
    "program_ids": [],
-   "failure_case": null,
-   "review_question": "DI동일이 조리로봇 외주 조립을 맡는다면 기존에 하던 사업과 공정 라인이 얼마나 겹치지 않아서 설비 투자가 얼마나 들어가려나?",
+   "failure_case": {
+    "cause_tags": [
+     "부품수급",
+     "납기지연"
+    ],
+    "evidence": "Lead Times for Some Japanese Components Reach 40 Months"
+   },
+   "review_question": "특정 일본산 부품 리드타임이 40개월이면 사전에 대체 부품을 승인받아 두지 않았을 때 생산 라인이 멈추는 것을 어떻게 막을 것인가?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "외주 조립·납기",
-    "수요·시장성"
+    "부품 수급"
    ]
   },
   {
-   "id": "24b2dcf76e21",
-   "title": "DI동일·에니아이, 로봇 생산 합작법인 DI로보틱스 설립 [로보 인사이트] - 서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxOUczdjN1VmpnWko0N2RBMlo1VGFkYXh0NWxjM01ZVHJrYXRYcTJ3T09ZM0JQYV8tS3daeTdzUEdwS0dJd242ZGxRNHRnMHFNZmfSAVNBVV95cUxNeF84WWRELThUaU0zaUR3N0ZlUHhiMWlfdnFNT2JHaWJkRUhpM18tUHU1bXl4cjFXSUZKcmI1dzNYY29lTUQtdklDUklQQTRaX196NA?oc=5",
-   "source": "서울경제",
-   "published": "Mon, 21 Dec 2026 00:45:52 GMT",
-   "snippet": "DI동일·에니아이, 로봇 생산 합작법인 DI로보틱스 설립 [로보 인사이트] 서울경제",
+   "id": "10ddf60eb1b4",
+   "title": "Philips signs deferred prosecution deal with DOJ over CPAP recall - MassDevice",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmRLVjJJbW9mZmI1NUxYNENPcnJBcjNnNUZsbE13ZXpfdWJlWUFOalVjZ3BFRGVXbEFCWWhFbk1QVmpIMlZjS2Nmc2hxTE5jSGxRell6cHBocmg1YmJ1M2hPWXQ3X29aSzlVcHFIdjFHVXBiLTFIWGpDVElMYXVVLVNpaW5lT2F2Yzc1SEw2eWUwa0V0VlQ4eg?oc=5",
+   "source": "MassDevice",
+   "published": "Tue, 22 Dec 2026 16:04:16 GMT",
+   "snippet": "Philips signs deferred prosecution deal with DOJ over CPAP recall MassDevice",
    "score": 9.0,
-   "why": "로봇 생산 합작법인 설립",
-   "category_hint": "외주생산·EMS",
-   "summary": "DI동일과 에니아이가 로봇 생산을 위한 합작법인 DI로보틱스를 설립했다. 이번 합작을 통해 로봇 제조 및 생산 역량을 강화할 것으로 기대된다.",
-   "category": "외주생산·EMS",
+   "why": "의료기기 리콜 및 법적 합의",
+   "category_hint": "정책·인증",
+   "summary": "필립스가 CPAP 리콜 사태와 관련해 미 법무부와 기소유예 합의를 체결했습니다. 품질 관리와 규제 대응의 중요성을 보여주는 사례입니다.",
+   "category": "정책·인증",
    "ai_lenses": [
-    "외주 조립·납기"
+    "불량·수율",
+    "인증·규제"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "DI동일",
-      "evidence": "DI동일·에니아이"
-     },
-     {
-      "value": "에니아이",
-      "evidence": "에니아이"
-     },
-     {
-      "value": "DI로보틱스",
-      "evidence": "DI로보틱스 설립"
+      "value": "Philips",
+      "evidence": "Philips signs deferred prosecution deal"
      }
     ],
     "stage": null,
@@ -94,376 +84,412 @@
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "합작법인 설립 외에 구체적인 양산 공정이나 부품 구성에 대한 정보가 없다.",
+     "reason": "원문에 생산 난이도에 대한 구체적인 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "생산 라인 구축이나 납기 관련 세부 정보가 기재되지 않았다.",
+     "reason": "원문에 병목 공정에 대한 단서가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
-   "failure_case": null,
-   "review_question": "새로 설립된 DI로보틱스가 기존 에니아이의 로봇 시제품을 양산 체제로 전환할 때 초기 수율을 어떻게 잡을 것인가?",
+   "failure_case": {
+    "cause_tags": [
+     "불량·리콜",
+     "인증"
+    ],
+    "evidence": "CPAP recall"
+   },
+   "review_question": "대규모 리콜 발생 시 외주 조립 라인과 부품 재고 처리는 어떻게 조율해야 할까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
-    "외주 조립·납기"
+    "불량·수율"
    ]
   },
   {
-   "id": "f86006ac42af",
-   "title": "휴머노이드 '양산 전쟁' 막 올랐다 … 中 독주에 삼성·LG 가세 - 뉴데일리 경제",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pemFTSHA5TnpGOWFnOFIyWGZoMmIzRzlhS01pWFZCbzBBbzd5RUFfQ3V2WDAtTnZzWlllWGhRTUJIQkRQeG9tdXB1dnNzTTZla3Vnc1pyNlZiLXB2c1drY2pvVENSblIzSmVvQlp0QnlNS0hKNG9IOW1wMNIBgAFBVV95cUxOZmhOaDItTE0wOGdRRTNxRWx3SDNIaGJKT2gxeFFWaVp3X1ZxQl9FT0xQTlVYMTl4dnZJUHNxYXdDdUJWZzlZYkV6NjdWZGZocjBvMHJsTld4MEhYaFhIckh2bmVjVVpxc0VLcWs1SExnN1lrZXZlT3lueTk4THh3RQ?oc=5",
-   "source": "뉴데일리 경제",
-   "published": "Mon, 21 Dec 2026 01:27:16 GMT",
-   "snippet": "휴머노이드 '양산 전쟁' 막 올랐다 … 中 독주에 삼성·LG 가세 뉴데일리 경제",
+   "id": "01c6cfab3674",
+   "title": "인티그리트, 저전력 온디바이스 AI 모듈로 사족보행 로봇 상용화 박차 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WVhrMVJaS25JQzFyd2Q0X05sUlVPdXNCd1otdTJHZ0JqYXBFdjZ2RkVQTUJOZ2UwSjBrelhlb0dxQ2E1bFJ1c1lvUWtIVktNZnNwQ2NR?oc=5",
+   "source": "지디넷코리아",
+   "published": "Tue, 22 Dec 2026 08:29:24 GMT",
+   "snippet": "인티그리트, 저전력 온디바이스 AI 모듈로 사족보행 로봇 상용화 박차 지디넷코리아",
    "score": 8.0,
-   "why": "휴머노이드 양산 경쟁",
+   "why": "AI 모듈 탑재 및 로봇 상용화",
    "category_hint": "로봇",
-   "summary": "휴머노이드 로봇 시장에서 중국의 독주 속에 삼성과 LG가 가세하며 양산 경쟁이 본격화되고 있다. 대량 생산 체제로 전환하는 과정에서 부품 수급과 조립 공정의 효율성이 성패를 가를 것으로 보인다.",
+   "summary": "인티그리트가 저전력 온디바이스 AI 모듈을 통해 사족보행 로봇의 상용화를 추진하고 있다. 해당 기술은 로봇 제어와 AI 연산 효율을 높이는 데 기여할 것으로 기대된다.",
    "category": "로봇",
    "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "삼성",
-      "evidence": "中 독주에 삼성·LG 가세"
-     },
-     {
-      "value": "LG",
-      "evidence": "中 독주에 삼성·LG 가세"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "휴머노이드 '양산 전쟁' 막 올랐다"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 설계 구조에 대한 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 현상을 유발할 구체적인 원인에 대한 언급이 원문에 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "삼성과 LG가 본격적으로 휴머노이드 양산에 뛰어들면 핵심 부품 소싱과 외주 라인 구축 중 어디에서 리드타임 지연이 발생할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "42567d3e31a6",
-   "title": "이수스페셜티케미컬 주가 7% 급등…솔리드파워 한국 양산·로봇용 전고체 배터리 기대 - 톱스타뉴스",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vNDlxTXdwckJkWXcyUFA4em9QcHRWT2F6eUFHVWxfUkdwY284WDdaR3FmN1ZjM2xhNGhtZm9lTllGejhNbmZtalFmUUVoZ3JNSGRUUEI4VkFtc3F3TEJQajY1Z19HaEg4bnZySzh2MjhmQQ?oc=5",
-   "source": "톱스타뉴스",
-   "published": "Mon, 21 Dec 2026 03:38:14 GMT",
-   "snippet": "이수스페셜티케미컬 주가 7% 급등…솔리드파워 한국 양산·로봇용 전고체 배터리 기대 톱스타뉴스",
-   "score": 7.0,
-   "why": "로봇용 배터리 양산 기대",
-   "category_hint": "부품·공급망",
-   "summary": "이수스페셜티케미컬 주가가 솔리드파워와의 한국 양산 및 로봇용 전고체 배터리 기대감으로 급등했다.",
-   "category": "부품·공급망",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "이수스페셜티케미컬",
-      "evidence": "이수스페셜티케미컬 주가 7% 급등"
-     },
-     {
-      "value": "솔리드파워",
-      "evidence": "솔리드파워 한국 양산"
-     }
-    ],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "7%",
-      "evidence": "주가 7% 급등"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "전고체 배터리 양산에 대한 구체적인 공정이나 수율 정보가 원문에 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정을 유추할 만한 실무적 정보가 부족하다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "로봇용 전고체 배터리 양산 라인을 구축할 때 기존 리튬이온 공정과 비교해 외주 조립이나 수율에서 어떤 한계가 먼저 부딪힐까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "8a8bb64e8a2b",
-   "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립 - 와우테일",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qQW5rMGFJcnZBRWduVzVPQzc1SkZMM0ZEdExjemRyRHhyNTBzaHVPT2tvMWZsM0pkSUxfUzltLXp2ZkdTb0ppMk8zVkxFcjg?oc=5",
-   "source": "와우테일",
-   "published": "Sun, 20 Dec 2026 23:53:37 GMT",
-   "snippet": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립 와우테일",
-   "score": 5.0,
-   "why": "로봇 스타트업 투자 유치",
-   "category_hint": "HW스타트업",
-   "summary": "조리로봇 스타트업 에니아이(DI로보틱스)가 1500만 달러 규모의 시리즈A 투자를 유치했습니다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [
-     {
-      "value": "에니아이",
-      "evidence": "조리로봇 에니아이"
-     },
-     {
-      "value": "DI로보틱스",
-      "evidence": "DI로보틱스 설립"
-     }
-    ],
-    "stage": null,
-    "numbers": [
-     {
-      "value": "1500만 달러",
-      "evidence": "1500만 달러 시리즈A 투자유치"
-     }
-    ]
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "투자 유치 소식 외에 양산 공정이나 설계에 대한 언급이 없습니다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 수 있는 정보가 없습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "시리즈A 자금으로 조리로봇 양산 라인과 부품 수급은 어떻게 확충할 계획일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "df136e4f2ac2",
-   "title": "Aircraft Maintenance Supply Chain: Improving Material Availability, Inventory Accuracy and Operational Efficiency - Aviation Pros",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRzk4MTZRQVNwOTk3VldwR29vZ1pxbThxZWlIaDloRHFIejhlcVcxc1JYS3dDQjRiUGV6Y2Y3WllFYlE2TEJwUzNGa3paemM3SFRuZllQNzRTWG5uOWx4VzdJUElnMHgwR3hRSjVySHRvWGowRkdyeTdRQlhIaXhqeG95ZlVJbEMtNTFVdkNYcVAtZGV3S3ZWdFJvY1hxVlJmVVMtNm1OZVNxYVU3QW5FNmJvQ0J3ZUZKUkI2Y1BjeVNVQmJPUm1xUGpOWUtkaTJjOGEyYlptOHFVWmlFaC1UQmVHOTkzbld5cHhNWHlWbThiWmdQNUdsSHFLX0Jsa19NdmhGYTBmejV2aWEyb0tMMlZqeTBvM01nLTVDS055Rk50Y2tvWXFneFhWMA?oc=5",
-   "source": "Aviation Pros",
-   "published": "Mon, 21 Dec 2026 19:05:58 GMT",
-   "snippet": "Aircraft Maintenance Supply Chain: Improving Material Availability, Inventory Accuracy and Operational Efficiency Aviation Pros",
-   "score": 5.0,
-   "why": "항공 부품 공급망 관리",
-   "category_hint": "부품·공급망",
-   "summary": "항공기 정비 공급망에서 자재 가용성과 재고 정확도를 높여 운영 효율성을 개선하는 방안을 다룬다. 정비 부품의 수급과 재고 관리가 핵심 과제로 제시된다.",
-   "category": "부품·공급망",
-   "ai_lenses": [
+    "설계 양산성",
     "부품 수급"
    ],
    "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 제조 수량이나 공정 관련 내용이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 공급망 병목 지점에 대한 언급이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "항공기 정비 자재의 재고 정확도를 높일 때 가장 자주 틀리는 품목은 어떤 부품일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급"
-   ]
-  },
-  {
-   "id": "5780aa12274b",
-   "title": "[중국 AI 추격 실패] “양산 능력보다 AI 기술력이 승부처” 美 빅테크의 범용 AI 혁신, 中 휴머노이드 아성 흔들 - The Economy Korea",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0aVg5NlpzaGt0VHhUeHp4dEpieWRnN3dtLUlCOGpaVnhxVERsMWd4TDRBUDgyRlJQdDhtQ1dWTmRaMnVKZi1wRWNwSXVCSF9DWVhROGF3LUl0a2s?oc=5",
-   "source": "The Economy Korea",
-   "published": "Mon, 21 Dec 2026 05:43:20 GMT",
-   "snippet": "[중국 AI 추격 실패] “양산 능력보다 AI 기술력이 승부처” 美 빅테크의 범용 AI 혁신, 中 휴머노이드 아성 흔들 The Economy Korea",
-   "score": 4.0,
-   "why": "양산과 AI 기술력 논의",
-   "category_hint": "로봇",
-   "summary": "미국 빅테크의 범용 AI 혁신이 중국의 휴머노이드 로봇 아성을 흔들고 있습니다. 양산 능력보다는 AI 기술력이 승부처로 부각되고 있습니다.",
-   "category": "로봇",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 난이도나 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정이나 부품에 대한 언급이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "AI 기술력이 승부처라고 해도 결국 휴머노이드를 수만 대 찍어낼 때 수율과 부품 공급은 어떻게 감당할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "319505f1af41",
-   "title": "Which country is Southeast Asia's biggest electronics maker? - VnExpress International",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTldodGswU1BlMW5ZV3RuN1hqZUtrS2IyaVdmZXV0VDlNZWE0azRfQjFlUFVJQzFSSENGZ3hyVlFEc0JhQ2sxbGhXYlpkaHNoMVltWklWSVVycUhadzBnOEo4clJtMTFEaEpLUlgyVUF2UG1SeHZvN0QyU2YyNnJrVjNqWXp1a2YyYl94aGNxU3o5TzNrcVo2Y2xGQjBxd3lCclJGbzZ3WTVMV09UMkpfSXJrSkR2cGpnOFdNeA?oc=5",
-   "source": "VnExpress International",
-   "published": "Mon, 21 Dec 2026 00:31:06 GMT",
-   "snippet": "Which country is Southeast Asia's biggest electronics maker? VnExpress International",
-   "score": 4.0,
-   "why": "동남아 전자제품 제조 기사",
-   "category_hint": "외주생산·EMS",
-   "summary": "동남아시아에서 가장 큰 전자제품 제조 국가가 어디인지 다루는 기사입니다. 관련 구체적인 제조 수량이나 부품 수급 상황은 제시되지 않았습니다.",
-   "category": "외주생산·EMS",
-   "ai_lenses": [],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 정보나 공정 난이도에 대한 내용이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "생산 병목을 유추할 수 있는 정보가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "기사 제목에 언급된 국가의 EMS 생산 물량이 실제 인근 부품 협력사들의 리드타임에 어떤 영향을 미치고 있을까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": []
-  },
-  {
-   "id": "fc5c4e501275",
-   "title": "코오롱베니트, 말로 제어하는 AI 스마트홈 출시…'스마트 하늘채' 첫 적용 - 전자신문",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52TjRDZmJlRTU5RENYTWtCcjRvZG5XVTlMRjk5c3I5M0c2d2tsLVdzbXNUeTRXZS1nRW1EZFNNTlMyMmU5U0lXLWJoalNMQQ?oc=5",
-   "source": "전자신문",
-   "published": "Mon, 21 Dec 2026 00:24:24 GMT",
-   "snippet": "코오롱베니트, 말로 제어하는 AI 스마트홈 출시…'스마트 하늘채' 첫 적용 전자신문",
-   "score": 3.0,
-   "why": "AI 스마트홈 가전 적용",
-   "category_hint": "AI기기·가전",
-   "summary": "코오롱베니트가 음성으로 제어할 수 있는 AI 스마트홈 시스템을 출시했다. 첫 적용 단지는 '스마트 하늘채'로 결정되었다.",
-   "category": "AI기기·가전",
-   "ai_lenses": [],
-   "extracted": {
     "companies": [
      {
-      "value": "코오롱베니트",
-      "evidence": "코오롱베니트, 말로 제어하는 AI 스마트홈"
+      "value": "인티그리트",
+      "evidence": "인티그리트, 저전력 온디바이스 AI 모듈로"
      }
     ],
     "stage": {
      "value": "상용판매",
-     "evidence": "AI 스마트홈 출시"
+     "evidence": "로봇 상용화 박차"
     },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 하드웨어 생산이나 양산 공정에 대한 구체적인 언급이 없다.",
+     "reason": "원문에 구체적인 양산 공정이나 부품 구성에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 구간을 유추할 수 있는 정보가 없다.",
+     "reason": "병목 현상을 유추할 만한 생산 수량이나 리드타임 정보가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "음성 제어 AI 스마트홈을 각 세대에 설치할 때 현장 시공과 연동 과정에서 어떤 문제가 발생할까?",
+   "review_question": "저전력 온디바이스 AI 모듈을 양산 로봇에 적용할 때 원가 절감과 칩 수급 안정성은 확보되었을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
   },
   {
-   "id": "ac6ec62b7b7a",
-   "title": "[비즈 인사이트] CES 앞둔 현대차그룹, 자동차 넘어 로봇생태계 재편…‘피지컬 AI’ 승부수 - https://www.moneystorm.kr/",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uYmt6NjJPOGxNb19GVVFTdV8tWTFQZjVyeHI2ZHRGcGgybHQ0cW54MzVsUGJiRlhHWFUzVGc3a2t4SFFpYmREaGMwREsydDNRdXl2LVAzdkhsMURfR3pYM2dTa1pBdkQ2eGc?oc=5",
-   "source": "https://www.moneystorm.kr/",
-   "published": "Mon, 21 Dec 2026 04:53:06 GMT",
-   "snippet": "[비즈 인사이트] CES 앞둔 현대차그룹, 자동차 넘어 로봇생태계 재편…‘피지컬 AI’ 승부수 https://www.moneystorm.kr/",
-   "score": 2.0,
-   "why": "행사 및 전략 홍보 기사",
+   "id": "9212e896c8aa",
+   "title": "양산부산대병원, 음성·손짓 인식 수술로봇 개발…2029년까지 임상 실증 - 더파워",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfX20tX3REaXp0WWhNM1VFV3dwQkU2blR0aDU3ZU11TUJIdmFSbmxiVXVWZ0J2dHhLbk9xalJtenprOVR5cVdxX2xxRUNEalhWTWV2dFIwRWVid3FyWm5EV3k4X0VQNm01WThNMVJEN2JoTHZTRHdndVlhOFdadw?oc=5",
+   "source": "더파워",
+   "published": "Tue, 22 Dec 2026 05:53:08 GMT",
+   "snippet": "양산부산대병원, 음성·손짓 인식 수술로봇 개발…2029년까지 임상 실증 더파워",
+   "score": 4.0,
+   "why": "임상 실증 일정 언급",
    "category_hint": "로봇",
-   "summary": "현대차그룹이 CES를 앞두고 자동차를 넘어 로봇 생태계 재편을 추진하며 피지컬 AI를 핵심 승부수로 내세우고 있다. 로봇 분야에서 새로운 기술과 생태계 구축에 집중하는 양상을 보이고 있다.",
+   "summary": "양산부산대병원이 음성과 손짓으로 제어하는 수술로봇 개발에 착수하며, 2029년까지 임상 실증을 추진한다.",
    "category": "로봇",
-   "ai_lenses": [],
+   "ai_lenses": [
+    "설계 양산성"
+   ],
    "extracted": {
     "companies": [
      {
-      "value": "현대차그룹",
-      "evidence": "현대차그룹, 자동차 넘어 로봇생태계"
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
      }
     ],
-    "stage": null,
-    "numbers": []
+    "stage": {
+     "value": "연구",
+     "evidence": "음성·손짓 인식 수술로봇 개발"
+    },
+    "numbers": [
+     {
+      "value": "2029년",
+      "evidence": "2029년까지 임상 실증"
+     }
+    ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "reason": "원문에 수술로봇의 구체적인 구조나 양산 계획에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 생산 병목이나 공급망 관련 단서가 없다.",
+     "reason": "병목 현상을 유추할 수 있는 제조 및 공급 관련 정보가 원문에 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "현대차가 피지컬 AI 기반 로봇을 양산할 때 보스턴다이내믹스의 기술을 어떤 외주 공정과 부품 공급망으로 이관할까?",
+   "review_question": "2029년 임상 실증까지 가려면 의료기기 인증과 수술실 환경에서의 조작 신뢰성을 어떻게 확보할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "3d5914e5cfde",
+   "title": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 - 데일리메디",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VbGF6dFdLeEhWNmtuajVpdGNoR25EWUJISy0wc2ZHdnVrODZZT09iVHI5bGN6MFNsSmdNbE9HZ1Z4WTlaV2trNzhNNXlIa3lkNU5MV0tDOVZtdExjNm9WQzd2cUlYY1hp?oc=5",
+   "source": "데일리메디",
+   "published": "Tue, 22 Dec 2026 08:12:00 GMT",
+   "snippet": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 데일리메디",
+   "score": 3.0,
+   "why": "초기 연구 단계의 로봇 개발",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 수술 보조용 휴머노이드 로봇을 개발했다. 의료 현장 적용을 위한 연구 및 시제품 단계로 보인다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "수술 보조 휴머노이드 로봇 개발"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 로봇의 구조나 양산성에 대한 구체적인 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "개발 관련 세부 정보가 부족하여 병목 구간을 예상할 수 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 의료용 수술 보조 로봇을 실제 병원에 납품하려면 어떤 의료기기 인증과 양산 공정 검증을 거쳐야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "25468d09db22",
+   "title": "양산부산대병원, 수술 보조 휴머노이드 로봇 ‘SARAM-H’ 한국형 ARPA-H 2단계 진출 - MEDI:GATE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEaE50aldBY29YV1p0RWl3d214eTVDZXBpYjBqNHZra3hXakNQZlhyMFRXRmcxY1YwdndXZEg0dE5hT0JFcFc4SlNVNGZoNzhLRUhQaHRJaw?oc=5",
+   "source": "MEDI:GATE NEWS",
+   "published": "Tue, 22 Dec 2026 16:23:00 GMT",
+   "snippet": "양산부산대병원, 수술 보조 휴머노이드 로봇 ‘SARAM-H’ 한국형 ARPA-H 2단계 진출 MEDI:GATE NEWS",
+   "score": 3.0,
+   "why": "정부 과제 2단계 진출 소식",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 개발한 수술 보조 휴머노이드 로봇 'SARAM-H'가 한국형 ARPA-H 프로젝트 2단계에 진출했다. 의료 현장에서 활용될 수술 보조 로봇의 개발 및 연구가 지속되고 있다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "한국형 ARPA-H 2단계 진출"
+    },
+    "numbers": [
+     {
+      "value": "2단계",
+      "evidence": "2단계 진출"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 수천 대 양산이나 제조 공정과 관련된 구체적인 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 및 공급 병목 현상을 유추할 만한 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 수술 로봇을 연구실에서 병원 현장 공급용으로 양산할 때, 핵심 부품 수급과 의료기기 인증 중 어디가 더 오래 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "2ae3cb3202f5",
+   "title": "수술보조로봇 ‘SARAM-H’ 3년간 후속 연구비 확보 - 부산일보",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TMTctbWc0UmJzak1JQ3NGRE11Q3RTQjBiYTZsQXlYZ213RFFUMU1LRFdEd09zN0V3M1dKVm94UXh6LUdEOU1waDRvYVJSU3psV3kxTk0wOXlXN0JnbThJOWV5OFF4MFBhcU9DbURKNmhEX19M?oc=5",
+   "source": "부산일보",
+   "published": "Tue, 22 Dec 2026 23:58:53 GMT",
+   "snippet": "수술보조로봇 ‘SARAM-H’ 3년간 후속 연구비 확보 부산일보",
+   "score": 3.0,
+   "why": "후속 연구비 확보 소식",
+   "category_hint": "로봇",
+   "summary": "수술보조로봇 'SARAM-H'가 향후 3년간 연구를 지속할 수 있는 후속 자금을 확보했습니다. 의료용 로봇 개발 단계에서 지속적인 연구 개발과 임상 적용을 위한 기반이 마련되었습니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "연구",
+     "evidence": "3년간 후속 연구비 확보"
+    },
+    "numbers": [
+     {
+      "value": "3년",
+      "evidence": "3년간 후속 연구비 확보"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 설계나 부품 정보가 없어 판단할 근거가 부족합니다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "연구 단계로 양산이나 납기 관련 병목을 유추할 정보가 없습니다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "연구비 확보 이후 실제 임상 시험과 양산 설계를 위한 인프라는 어떻게 준비할 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "ed53265b599a",
+   "title": "양산부산대병원, 휴머노이드 수술 보조 로봇 개발 ‘한국형 ARPA-H’ 2단계 진출 - 메드월드뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WXJfTDlCRkZ3aXBuTlV0MXFEMDBMNkw2X2xzWHRiOHh2enE0YTdVUFUzUUlwdnJ4dFlhSlpFeW9FLVJUNmhlU3V6WGd2aTJxMDJYTzd0YmREVHpsZE9EbEdhR3B5b2M?oc=5",
+   "source": "메드월드뉴스",
+   "published": "Tue, 22 Dec 2026 07:08:05 GMT",
+   "snippet": "양산부산대병원, 휴머노이드 수술 보조 로봇 개발 ‘한국형 ARPA-H’ 2단계 진출 메드월드뉴스",
+   "score": 3.0,
+   "why": "연구 개발 단계의 과제 진출",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 휴머노이드 수술 보조 로봇 개발 과제로 한국형 ARPA-H 프로젝트 2단계에 진출했습니다. 의료용 휴머노이드 로봇의 설계와 양산 과정에서 정밀도와 안전성 확보가 중요할 것으로 보입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "휴머노이드 수술 보조 로봇 개발"
+    },
+    "numbers": [
+     {
+      "value": "2단계",
+      "evidence": "‘한국형 ARPA-H’ 2단계 진출"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "의료용 휴머노이드 수술 보조 로봇은 높은 정밀도와 까다로운 의료기기 인증이 요구되어 양산 전환 난도가 높다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "인증 및 정밀 제어 부품 수급",
+     "reason": "의료 현장에 투입되기 위해 거쳐야 하는 엄격한 규제와 특수 부품 조달이 병목이 될 수 있다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 휴머노이드 로봇을 수천 대 단위로 양산할 때 수술실 요구 수준에 맞는 부품 정밀도와 인증을 어떻게 맞출 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "ed865e637f51",
+   "title": "양산부산대병원, AI기반 자율 수술 보조로봇 개발 본격화 - 의학신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9STEZBVS1uY2xiUkYxTDRwT2xkMzEzUzdsX1h6YnhCelpua1pFUU9renIxaEhldFpaQVdRdXU0WXVuYU1sNWlMWjhhVGZITGZmZkU2aktNRjdLdzU2Q2RTdmNiM1phTGkxYVE?oc=5",
+   "source": "의학신문",
+   "published": "Tue, 22 Dec 2026 05:15:08 GMT",
+   "snippet": "양산부산대병원, AI기반 자율 수술 보조로봇 개발 본격화 의학신문",
+   "score": 3.0,
+   "why": "AI 수술 보조로봇 개발 시작",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 AI 기반 자율 수술 보조로봇 개발을 본격적으로 추진합니다. 의료 로봇 분야의 기술 개발 초기 단계로 관련 연구가 진행 중입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "AI기반 자율 수술 보조로봇 개발 본격화"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "초기 개발 단계로 양산 수량이나 공정 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 세부 공정 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 수술 로봇을 실제 병원 현장에 도입할 때 요구되는 까다로운 의료기기 인증과 수율은 어떻게 확보할 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "6e09fd6c92c5",
+   "title": "양산부산대병원, AI 수술로봇 개발 2단계 진출 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TRmZ5TWpIUkdIRS0tWlNiZEhhZXhMUkxhMlgwTWt3ZkU5QVAwOGFtQVRvTEhQSEhFTzlScHJHMU4ybmxyUlU4czJocERqY3VoRGs4NXUzLTBHMDI3MmFwb9IBeEFVX3lxTE4wNzhKQzFuRjVxMi1WTGlwYktYQjZiUEpRTkNsSXBXaWVydXltU3ZHbEVQbUx2eEJsZndmZVl6N3M2QVdsQjMtQlZOdUxrZHlKN1B2NERLaXB5QU9oTlhXZE54ZTZDbXBnMjdsV0Z1dmt1b1pmVXJBQg?oc=5",
+   "source": "뉴시스",
+   "published": "Tue, 22 Dec 2026 07:30:19 GMT",
+   "snippet": "양산부산대병원, AI 수술로봇 개발 2단계 진출 뉴시스",
+   "score": 3.0,
+   "why": "의료 로봇 개발 과제 진출",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 AI 수술로봇 개발 사업의 2단계에 진출했습니다. 의료용 로봇 분야의 연구개발 및 상용화 과정에서 지속적인 진전이 예상됩니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "AI 수술로봇 개발 2단계"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 구성에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "2단계 개발 과정에서 필요한 의료기기 인허가와 임상 시험은 일정대로 진행될 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []

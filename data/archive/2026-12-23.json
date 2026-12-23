@@ -1,0 +1,498 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:29+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "b0adca39e607",
+   "title": "Shortage of Precision Semiconductor Parts; Lead Times for Some Japanese Components Reach 40 Months - 재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QVExpYlJrbzBtUjZfeUg3bnFWVUNJMFl3Q0xXdGNoQ2x0aG5GYXFpVmdESjVhNnRmTTNOUExzcGdsV2dGcFdENWE0ampKT19hOTdRTVIxY3ViXzdodm16Zi1n?oc=5",
+   "source": "재경일보",
+   "published": "Tue, 22 Dec 2026 11:00:08 GMT",
+   "snippet": "Shortage of Precision Semiconductor Parts; Lead Times for Some Japanese Components Reach 40 Months 재경일보",
+   "score": 10.0,
+   "why": "반도체 부품 품귀 및 40개월 리드타임",
+   "category_hint": "부품·공급망",
+   "summary": "일부 일본산 정밀 반도체 부품의 품귀 현상으로 인해 리드타임이 최대 40개월에 달하고 있습니다. 안정적인 부품 수급을 위한 공급망 관리와 대체선 확보가 시급한 상황입니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "40 Months",
+      "evidence": "Reach 40 Months"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "핵심 반도체 부품의 리드타임이 40개월에 달해 원활한 생산 일정 수립이 어렵기 때문입니다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "부품 수급",
+     "reason": "일본산 정밀 반도체 부품의 공급 부족과 장기 리드타임이 전체 조립 공정의 병목으로 작용합니다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "부품수급",
+     "납기지연"
+    ],
+    "evidence": "Lead Times for Some Japanese Components Reach 40 Months"
+   },
+   "review_question": "특정 일본산 부품 리드타임이 40개월이면 사전에 대체 부품을 승인받아 두지 않았을 때 생산 라인이 멈추는 것을 어떻게 막을 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
+  },
+  {
+   "id": "10ddf60eb1b4",
+   "title": "Philips signs deferred prosecution deal with DOJ over CPAP recall - MassDevice",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmRLVjJJbW9mZmI1NUxYNENPcnJBcjNnNUZsbE13ZXpfdWJlWUFOalVjZ3BFRGVXbEFCWWhFbk1QVmpIMlZjS2Nmc2hxTE5jSGxRell6cHBocmg1YmJ1M2hPWXQ3X29aSzlVcHFIdjFHVXBiLTFIWGpDVElMYXVVLVNpaW5lT2F2Yzc1SEw2eWUwa0V0VlQ4eg?oc=5",
+   "source": "MassDevice",
+   "published": "Tue, 22 Dec 2026 16:04:16 GMT",
+   "snippet": "Philips signs deferred prosecution deal with DOJ over CPAP recall MassDevice",
+   "score": 9.0,
+   "why": "의료기기 리콜 및 법적 합의",
+   "category_hint": "정책·인증",
+   "summary": "필립스가 CPAP 리콜 사태와 관련해 미 법무부와 기소유예 합의를 체결했습니다. 품질 관리와 규제 대응의 중요성을 보여주는 사례입니다.",
+   "category": "정책·인증",
+   "ai_lenses": [
+    "불량·수율",
+    "인증·규제"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Philips",
+      "evidence": "Philips signs deferred prosecution deal"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 생산 난이도에 대한 구체적인 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 공정에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": {
+    "cause_tags": [
+     "불량·리콜",
+     "인증"
+    ],
+    "evidence": "CPAP recall"
+   },
+   "review_question": "대규모 리콜 발생 시 외주 조립 라인과 부품 재고 처리는 어떻게 조율해야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "불량·수율"
+   ]
+  },
+  {
+   "id": "01c6cfab3674",
+   "title": "인티그리트, 저전력 온디바이스 AI 모듈로 사족보행 로봇 상용화 박차 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05WVhrMVJaS25JQzFyd2Q0X05sUlVPdXNCd1otdTJHZ0JqYXBFdjZ2RkVQTUJOZ2UwSjBrelhlb0dxQ2E1bFJ1c1lvUWtIVktNZnNwQ2NR?oc=5",
+   "source": "지디넷코리아",
+   "published": "Tue, 22 Dec 2026 08:29:24 GMT",
+   "snippet": "인티그리트, 저전력 온디바이스 AI 모듈로 사족보행 로봇 상용화 박차 지디넷코리아",
+   "score": 8.0,
+   "why": "AI 모듈 탑재 및 로봇 상용화",
+   "category_hint": "로봇",
+   "summary": "인티그리트가 저전력 온디바이스 AI 모듈을 통해 사족보행 로봇의 상용화를 추진하고 있다. 해당 기술은 로봇 제어와 AI 연산 효율을 높이는 데 기여할 것으로 기대된다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성",
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "인티그리트",
+      "evidence": "인티그리트, 저전력 온디바이스 AI 모듈로"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "로봇 상용화 박차"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 구성에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 만한 생산 수량이나 리드타임 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "저전력 온디바이스 AI 모듈을 양산 로봇에 적용할 때 원가 절감과 칩 수급 안정성은 확보되었을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "9212e896c8aa",
+   "title": "양산부산대병원, 음성·손짓 인식 수술로봇 개발…2029년까지 임상 실증 - 더파워",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfX20tX3REaXp0WWhNM1VFV3dwQkU2blR0aDU3ZU11TUJIdmFSbmxiVXVWZ0J2dHhLbk9xalJtenprOVR5cVdxX2xxRUNEalhWTWV2dFIwRWVid3FyWm5EV3k4X0VQNm01WThNMVJEN2JoTHZTRHdndVlhOFdadw?oc=5",
+   "source": "더파워",
+   "published": "Tue, 22 Dec 2026 05:53:08 GMT",
+   "snippet": "양산부산대병원, 음성·손짓 인식 수술로봇 개발…2029년까지 임상 실증 더파워",
+   "score": 4.0,
+   "why": "임상 실증 일정 언급",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 음성과 손짓으로 제어하는 수술로봇 개발에 착수하며, 2029년까지 임상 실증을 추진한다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "음성·손짓 인식 수술로봇 개발"
+    },
+    "numbers": [
+     {
+      "value": "2029년",
+      "evidence": "2029년까지 임상 실증"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 수술로봇의 구체적인 구조나 양산 계획에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 제조 및 공급 관련 정보가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "2029년 임상 실증까지 가려면 의료기기 인증과 수술실 환경에서의 조작 신뢰성을 어떻게 확보할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "3d5914e5cfde",
+   "title": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 - 데일리메디",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VbGF6dFdLeEhWNmtuajVpdGNoR25EWUJISy0wc2ZHdnVrODZZT09iVHI5bGN6MFNsSmdNbE9HZ1Z4WTlaV2trNzhNNXlIa3lkNU5MV0tDOVZtdExjNm9WQzd2cUlYY1hp?oc=5",
+   "source": "데일리메디",
+   "published": "Tue, 22 Dec 2026 08:12:00 GMT",
+   "snippet": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 데일리메디",
+   "score": 3.0,
+   "why": "초기 연구 단계의 로봇 개발",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 수술 보조용 휴머노이드 로봇을 개발했다. 의료 현장 적용을 위한 연구 및 시제품 단계로 보인다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "수술 보조 휴머노이드 로봇 개발"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 로봇의 구조나 양산성에 대한 구체적인 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "개발 관련 세부 정보가 부족하여 병목 구간을 예상할 수 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 의료용 수술 보조 로봇을 실제 병원에 납품하려면 어떤 의료기기 인증과 양산 공정 검증을 거쳐야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "25468d09db22",
+   "title": "양산부산대병원, 수술 보조 휴머노이드 로봇 ‘SARAM-H’ 한국형 ARPA-H 2단계 진출 - MEDI:GATE NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEaE50aldBY29YV1p0RWl3d214eTVDZXBpYjBqNHZra3hXakNQZlhyMFRXRmcxY1YwdndXZEg0dE5hT0JFcFc4SlNVNGZoNzhLRUhQaHRJaw?oc=5",
+   "source": "MEDI:GATE NEWS",
+   "published": "Tue, 22 Dec 2026 16:23:00 GMT",
+   "snippet": "양산부산대병원, 수술 보조 휴머노이드 로봇 ‘SARAM-H’ 한국형 ARPA-H 2단계 진출 MEDI:GATE NEWS",
+   "score": 3.0,
+   "why": "정부 과제 2단계 진출 소식",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 개발한 수술 보조 휴머노이드 로봇 'SARAM-H'가 한국형 ARPA-H 프로젝트 2단계에 진출했다. 의료 현장에서 활용될 수술 보조 로봇의 개발 및 연구가 지속되고 있다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "한국형 ARPA-H 2단계 진출"
+    },
+    "numbers": [
+     {
+      "value": "2단계",
+      "evidence": "2단계 진출"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 수천 대 양산이나 제조 공정과 관련된 구체적인 언급이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 및 공급 병목 현상을 유추할 만한 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 수술 로봇을 연구실에서 병원 현장 공급용으로 양산할 때, 핵심 부품 수급과 의료기기 인증 중 어디가 더 오래 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "2ae3cb3202f5",
+   "title": "수술보조로봇 ‘SARAM-H’ 3년간 후속 연구비 확보 - 부산일보",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TMTctbWc0UmJzak1JQ3NGRE11Q3RTQjBiYTZsQXlYZ213RFFUMU1LRFdEd09zN0V3M1dKVm94UXh6LUdEOU1waDRvYVJSU3psV3kxTk0wOXlXN0JnbThJOWV5OFF4MFBhcU9DbURKNmhEX19M?oc=5",
+   "source": "부산일보",
+   "published": "Tue, 22 Dec 2026 23:58:53 GMT",
+   "snippet": "수술보조로봇 ‘SARAM-H’ 3년간 후속 연구비 확보 부산일보",
+   "score": 3.0,
+   "why": "후속 연구비 확보 소식",
+   "category_hint": "로봇",
+   "summary": "수술보조로봇 'SARAM-H'가 향후 3년간 연구를 지속할 수 있는 후속 자금을 확보했습니다. 의료용 로봇 개발 단계에서 지속적인 연구 개발과 임상 적용을 위한 기반이 마련되었습니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "연구",
+     "evidence": "3년간 후속 연구비 확보"
+    },
+    "numbers": [
+     {
+      "value": "3년",
+      "evidence": "3년간 후속 연구비 확보"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 설계나 부품 정보가 없어 판단할 근거가 부족합니다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "연구 단계로 양산이나 납기 관련 병목을 유추할 정보가 없습니다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "연구비 확보 이후 실제 임상 시험과 양산 설계를 위한 인프라는 어떻게 준비할 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "ed53265b599a",
+   "title": "양산부산대병원, 휴머노이드 수술 보조 로봇 개발 ‘한국형 ARPA-H’ 2단계 진출 - 메드월드뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WXJfTDlCRkZ3aXBuTlV0MXFEMDBMNkw2X2xzWHRiOHh2enE0YTdVUFUzUUlwdnJ4dFlhSlpFeW9FLVJUNmhlU3V6WGd2aTJxMDJYTzd0YmREVHpsZE9EbEdhR3B5b2M?oc=5",
+   "source": "메드월드뉴스",
+   "published": "Tue, 22 Dec 2026 07:08:05 GMT",
+   "snippet": "양산부산대병원, 휴머노이드 수술 보조 로봇 개발 ‘한국형 ARPA-H’ 2단계 진출 메드월드뉴스",
+   "score": 3.0,
+   "why": "연구 개발 단계의 과제 진출",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 휴머노이드 수술 보조 로봇 개발 과제로 한국형 ARPA-H 프로젝트 2단계에 진출했습니다. 의료용 휴머노이드 로봇의 설계와 양산 과정에서 정밀도와 안전성 확보가 중요할 것으로 보입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "휴머노이드 수술 보조 로봇 개발"
+    },
+    "numbers": [
+     {
+      "value": "2단계",
+      "evidence": "‘한국형 ARPA-H’ 2단계 진출"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "의료용 휴머노이드 수술 보조 로봇은 높은 정밀도와 까다로운 의료기기 인증이 요구되어 양산 전환 난도가 높다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "인증 및 정밀 제어 부품 수급",
+     "reason": "의료 현장에 투입되기 위해 거쳐야 하는 엄격한 규제와 특수 부품 조달이 병목이 될 수 있다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 휴머노이드 로봇을 수천 대 단위로 양산할 때 수술실 요구 수준에 맞는 부품 정밀도와 인증을 어떻게 맞출 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "ed865e637f51",
+   "title": "양산부산대병원, AI기반 자율 수술 보조로봇 개발 본격화 - 의학신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9STEZBVS1uY2xiUkYxTDRwT2xkMzEzUzdsX1h6YnhCelpua1pFUU9renIxaEhldFpaQVdRdXU0WXVuYU1sNWlMWjhhVGZITGZmZkU2aktNRjdLdzU2Q2RTdmNiM1phTGkxYVE?oc=5",
+   "source": "의학신문",
+   "published": "Tue, 22 Dec 2026 05:15:08 GMT",
+   "snippet": "양산부산대병원, AI기반 자율 수술 보조로봇 개발 본격화 의학신문",
+   "score": 3.0,
+   "why": "AI 수술 보조로봇 개발 시작",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 AI 기반 자율 수술 보조로봇 개발을 본격적으로 추진합니다. 의료 로봇 분야의 기술 개발 초기 단계로 관련 연구가 진행 중입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "AI기반 자율 수술 보조로봇 개발 본격화"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "초기 개발 단계로 양산 수량이나 공정 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 세부 공정 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 수술 로봇을 실제 병원 현장에 도입할 때 요구되는 까다로운 의료기기 인증과 수율은 어떻게 확보할 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "6e09fd6c92c5",
+   "title": "양산부산대병원, AI 수술로봇 개발 2단계 진출 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TRmZ5TWpIUkdIRS0tWlNiZEhhZXhMUkxhMlgwTWt3ZkU5QVAwOGFtQVRvTEhQSEhFTzlScHJHMU4ybmxyUlU4czJocERqY3VoRGs4NXUzLTBHMDI3MmFwb9IBeEFVX3lxTE4wNzhKQzFuRjVxMi1WTGlwYktYQjZiUEpRTkNsSXBXaWVydXltU3ZHbEVQbUx2eEJsZndmZVl6N3M2QVdsQjMtQlZOdUxrZHlKN1B2NERLaXB5QU9oTlhXZE54ZTZDbXBnMjdsV0Z1dmt1b1pmVXJBQg?oc=5",
+   "source": "뉴시스",
+   "published": "Tue, 22 Dec 2026 07:30:19 GMT",
+   "snippet": "양산부산대병원, AI 수술로봇 개발 2단계 진출 뉴시스",
+   "score": 3.0,
+   "why": "의료 로봇 개발 과제 진출",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 AI 수술로봇 개발 사업의 2단계에 진출했습니다. 의료용 로봇 분야의 연구개발 및 상용화 과정에서 지속적인 진전이 예상됩니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "AI 수술로봇 개발 2단계"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 구성에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "2단계 개발 과정에서 필요한 의료기기 인허가와 임상 시험은 일정대로 진행될 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
