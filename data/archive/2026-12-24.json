@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T10:36+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "4f37096d9828",
+   "title": "서진오토모티브-로브로스, 휴머노이드 로봇 공동개발 '맞손'... 산업용 양산 체계 구축 - 다나와 자동차",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1URkU2bTRGNkMtWkdSWjBXZEdyZGE5SnBHOEpRVG1oYUF1Zmo0V1dTLWhkX2pueWZiWkJSVFZsM0VNYVE5NHV1UXFTeFdmZWNoNWM5TmpwMXJyWFlfV1E?oc=5",
+   "source": "다나와 자동차",
+   "published": "Wed, 23 Dec 2026 08:20:08 GMT",
+   "snippet": "서진오토모티브-로브로스, 휴머노이드 로봇 공동개발 '맞손'... 산업용 양산 체계 구축 다나와 자동차",
+   "score": 9.0,
+   "why": "로봇 산업용 양산 체계 구축",
+   "category_hint": "로봇",
+   "summary": "서진오토모티브와 로브로스가 휴머노이드 로봇 공동개발과 산업용 양산 체계 구축을 위해 손을 잡았다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "서진오토모티브",
+      "evidence": "서진오토모티브-로브로스"
+     },
+     {
+      "value": "로브로스",
+      "evidence": "로브로스, 휴머노이드 로봇"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "산업용 양산 체계 구축"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정과 기술 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 구간을 유추할 수 있는 세부 내용이 부족하다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "서진오토모티브의 기존 자동차 부품 제조 라인을 휴머노이드 로봇 조립용으로 전환할 때 공정 설계와 수율 안정화에 얼마나 시간이 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "16333eabf87f",
+   "title": "휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화 - 지디넷코리아",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTTNqOHd1Nk5sbGUwY2NNUzZZTkdEek1TYW82RlVsc0puTTFnTk45SWQ1R1Vwd1RwMXpVLVlhbnVpYUd1alhJYUlNUmRqREttZEFEVmlR?oc=5",
+   "source": "지디넷코리아",
+   "published": "Wed, 23 Dec 2026 04:04:57 GMT",
+   "snippet": "휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화 지디넷코리아",
+   "score": 9.0,
+   "why": "휴머노이드 공장 양산 경쟁",
+   "category_hint": "로봇",
+   "summary": "휴머노이드 로봇이 무대를 벗어나 공장 투입을 위한 양산 경쟁에 본격적으로 돌입하고 있습니다. 제조 현장 도입을 앞두고 생산 능력을 갖추기 위한 움직임이 빨라지는 추세입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산 경쟁 본격화"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 구간을 유추할 수 있는 구체적인 현장 지표가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "실제 공장 라인에 투입했을 때 기존 산업용 로봇 대비 수삽 공정이나 조립 오차를 얼마나 견딜 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "e09c8baf2f40",
+   "title": "세라믹 코어 쟁탈전 불붙었다…유니온머티리얼·삼화전자 수급 쏠림 '눈에 띄네' - 핀포인트뉴스",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KREJpNG52dHI0QTdpOGkyNk1uanFSeENWaExUWWpuUWpBbDBrd01tTmxwV0wtOUk1VDBCbENyb3BRcDNjZW81NWV4aGJKOEhNeXZpSWUtemk3bU1hQmlRZ1M5b1FTUEloVWNueTBVYmtwaVHSAXdBVV95cUxPZkNfNTd2clFOR0hQUFdnQmRyZ3V2Ymx6NG5ETUhnanRzLWd5aEc3RWo0R0RaS0U3cGFkT1lrNTUwY0RrU1VHekx0QjFxLTdCU0Jmak8tN2lJQXFtZ2swUXlfcXRqREtUY0c2aFZ0d0dVRTRJSHh1OA?oc=5",
+   "source": "핀포인트뉴스",
+   "published": "Wed, 23 Dec 2026 02:17:55 GMT",
+   "snippet": "세라믹 코어 쟁탈전 불붙었다…유니온머티리얼·삼화전자 수급 쏠림 '눈에 띄네' 핀포인트뉴스",
+   "score": 8.0,
+   "why": "부품 수급 및 쏠림 현상",
+   "category_hint": "부품·공급망",
+   "summary": "세라믹 코어 부품을 구하기 위한 쟁탈전이 벌어지면서 특정 기업으로 수급이 쏠리는 현상이 나타나고 있습니다. 공급망 집중으로 인한 리드타임과 대체 공급처 확보 여부가 중요해질 시점입니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "유니온머티리얼",
+      "evidence": "유니온머티리얼·삼화전자"
+     },
+     {
+      "value": "삼화전자",
+      "evidence": "유니온머티리얼·삼화전자"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 수율에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문 제목 외에 병목을 유추할 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 두 기업으로 수급이 쏠릴 때 우리 물량까지 받아줄 리드타임이 확보될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급"
+   ]
+  },
+  {
+   "id": "4cebc7d06784",
+   "title": "\"두께 줄이고 토크 4배…로봇 모터 판 바꾼다\" - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXpCdWlCWURXSWk4UFk3NHNlR0VYNWpXc3d5eEl3Z3hZcVFERnRSbEFiVElpTUhlMEl6dTdkdTVGN3ZDX2hxazN3VnVaTm5tUVZjRGZRX2ZrRWtzYkVnMkgzUWFuNUZjdFl5d2xkZndWZ2xYUS1XSEhwbFBXMkxVaw?oc=5",
+   "source": "이데일리",
+   "published": "Wed, 23 Dec 2026 20:24:02 GMT",
+   "snippet": "\"두께 줄이고 토크 4배…로봇 모터 판 바꾼다\" 이데일리",
+   "score": 8.0,
+   "why": "로봇 부품 모터 스펙 혁신",
+   "category_hint": "부품·공급망",
+   "summary": "로봇 모터의 두께를 줄이고 토크를 4배 높여 기존 시장의 판도를 바꾸겠다는 내용입니다. 제품의 구체적인 양산 계획이나 수급 상황은 제시되지 않았습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "설계 양산성",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "4배",
+      "evidence": "두께 줄이고 토크 4배"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 설계 사양이나 제조 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 단서가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "토크를 4배 높이면서 두께를 줄였다면 발열과 감속기 내구성 문제는 어떻게 해결했을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "8091352d5e7b",
+   "title": "\"글로벌에스엠, 보유 현금이 시총 웃돌아…로봇 부품 양산 주목\" - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53N2xJeF8zX0kyNmFxMjF2dW1wVlFGOE9BMWt0aTR1YlliOC1wc0E0TUw5azl1X3pBcFUwV1QydDVJTXBLYnEtejFfc1ptanZ6Um1SYlNNWTJHZw?oc=5",
+   "source": "파이낸셜뉴스",
+   "published": "Wed, 23 Dec 2026 05:16:37 GMT",
+   "snippet": "\"글로벌에스엠, 보유 현금이 시총 웃돌아…로봇 부품 양산 주목\" 파이낸셜뉴스",
+   "score": 8.0,
+   "why": "로봇 부품 양산 기대감",
+   "category_hint": "부품·공급망",
+   "summary": "글로벌에스엠이 풍부한 보유 현금을 바탕으로 로봇 부품 양산에 나설 것으로 주목받고 있다. 재무 건전성을 기반으로 신사업 확장과 양산 체제 구축에 관심이 모아진다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "글로벌에스엠",
+      "evidence": "글로벌에스엠, 보유 현금이 시총 웃돌아"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 부품 양산 주목"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 공급망 정보나 생산 수율 언급이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "보유 현금이 많다고 하는데, 실제 로봇 부품 양산 라인을 깔 때 금형 투자나 초기 설비 비용을 얼마나 빠르게 집행할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "936e5b5d0438",
+   "title": "에이로봇, 대구에 휴머노이드 생산거점 구축 추진 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSTgxVi10MzFoR2JIYmIxN0JNNVdpYk82VUZkMzhVb0hGODZRc3RDVXpYUGNyUkl6X2laMWdsdEE0azRad202V1V3OUE0SDRZYm5sWEwwbDRNbVpkNXBKR2tHa3MybjlnSmN5STc1cnJOb1AyLUd4NmNjanAtTWUtTA?oc=5",
+   "source": "이데일리",
+   "published": "Wed, 23 Dec 2026 11:05:15 GMT",
+   "snippet": "에이로봇, 대구에 휴머노이드 생산거점 구축 추진 이데일리",
+   "score": 8.0,
+   "why": "로봇 생산거점 구축 추진",
+   "category_hint": "로봇",
+   "summary": "에이로봇이 대구에 휴머노이드 로봇 생산거점 구축을 추진한다. 구체적인 양산 일정이나 생산 규모는 아직 확인되지 않았다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "에이로봇",
+      "evidence": "에이로봇, 대구에 휴머노이드 생산거점 구축"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "생산거점 구축 추진 단계일 뿐 구체적인 양산 설계나 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "구체적인 생산 계획이나 부품 수급 관련 정보가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "대구에 세운다는 생산거점이 단순 조립 라인일까, 아니면 핵심 부품 가공까지 맡는 공장일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "95d615256528",
+   "title": "[2027 경제정책방향] 1조원 초혁신경제펀드, 로봇 양산 도울까 - 와우테일",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTSmMwZzVvZngyMTVYRHM5Q3czWUxrVlZVUkVKQnQxYWxqWXdSd0FtWHJEWHB0aUlyQkFEeldHOGtQYWZtZUV5SGhVLS1xWTA?oc=5",
+   "source": "와우테일",
+   "published": "Wed, 23 Dec 2026 14:27:27 GMT",
+   "snippet": "[2027 경제정책방향] 1조원 초혁신경제펀드, 로봇 양산 도울까 와우테일",
+   "score": 7.0,
+   "why": "로봇 양산 자금 지원 정책",
+   "category_hint": "정책·인증",
+   "summary": "정부가 로봇 등의 양산을 지원하기 위해 1조 원 규모의 초혁신경제펀드를 조성하는 경제정책방향을 발표했다. 이번 정책이 실제 현장의 로봇 양산과 부품 공급에 어떤 실질적 도움을 줄지 주목된다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 도울까"
+    },
+    "numbers": [
+     {
+      "value": "1조원",
+      "evidence": "1조원 초혁신경제펀드"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "1조 원 규모의 펀드가 실제 부품 수급이나 외주 조립 라인 구축 비용까지 지원될 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "4e2c090d56b0",
+   "title": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 - 메디팜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oOFBlZUd4aE9RUnAxZVZsR2NHSDdBYjEyakVSeHRnUWhNM3daZGJwZXc0enN5SjVsdFpfNW5QdVQ5VGtPakhHdFRHVW5yUkhoTGF3bC0tVndxbmFmSWc5eVFGWE5IazVQLUlhQTg5ZHB4QdIBdkFVX3lxTFAzUUYtOFdIZkFmVUxWUVhzZWdZd0hCVVJma3FNdHpBVHY3akM4aGU0SEV3MDc2dE5ZVmlHU1RwLVdZZW5pN2lxbHFjSVVGdGhBazhsSURZYy1uMi05ZW5GYmNEaHB1cTdIRVNyUDBlMVRTMDJmcXc?oc=5",
+   "source": "메디팜뉴스",
+   "published": "Wed, 23 Dec 2026 12:32:33 GMT",
+   "snippet": "양산부산대병원, 수술 보조 휴머노이드 로봇 개발 메디팜뉴스",
+   "score": 6.0,
+   "why": "의료용 로봇 개발 소식",
+   "category_hint": "로봇",
+   "summary": "양산부산대병원이 수술을 보조하는 휴머노이드 로봇을 개발했다. 의료 현장 적용을 위한 연구 단계로 볼 수 있다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "수술 보조 휴머노이드 로봇 개발"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 설계나 부품 정보가 없어 판단할 수 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정에 대한 언급이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 수술 보조 로봇은 인증과 멸균 처리가 까다로울 텐데, 양산 단계에서 이를 어떻게 해결할 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "f9735c538b44",
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mVWpZZk41cGdyMjA5Wkc5MlRrZU1JNU5wczFTZXhNaUtjalA1RDlwS0U0aXBpUm14Q21lVVNXd2M4anhNY0o0YnYwTThvY2lEa0thTWpyanR1RnJ3bUJTTmJISXg3bGFtbkRIMURHNEtkOWc?oc=5",
+   "source": "다나와 자동차",
+   "published": "Wed, 23 Dec 2026 03:28:32 GMT",
+   "snippet": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "score": 0.0,
+   "why": "자동차 견적 플랫폼 광고",
+   "category_hint": "기타",
+   "summary": "다나와 자동차는 자동차 전문 견적 및 가격 비교 서비스를 제공하는 플랫폼이다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "제조 및 양산과 관련된 내용이 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "생산 병목을 유추할 수 있는 정보가 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 플랫폼 서비스 소개 기사가 하드웨어 제조 현장과 무슨 관련이 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "a9908c2fd1eb",
+   "title": "양산부산대병원, 단일공 로봇 대장수술 100례 - 간호사신문",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrLWdLYjljd1VlSm9TYWF2RGt6QkM4WkxqZzFXMWNTV1J3R2FrUmRDYl9Td3VFcnJCQ0F3QnRtRGFXZUJJNk9fR0htd2J1dWN2blZ1TzZYdkxXTEw4NGtwejNCaTdZeFdSYVlNbTVR?oc=5",
+   "source": "간호사신문",
+   "published": "Thu, 24 Dec 2026 00:28:00 GMT",
+   "snippet": "양산부산대병원, 단일공 로봇 대장수술 100례 간호사신문",
+   "score": 0.0,
+   "why": "병원 로봇 수술 실적",
+   "category_hint": "기타",
+   "summary": "양산부산대병원이 단일공 로봇 대장수술 100례를 달성했다. 해당 의료 현장에서 로봇을 활용한 수술 성과를 기록했다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "양산부산대병원",
+      "evidence": "양산부산대병원"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "100례",
+      "evidence": "대장수술 100례"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 및 양산 관련 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상에 대한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "의료용 로봇 도입과 수술 건수 증가가 실제 장비 유지보수나 소모품 수급에 어떤 영향을 미칠까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
