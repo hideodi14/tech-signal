@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:28+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "383f8e8569f2",
+   "title": "레인보우로보틱스 | 삼성전자와의 협력 강화, 개발 용역에서 로봇 양산으로 전환 - 네이버 프리미엄콘텐츠",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanE2dFRsSXVkelo5Q3ZQa3ZNOVkxOHgtcnBMSUJOdkdEUUYzZTBucGQ1Y053RVdZQ2I2ZkdfN3lEUDB1X2stbFA2QnlIUl8tM1paR0RhcUhhczVZcm45QnNnam43MG01WnhOWHUxU3NtZ1lSelJfSVBCMEFtQVN6RjdXNGt2S2Q0?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "published": "Thu, 24 Dec 2026 06:52:00 GMT",
+   "snippet": "레인보우로보틱스 | 삼성전자와의 협력 강화, 개발 용역에서 로봇 양산으로 전환 네이버 프리미엄콘텐츠",
+   "score": 10.0,
+   "why": "개발에서 로봇 양산으로 전환",
+   "category_hint": "로봇",
+   "summary": "레인보우로보틱스가 삼성전자와의 협력을 바탕으로 개발 용역 중심에서 로봇 양산 체제로 전환하고 있다. 양산 단계 진입에 따라 부품 수급과 외주 조립 능력이 중요한 과제로 부각될 전망이다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "레인보우로보틱스",
+      "evidence": "레인보우로보틱스"
+     },
+     {
+      "value": "삼성전자",
+      "evidence": "삼성전자와의 협력 강화"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산으로 전환"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "개발 용역에서 본격적인 양산 단계로 전환되면서 대량 생산을 위한 부품 조달과 조립 공정 안정화가 필요하다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "부품 수급 및 양산 공정 구축",
+     "reason": "개발 단계에서 양산 단계로 넘어갈 때 부품 공급망과 외주 조립 라인의 정합성을 맞추는 과정이 병목이 되기 쉽다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "개발 용역에서 양산으로 전환할 때 삼성전자와의 협력 물량을 소화하기 위한 자체 조립 라인과 외주처의 캐파는 충분한가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "ee55ad2e0c14",
+   "title": "서진오토모티브-로브로스, 휴머노이드 로봇 공동개발 '맞손'... 산업용 양산 체계 구축 - 다나와 자동차",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YRUtybWlLSjluekpJU1lEQjRPQXRoVkMzN3hfTHZCMTE3cm45TmY1QVpLYUZ6UXk4eGt3MW9vWmxFamI3ZFliZEdqWnc?oc=5",
+   "source": "다나와 자동차",
+   "published": "Thu, 24 Dec 2026 07:44:41 GMT",
+   "snippet": "서진오토모티브-로브로스, 휴머노이드 로봇 공동개발 '맞손'... 산업용 양산 체계 구축 다나와 자동차",
+   "score": 9.0,
+   "why": "로봇 산업용 양산 체계 구축",
+   "category_hint": "로봇",
+   "summary": "서진오토모티브와 로브로스가 휴머노이드 로봇 공동개발과 산업용 양산 체계 구축을 위해 손을 잡았다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "서진오토모티브",
+      "evidence": "서진오토모티브-로브로스, 휴머노이드 로봇"
+     },
+     {
+      "value": "로브로스",
+      "evidence": "서진오토모티브-로브로스, 휴머노이드 로봇"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "산업용 양산 체계 구축"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 설계나 양산 공정에 대한 상세 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 단서가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "자동차 부품 양산 경험이 있는 서진오토모티브가 휴머노이드 로봇 조립 라인을 구축할 때 기존 설비를 그대로 쓸 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "25b83b77b74c",
+   "title": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사업도 탄력 - 팝콘뉴스",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tWG04Ym50c3dYcXNmNk8zMWJrU05NdTVjd2hQcTVfYTV4Q3BESkhZdS1IUmVRTlUwZU93bE1GZEpsbDRMOTdpVjhtQmppdUVGWEVLZ1VNeUZzZ01wMzgzQ3JPZWdmTnJfaGhfeDZxUdIBckFVX3lxTE9iZzAxU3pOUmp5Z0hybnhnWm1LVkRXT0swa0dqbVpNMWcyckdCdUNhOWphRldEQkloLUhMTGZvVzI3ZzNUNnFLNU5ZLWVIZWo3eFVLbHJJVW40QU5wMFpfYmJHMllTcmw5YXh4bDU0RmxUQQ?oc=5",
+   "source": "팝콘뉴스",
+   "published": "Thu, 24 Dec 2026 22:00:00 GMT",
+   "snippet": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사업도 탄력 팝콘뉴스",
+   "score": 9.0,
+   "why": "로봇 양산 채비 및 부품 사업",
+   "category_hint": "로봇",
+   "summary": "현대차그룹의 로봇 아틀라스가 양산 채비에 들어가면서 관련 부품 사업도 함께 탄력을 받고 있습니다. CES 2027을 앞두고 양산 준비 단계에 대한 기대감이 커지고 있습니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹 '아틀라스'"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산 채비에"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정의 구체적인 기술적 난이도나 공정 상의 애로사항이 언급되지 않았다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유발할 만한 구체적인 부품 수급이나 라인 가동 관련 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "아틀라스 양산 라인을 구축할 때 핵심 부품 수급과 외주 조립 라인의 초기 수율 안정화 중 어디가 더 큰 난관이 될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "53944e64056b",
+   "title": "FF EAI 로보틱스, 美 샌버너디노 로봇 공장 가동…\"연 1만대 생산 목표\" - IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xWTlyR3ZRaklZOTEtTlQ5M2kwdlZMRkVnNXpuVWJZYUlrb3ZjSzUzcmxFTVhXT0hMVU9RWjZmVWR6aWdXZy02VTVKYlZWUV9xYVhUZGNhZjZQcUZLU0VieWxfRmE4UjFK?oc=5",
+   "source": "IT타임스",
+   "published": "Thu, 24 Dec 2026 04:05:33 GMT",
+   "snippet": "FF EAI 로보틱스, 美 샌버너디노 로봇 공장 가동…\"연 1만대 생산 목표\" IT타임스",
+   "score": 9.0,
+   "why": "로봇 공장 가동 및 연간 생산 목표",
+   "category_hint": "로봇",
+   "summary": "FF EAI 로보틱스가 미국 샌버너디노에 로봇 공장을 가동하며 연간 1만 대 생산 목표를 제시했습니다. 현지 생산 체제를 통해 로봇 양산에 본격적으로 돌입할 전망입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "FF EAI 로보틱스",
+      "evidence": "FF EAI 로보틱스"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 공장 가동"
+    },
+    "numbers": [
+     {
+      "value": "연 1만대",
+      "evidence": "연 1만대 생산 목표"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "신규 공장 가동 초기에는 연 1만 대 목표 물량에 맞춰 조립 라인 수율과 부품 공급망을 안정화하는 것이 관건이다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "신규 공장 초기 라인 셋업 및 부품 수급 안정화",
+     "reason": "공장 가동 직후 대량 생산 체제로 전환하는 과정에서 조립 공정 병목과 부품 수급 지연이 발생할 수 있다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "신규 샌버너디노 공장에서 연 1만 대를 실제로 조립·검사할 때 초반 불량률과 부품 수급은 어디서 먼저 막힐까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "04798f4d6500",
+   "title": "[테크] 로봇이 로봇을 만든다...中, 휴머노이드 로봇 양산 기술 구현-Xinhua - 신화망",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ocGdYZEZIOU1QQzdGNl9lU1Z3MjFrMWJ5aGxYcDJYUHFsRkMxQ1hKQWRmSmtiNFRpV3NNWUJmOE5halE4Y3pDamFSclB0bEdLcUlibmZnaGNtbWRLSXBJUU83OFpMb1I5bmRKeWJNV1FURnF6S2c?oc=5",
+   "source": "신화망",
+   "published": "Thu, 24 Dec 2026 06:15:15 GMT",
+   "snippet": "[테크] 로봇이 로봇을 만든다...中, 휴머노이드 로봇 양산 기술 구현-Xinhua 신화망",
+   "score": 8.0,
+   "why": "휴머노이드 로봇 양산 기술 구현",
+   "category_hint": "로봇",
+   "summary": "중국에서 휴머노이드 로봇을 로봇이 직접 생산하는 양산 기술이 구현되었습니다. 휴머노이드 로봇의 대량 생산 체계 전환 가능성을 보여줍니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "양산",
+     "evidence": "휴머노이드 로봇 양산 기술 구현"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 수율 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "로봇이 로봇을 조립하는 이 라인에서 실제 수율과 자삽·수삽 공정의 안정성은 어느 정도 수준일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기",
+    "설계 양산성",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "c77ae228ff3a",
+   "title": "LG전자 주가 5% 상승…로봇 양산 준비·AI 냉각 수주 3조원, 본업도 회복 - 톱스타뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iWlZJMjhOZTJKckhzeWt4MmFVa0R5RHFZVnZ5ME1kWDY4NjdpdzM0THpKbUpaYUk1Y2R0NncwVjRKNnpzdnVyVkxUTlBIMFNVa1ZlNDJ4MWllZEdnMjJpX21xZmtvaEt2MG1KWDdBUW04dw?oc=5",
+   "source": "톱스타뉴스",
+   "published": "Thu, 24 Dec 2026 04:51:52 GMT",
+   "snippet": "LG전자 주가 5% 상승…로봇 양산 준비·AI 냉각 수주 3조원, 본업도 회복 톱스타뉴스",
+   "score": 8.0,
+   "why": "가전사 로봇 양산 준비 및 수주",
+   "category_hint": "로봇",
+   "summary": "LG전자가 로봇 양산 준비와 AI 냉각 수주 성과에 힘입어 주가 상승세를 보이고 있습니다. 본업 회복과 함께 미래 신사업의 양산 단계 진입이 가속화될 전망입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "LG전자",
+      "evidence": "LG전자 주가 5% 상승"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 준비"
+    },
+    "numbers": [
+     {
+      "value": "3조원",
+      "evidence": "AI 냉각 수주 3조원"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 로봇 양산의 구체적인 공정이나 부품 수급 상황에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 정보가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "로봇 양산 라인을 구축할 때 기존 가전 생산라인을 전환하는 건가, 아니면 별도 외주 업체를 쓰나?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "12d136287539",
+   "title": "OpenAI job postings hint at physical retail stores as AI hardware launch approaches - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRkJsY2RzcTZpVHFWaUJsQ0RQQmZZT1ZiakM4OVlIR0d0STBZRVQ2elZrczdDYjlRV0Z5aldOU3NaclVMejhlYTBFVnBxV0VaNDVZZ2ZMXzRncXRsOVc1YURMTTczOHI0SlczRk9DTDRtY3RRZDVqR2NfNk56aGNaUjJkQ1Jkd2JrTXlvMU84VHFJcUV0ZjI4bEp0SVBSdUgtcWV0a2pOc2ZQemVNMkVSOUtXS1lHSUl0TnFsWGJOUkNXYngtZ1RBVUxGWWl2cmpaSFRzQk15OUt2VFFXelhUZFR3cW0wZXJFMkE?oc=5",
+   "source": "Proactive financial news",
+   "published": "Thu, 24 Dec 2026 14:46:00 GMT",
+   "snippet": "OpenAI job postings hint at physical retail stores as AI hardware launch approaches Proactive financial news",
+   "score": 8.0,
+   "why": "AI 하드웨어 출시 임박 소식",
+   "category_hint": "AI기기·가전",
+   "summary": "OpenAI의 채용 공고를 통해 오프라인 소매점 운영 및 AI 하드웨어 출시 임박 정황이 포착되었다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "수요·시장성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI job postings"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "AI hardware launch approaches"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 하드웨어 생산 공정이나 구체적인 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공급망이나 양산 병목을 유추할 만한 근거가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "OpenAI가 자체 하드웨어를 직접 유통하고 판매한다면 기존 유통망과 비교해 초기 물량 확보와 재고 관리에서 어떤 문제가 생길까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "4e0bde609757",
+   "title": "[특징주] 비에이치, 로봇 부품 공급 확대 기대에 22% 급등…사업 다각화 ‘재평가’ - https://www.moneystorm.kr/",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaFBKaG9WRllUT3o3V0hXRlJpMlJKcXBuNWRWYjcyZ1JRd3Z2OUl5S1N0bk9DMTl0QlQ3cy1MMG02Vld0bkF3aDY1TFB0VzJsZ09aenFFR1lrazdSTUtHS3ZrOHdZWEJuQUx3?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "published": "Thu, 24 Dec 2026 07:44:39 GMT",
+   "snippet": "[특징주] 비에이치, 로봇 부품 공급 확대 기대에 22% 급등…사업 다각화 ‘재평가’ https://www.moneystorm.kr/",
+   "score": 7.0,
+   "why": "로봇 부품 공급 확대 기대",
+   "category_hint": "부품·공급망",
+   "summary": "비에이치가 로봇 부품 공급 확대 기대를 받으며 주가가 급등했다. 이번 공급 확대를 통해 사업 다각화 측면에서 재평가를 받고 있다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "비에이치",
+      "evidence": "비에이치, 로봇 부품 공급 확대 기대에"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "22%",
+      "evidence": "기대에 22% 급등"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공급 확대에 따른 구체적인 생산 병목 구간이 언급되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "기존 FPCB 주력 사업에서 로봇용 부품으로 라인을 전환할 때 기존 생산 설비와 수율에 문제는 없을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "d1691791bc96",
+   "title": "OpenAI Retail Job Listing: Jan. 8 Deadline, 0 Stores Named - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmM4aG9Xc3Ntem5kQlA2ZjA5NXJ3QU1OLXlvbVd4VW94Q2lVbjNZbGpBa2FvZ2ZjalFHb203WGhEYkNQUmxxN1kwNHJDSk9CcXJLQmh6WjJrakl2VjRXQlllZWpoNnlGYVg0TllGTDVQNDlfd205bVpKdXlzU0szRE42QlFsc1FoVE5ZVmNqTjBpRFQ5TXRoVGI2NFlvNUtrVTlKbDE0M0U?oc=5",
+   "source": "shattered.io",
+   "published": "Thu, 24 Dec 2026 02:18:27 GMT",
+   "snippet": "OpenAI Retail Job Listing: Jan. 8 Deadline, 0 Stores Named shattered.io",
+   "score": 4.0,
+   "why": "구인 공고 기반의 단순 추정 기사",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈에이아이(OpenAI)가 소매 관련 직무 채용 공고를 게시했으며 마감일은 1월 8일이다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI Retail Job Listing"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 및 양산과 관련된 구체적인 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 내용이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "오픈에이아이가 직접 오프라인 매장을 열거나 하드웨어 유통을 준비하는 것일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
