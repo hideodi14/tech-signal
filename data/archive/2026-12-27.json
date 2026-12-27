@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:57+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "1ba5a7bf17b2",
+   "title": "\"45㎝ 좁은 통로도 거뜬\"…대만 프라이맥스·폭스콘, 일본 식당 맞춤 AI 로봇 양산 - IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnblJmVlF6OEMtVm5ZT2U3MEswdEJqN0o0elRiOFo2THI2X19CaDMyXzhrTEI4bW5sWTZnbVc0V0ZnYzByT1hJMEFJMXVRank5NGdIM0gxdWlRTUpMN0tFbzVnNjdHZm8x?oc=5",
+   "source": "IT타임스",
+   "published": "Sat, 26 Dec 2026 09:27:09 GMT",
+   "snippet": "\"45㎝ 좁은 통로도 거뜬\"…대만 프라이맥스·폭스콘, 일본 식당 맞춤 AI 로봇 양산 IT타임스",
+   "score": 8.0,
+   "why": "폭스콘 EMS 양산 및 로봇 탑재",
+   "category_hint": "로봇",
+   "summary": "대만 프라이맥스와 폭스콘이 일본 식당 환경에 맞춘 AI 로봇 양산에 돌입했습니다. 45cm의 좁은 통로도 통과할 수 있도록 설계된 것이 특징입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "프라이맥스",
+      "evidence": "대만 프라이맥스·폭스콘"
+     },
+     {
+      "value": "폭스콘",
+      "evidence": "대만 프라이맥스·폭스콘"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "AI 로봇 양산"
+    },
+    "numbers": [
+     {
+      "value": "45㎝",
+      "evidence": "45㎝ 좁은 통로도 거뜬"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "폭스콘 등 대형 EMS 기업이 양산을 맡아 제조 역량은 갖추었으나, 일본 식당의 협소한 환경에 맞춘 소형화와 센서 정밀도를 유지해야 한다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "일본 식당 환경 맞춤형 센서 및 좁은 통로 주행 안정성 확보",
+     "reason": "45cm 좁은 통로 주행과 일본 현지 식당 환경에 맞춘 커스터마이징이 필요하기 때문이다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "폭스콘이 양산을 맡았는데, 일본 식당의 다양한 인테리어 변수에 대응하는 현지화 테스트는 충분히 거치고 투입되는 것일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "36b077d4ec88",
+   "title": "전기차 넘어 로봇으로…샤오펑, 로봇 R&D 인력 2027년 1000명 넘긴다 - 디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54VHJXRmxaUEFBMUxnQ2dpdkxVSnpoUk5FX2ZKLS0xZXRWejJtd19fc2R4OTB0UTFFUDBkQnlCN1kxWlRyalVCNlRmUlh3aUhPR2MwZVNEZ2hQTE1Nakk5SzRoWUNDXzVYZTNQeWxXal9la1U?oc=5",
+   "source": "디지털투데이",
+   "published": "Sat, 26 Dec 2026 06:03:38 GMT",
+   "snippet": "전기차 넘어 로봇으로…샤오펑, 로봇 R&D 인력 2027년 1000명 넘긴다 디지털투데이",
+   "score": 2.0,
+   "why": "단순 R&D 인력 채용 계획",
+   "category_hint": "로봇",
+   "summary": "샤오펑이 전기차를 넘어 로봇 사업 확장을 위해 2027년까지 로봇 R&D 인력을 1000명 이상으로 확대할 계획이다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "샤오펑",
+      "evidence": "샤오펑, 로봇 R&D 인력 2027년 1000명 넘긴다"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "2027년 1000명",
+      "evidence": "2027년 1000명 넘긴다"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "R&D 인력 확충 계획 외에 제조 및 양산 난이도를 파악할 수 있는 구체적인 정보가 없다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "공급망이나 양산 공정에 대한 언급이 없어 병목 구간을 예상할 수 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "R&D 인력을 늘리는 만큼 실제 양산을 위한 외주 조립 및 부품 공급망 확보는 어떤 일정으로 진행될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "bcc05d2f1e88",
+   "title": "구미국가산단, 제조업 세대교체 본격화…반도체·전자 넘어 AI·로봇 산업으로 - 미디어디펜스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUWtsdlNJX2poWXRxZVYtUE1NRkNLYzQxSERKSlliY0JQcFp5dFNPWEZLVi1aNk9vWnBOM1puLXlCM09CbHU4SEszNjl6dmpKYjNYWGxhOEFSZkNhOWRqU1dpWVg0eElDQXc?oc=5",
+   "source": "미디어디펜스",
+   "published": "Sun, 27 Dec 2026 00:38:05 GMT",
+   "snippet": "구미국가산단, 제조업 세대교체 본격화…반도체·전자 넘어 AI·로봇 산업으로 미디어디펜스",
+   "score": 1.0,
+   "why": "단순 지역 산업 구조 개편 보도",
+   "category_hint": "정책·인증",
+   "summary": "구미국가산단이 기존 반도체와 전자 중심의 제조업에서 AI와 로봇 산업으로 세대교체를 본격화하고 있다. 지역 산업 구조의 전환을 통해 첨단 산업 생태계 조성에 나서는 모습이다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 공정이나 양산 관련 난이도에 대한 근거가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 산업 전환 과정의 구체적인 병목 구간을 파악할 수 있는 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "구미산단이 AI와 로봇으로 체질을 바꿀 때, 기존 전자·반도체 인프라를 얼마나 재활용할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
