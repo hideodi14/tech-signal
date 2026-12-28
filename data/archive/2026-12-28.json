@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T10:24+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "2585faf56703",
+   "title": "OpenAI Device Delayed to 2027: What Is Confirmed - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXRHSU1FQnRRMnNZVnhNV2VmRWFnRGItMkRkWF80OHdKTkprelVCS2s4REdGSnVxdWlpcGVfa05rU3RCT2JOREdmRFVXN192ZEZOdUhUWFhqZklXa1ZKXzBsOEtWblJac1Q1OFBjTFdtT1I1TWpvZWJkNDhHOEpRZjVBTlpkRGVoWE9VaHZ0UmVoRmNaeHc?oc=5",
+   "source": "shattered.io",
+   "published": "Sun, 27 Dec 2026 09:52:54 GMT",
+   "snippet": "OpenAI Device Delayed to 2027: What Is Confirmed shattered.io",
+   "score": 8.0,
+   "why": "AI 기기 출시 지연 사례",
+   "category_hint": "AI기기·가전",
+   "summary": "오픈에이아이의 하드웨어 기기 출시가 2027년으로 연기되었다. 구체적인 사양과 일정은 제한적으로만 확인되고 있다.",
+   "category": "AI기기·가전",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "OpenAI",
+      "evidence": "OpenAI Device"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "Delayed to 2027"
+    },
+    "numbers": [
+     {
+      "value": "2027",
+      "evidence": "Delayed to 2027"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 제조 공정이나 설계 정보가 언급되지 않았다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "출시 연기 외에 공급망이나 제조상 병목 원인이 기재되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "출시 시점이 2027년으로 밀렸다면 내부 설계 변경이나 부품 공급선 재조정이 있었던 걸까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "8aac964bf78b",
+   "title": "한국피아이엠, 美 휴머노이드 선도기업 '로봇 손' 책임진다…핵심 소재 2종 검증·양산 착수 - 프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PTGd0SlRKYk5TZVlHRjNldjVrWUZwQW9zSjhSUTk3MW9CMDZSQ0s0Y1NlQmF6bHRzYy1hbGNQSWFpaDhYczdJLVkxUzM0bzdsMmtSSHBsSFNfc2dyd2ducU5ob1dVdTJ2M3Z6Qg?oc=5",
+   "source": "프라임경제",
+   "published": "Mon, 28 Dec 2026 00:41:28 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 선도기업 '로봇 손' 책임진다…핵심 소재 2종 검증·양산 착수 프라임경제",
+   "score": 7.0,
+   "why": "소재 검증 및 양산 착수",
+   "category_hint": "부품·공급망",
+   "summary": "한국피아이엠이 미국 휴머노이드 로봇 기업의 로봇 손에 들어가는 핵심 소재 2종의 검증 및 양산에 착수했습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, 美 휴머노이드 선도기업"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "핵심 소재 2종 검증·양산 착수"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 난이도나 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "미국 휴머노이드 선도기업이 요구하는 소재 품질과 납기 기준을 맞추기 위해 초기 수율을 어떻게 확보할 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "부품 수급",
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "c98371645eec",
+   "title": "한국피아이엠, 美 휴머노이드 기업과 로봇 핸드 액추에이터 소재 2종 검증 - 파이낸스스코프",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9meVNYSVZJcENYZjdtVTRkYS1oMHFiTElCUGpZMEFmUnZtbE1VdWJydk8yeC1ubWlVZ3NlbG1kbkhyeTN3cks4MXRLMG5kNDhoMnVWUjNqMms5cEZ4cGZaemdRaUVQaTFZbWc?oc=5",
+   "source": "파이낸스스코프",
+   "published": "Mon, 28 Dec 2026 00:44:00 GMT",
+   "snippet": "한국피아이엠, 美 휴머노이드 기업과 로봇 핸드 액추에이터 소재 2종 검증 파이낸스스코프",
+   "score": 6.0,
+   "why": "부품 소재 검증 단계",
+   "category_hint": "부품·공급망",
+   "summary": "한국피아이엠이 미국 휴머노이드 기업과 로봇 핸드 액추에이터에 사용될 소재 2종에 대한 검증을 진행하고 있다. 양산 전 단계에서 소재 적합성을 확인하는 과정으로 보인다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠"
+     }
+    ],
+    "stage": {
+     "value": "시제품",
+     "evidence": "소재 2종 검증"
+    },
+    "numbers": [
+     {
+      "value": "2종",
+      "evidence": "소재 2종 검증"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "소재 검증 단계에 대한 구체적인 물량이나 공정 난이도 정보가 원문에 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 상세한 납기나 수율 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "미국 휴머노이드 기업에 공급할 소재 검증이 완료되면, 초도 양산 물량에 맞추어 국내 공장에서 바로 대량 생산이 가능한가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "2b3fd99df514",
+   "title": "한국피아이엠, 로봇 핸드 액추에이터 소재 2종 검증 진행 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqQzdGMWxUWkpXdVAyNVE0SEtLNUozdzJhWXBfRkxVRzNYOWNrYjFFQ0poZnVnSENMYnkwQmlyZ0piX0FYeVFPdjdYRkRWMl9zbjZwdEd0WWlHSld5R2xWSA?oc=5",
+   "source": "뉴시스",
+   "published": "Mon, 28 Dec 2026 01:10:17 GMT",
+   "snippet": "한국피아이엠, 로봇 핸드 액추에이터 소재 2종 검증 진행 뉴시스",
+   "score": 6.0,
+   "why": "로봇 부품 소재 검증",
+   "category_hint": "부품·공급망",
+   "summary": "한국피아이엠이 로봇 핸드 액추에이터에 사용될 소재 2종에 대한 검증을 진행하고 있습니다. 신규 부품 소재 도입을 위한 초기 검증 단계로 파악됩니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠"
+     }
+    ],
+    "stage": {
+     "value": "연구",
+     "evidence": "소재 2종 검증 진행"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 소재 검증 진행 외에 양산 난이도를 판단할 수 있는 구체적인 수치나 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 만한 원문 정보가 부족하다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "소재 검증이 완료된 후 양산 라인에 적용할 때 기존 부품과의 호환성과 수율 문제는 없을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "8d9d56087e92",
+   "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\" - AI타임스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IV2xvcHNWTmZEWlFKdlF1LVcycFpLOFA5aGtBbHZNTmh6M3g1Tm53ajJDRGlvMEQzcmw0U3MzLXBnYUIxbFlMelRkY2lFd0FRcUJvc2szTnRTV3ZMaUhFMlZlWXhWd3cyZVE?oc=5",
+   "source": "AI타임스",
+   "published": "Sun, 27 Dec 2026 10:20:02 GMT",
+   "snippet": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\" AI타임스",
+   "score": 5.0,
+   "why": "양산 관련 업계 회의론",
+   "category_hint": "로봇",
+   "summary": "가와사키 CEO는 공장 양산용 휴머노이드 경쟁이 현재로서는 거의 무의미하다는 입장을 밝혔다. 이는 실제 현장 적용성과 경제성에 대한 의문을 제기한 것으로 보인다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "양산 단가",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "가와사키",
+      "evidence": "가와사키 CEO"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 공정이나 기술적 난이도에 대한 수치가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 공정을 유추할 만한 실무 정보가 원문에 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "실제 현장 라인에 휴머노이드를 투입할 때 가장 먼저 부딪히는 한계는 단가일까, 아니면 작업 속도와 안정성일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "e47f9bede3b2",
+   "title": "[뉴스초점] 구미시 2027년 산업발전 로드맵 뭘 담나…AI·로봇 생산기지로 산업지도 다시 그린다 - 대구일보",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KX0xEaUFmc1VGbndkQzVyY2ZVLTR2b0VGcVg2WV8zYTRtbmkwZ3F2aWMyY3RwTTE5TkhISnU0ZHgxMzhweWk1Rjd3SlF2SkJfSG5qcDhJN083bjBVVEMxTUJMbTZxOXRY?oc=5",
+   "source": "대구일보",
+   "published": "Sun, 27 Dec 2026 05:17:32 GMT",
+   "snippet": "[뉴스초점] 구미시 2027년 산업발전 로드맵 뭘 담나…AI·로봇 생산기지로 산업지도 다시 그린다 대구일보",
+   "score": 3.0,
+   "why": "지자체 로드맵 보도",
+   "category_hint": "정책·인증",
+   "summary": "구미시가 2027년 산업발전 로드맵을 통해 AI와 로봇 중심의 생산기지로 산업지도를 재편할 계획이다. 지역 내 관련 산업 육성과 제조 인프라 확충에 초점을 맞추고 있다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 생산 공정이나 부품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 수 있는 구체적인 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "구미시가 AI·로봇 생산기지로 전환할 때 실제 제조 기업들이 입주하거나 양산을 시작할 때 겪을 인프라나 인력 부족 문제는 어떻게 해결할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "86617b866b03",
+   "title": "로보티즈, 테슬라·피규어AI 등 휴머노이드 로봇 양산 '수혜'…\"기업가치 최소 10조 이상\" - 프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tXzFUeVkwbTBpZ1M5clRFZzF0UWNZcWhaYzJwZFdHeW16NVMwcklKVFVDdl9DTkRNWUlaNjdJeU1KNGpUR29QT2kxenVrbEdNcVBpd3JiTGpqdmRlRU5ERXhZYlNiRFc1TnlFVQ?oc=5",
+   "source": "프라임경제",
+   "published": "Sun, 27 Dec 2026 22:59:43 GMT",
+   "snippet": "로보티즈, 테슬라·피규어AI 등 휴머노이드 로봇 양산 '수혜'…\"기업가치 최소 10조 이상\" 프라임경제",
+   "score": 2.0,
+   "why": "주가 및 수혜 기대감 위주",
+   "category_hint": "로봇",
+   "summary": "로보티즈가 글로벌 휴머노이드 로봇 양산에 따른 수혜 기업으로 주목받고 있다. 관련 시장의 성장에 힘입어 기업가치 상승 기대감이 나오고 있다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "로보티즈",
+      "evidence": "로보티즈, 테슬라·피규어AI 등 휴머노이드"
+     },
+     {
+      "value": "테슬라",
+      "evidence": "로보티즈, 테슬라·피규어AI 등 휴머노이드"
+     },
+     {
+      "value": "피규어AI",
+      "evidence": "로보티즈, 테슬라·피규어AI 등 휴머노이드"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "10조 이상",
+      "evidence": "기업가치 최소 10조 이상"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 공정이나 구체적인 기술적 난이도에 대한 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목에 대한 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 기사의 수혜가 실제 매출로 연결되려면 어떤 부품의 공급 계약이 확정되어야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "c9e7d68f8324",
+   "title": "반도체·전자도시 구미, AI·로봇으로 산업 대전환…제조산업 새 판 짠다 - 경북매일",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRm5tY3diQ0J0SHo1VEdVcUVFY3VNMnZOTWxJdDFxWTlsS2xoUTRUdllhYmJlSnd6Tms3SmZaNVllOVdFSXVCdkJ0bzQwc0xXSldCai1veU5Ddw?oc=5",
+   "source": "경북매일",
+   "published": "Sun, 27 Dec 2026 00:54:00 GMT",
+   "snippet": "반도체·전자도시 구미, AI·로봇으로 산업 대전환…제조산업 새 판 짠다 경북매일",
+   "score": 2.0,
+   "why": "지자체 산업 전환 계획",
+   "category_hint": "정책·인증",
+   "summary": "구미시가 반도체와 전자 산업 중심에서 AI와 로봇을 결합한 제조산업 대전환을 추진합니다. 첨단 기술 도입을 통해 지역 제조업의 구조 고도화에 나설 예정입니다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 제품 스펙에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 만한 세부 공정 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "구미시의 이번 산업 대전환 정책이 실제 지역 제조 현장의 부품 수급이나 외주 조립 공정에 어떤 실질적 변화를 가져올까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "37c8ac7686ac",
+   "title": "반도체·전자 넘어 AI·로봇으로…구미의 산업지도가 바뀐다 - 유스연합",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJTmE3aUlzM0RPTnM5U1JVSkg1bXdkRGNEbXZtQWlsV0I2ZFZoa2pNSUtVRUhBWmpQNnBRR3FaaHRyS3QxUklCMlhXUzZJOEplVFdj?oc=5",
+   "source": "유스연합",
+   "published": "Sun, 27 Dec 2026 09:54:55 GMT",
+   "snippet": "반도체·전자 넘어 AI·로봇으로…구미의 산업지도가 바뀐다 유스연합",
+   "score": 2.0,
+   "why": "지자체 산업 전환 계획",
+   "category_hint": "정책·인증",
+   "summary": "구미 지역의 산업 구조가 기존 반도체와 전자 중심에서 AI와 로봇 산업으로 다변화되고 있습니다. 지역 내 신산업 육성을 위한 정책적 전환과 변화가 추진되고 있습니다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 제조 관련 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문이 제목과 출처 수준으로 너무 짧아 병목 구간을 유추할 수 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "구미시가 AI·로봇 산업으로 전환할 때 지역 내 기존 전자부품 협력사들이 신규 장비와 조립 라인을 구축하는 데 시간이 얼마나 걸릴까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "6d36d5929b0f",
+   "title": "구미시, AI·로봇 중심 제조업 대전환…미래 산업생태계 구축 - 경북도민일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGek1zcG16dmpHQWRqUzNLTVNYMEpra2VFTTNwLWMtZTFmVVJnUXRoZE9WNkVwWWhQcHV6NTlKMGl5QlJWZk1iQ2pZWjRoSERaVm9BYVpUSEs0b1M2dm9nMG1ST2pvV3ZvZ0E?oc=5",
+   "source": "경북도민일보",
+   "published": "Sun, 27 Dec 2026 02:39:54 GMT",
+   "snippet": "구미시, AI·로봇 중심 제조업 대전환…미래 산업생태계 구축 경북도민일보",
+   "score": 2.0,
+   "why": "지자체 산업 전환 계획",
+   "category_hint": "정책·인증",
+   "summary": "구미시가 AI와 로봇을 중심으로 제조업의 대전환을 추진하며 미래 산업생태계 구축에 나선다. 지역 제조업의 디지털 전환과 신산업 육성이 본격화될 전망이다.",
+   "category": "정책·인증",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 공정이나 양산 관련 구체적인 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 구체적인 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "지자체의 AI·로봇 전환 지원 사업이 실제 현장 제조 기업들의 부품 수급이나 양산 공정 효율화에 어떤 실질적 도움을 줄 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
