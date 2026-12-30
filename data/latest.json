@@ -1,268 +1,75 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T12:48+09:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T10:58+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "036c5408240a",
-   "title": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\" - 파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3bG1MN25tZEh5RURFT2NETnZEQXp1enJsR25HQU9QNm04TUVvSGJrSjh4a3V3TUdkQzZLLWhUZFZUV3lRNmlOUUlocXd0WnZHc2t2WHZtVW9ldw?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "Mon, 28 Dec 2026 05:57:50 GMT",
-   "snippet": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매주 회의\" 파이낸셜뉴스",
-   "score": 10.0,
-   "why": "로봇 부품 양산 및 공급사 회의",
-   "category_hint": "로봇",
-   "summary": "보스턴다이내믹스가 아틀라스 로봇 손 양산을 총괄할 인력을 채용하며 국내 공급사들과 긴밀한 협업에 나섰다. 양산 체제 구축을 위한 부품 공급망 확보가 본격화되는 양상이다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "부품 수급",
-    "외주 조립·납기"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "보스턴다이내믹스",
-      "evidence": "보스턴다이내믹스, 아틀라스 '로봇 손' 양산"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "아틀라스 '로봇 손' 양산 총괄 뽑는다"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "로봇 손의 구체적인 구조나 부품 사양이 원문에 언급되지 않아 양산 난이도를 판단할 수 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "공급사와의 회의 언급 외에 구체적인 병목 구간에 대한 정보가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "국내 공급사들과 매주 회의를 한다는데, 정밀 제어가 필요한 로봇 손 부품의 초기 수율과 품질 편차를 어떻게 잡을 계획일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급"
-   ]
-  },
-  {
-   "id": "47e8bbb2cd87",
-   "title": "씨메스, 레인보우로보틱스와 양팔로봇 협력··내년 휴머노이드 실제 양산라인에 투입한다 - 데이터투자",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tWktQblBuUXdwdmJaUGFTaVlwV0lBSldSX1dNZ2dKeW45R2JIQm5DZzlKU3hKY05OOEZ3N1N3ZzhqMVA2aTdrbVBqZ29vY0duNWdVYUJRYU1DVkdZNVEzWDB5a2tlVkxfUjlacTFlY0hvV1U?oc=5",
-   "source": "데이터투자",
-   "published": "Tue, 29 Dec 2026 00:56:23 GMT",
-   "snippet": "씨메스, 레인보우로보틱스와 양팔로봇 협력··내년 휴머노이드 실제 양산라인에 투입한다 데이터투자",
-   "score": 10.0,
-   "why": "실제 양산라인에 로봇 투입",
-   "category_hint": "로봇",
-   "summary": "씨메스와 레인보우로보틱스가 양팔로봇 협력을 통해 내년 실제 양산라인에 휴머노이드를 투입할 예정이다. 로봇의 실제 현장 도입과 양산 공정 적용 가능성을 보여주는 사례다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "씨메스",
-      "evidence": "씨메스"
-     },
-     {
-      "value": "레인보우로보틱스",
-      "evidence": "레인보우로보틱스"
-     }
-    ],
-    "stage": {
-     "value": "양산",
-     "evidence": "내년 휴머노이드 실제 양산라인에 투입한다"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "높음",
-     "reason": "휴머노이드 로봇을 실제 양산라인에 투입하는 것은 공정 신뢰성과 동작 안정성 확보 측면에서 난도가 높다.",
-     "confidence": "중간"
-    },
-    "likely_bottleneck": {
-     "value": "실제 양산라인에서의 공정 안정화 및 신뢰성 검증",
-     "reason": "새로운 휴머노이드 형태의 로봇을 현장 라인에 곧바로 적용할 때 초기 트러블슈팅과 수율 확보가 과제다.",
-     "confidence": "중간"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "휴머노이드를 실제 양산라인에 바로 투입할 때 현장 작업자들과의 동선 간섭이나 초기 불량률은 어떻게 잡을 계획일까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "외주 조립·납기",
-    "설계 양산성"
-   ]
-  },
-  {
-   "id": "4c5cec702612",
-   "title": "車 만들듯 로봇 찍어낸다… 완성차 업체들, 내년 휴머노이드 양산 경쟁 - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3b3BRRzdsMVZsMDhIdHdvMldUbGVXRl8zbTQzd1lRSTZSS1ZRTmNfbUE4Y2JIOU9EeDZ6UWxXbkxGamVBTzZEbTQyMHAzdFMxdTNwUHVVaXJocUdWRThMSjRWN1lNR3Z4T2x2d2pQWWNyQmhaZXdkQkVJcjgwZ1nSAZMBQVVfeXFMUHFYM0lOTklGS1ZnaC03YTFYMmFzWVpzb19RYkx4ejBxbWJDRjR4cTIzUDQyNzVNVlFWRFNPbmx0YzFPSTVNRzlack5adU9mbG5NVDZ6MS1wRG15UEM0bXhxTTJuSTcxVkNIaGFqcXhNd2Q2ZFhjM29aTDBDeTZzNzVOWXFWZmRaN2VCWGk3UFBsV0NN?oc=5",
-   "source": "Chosunbiz",
-   "published": "Mon, 28 Dec 2026 01:31:00 GMT",
-   "snippet": "車 만들듯 로봇 찍어낸다… 완성차 업체들, 내년 휴머노이드 양산 경쟁 Chosunbiz",
-   "score": 9.0,
-   "why": "완성차 업체의 로봇 양산 경쟁",
-   "category_hint": "로봇",
-   "summary": "완성차 업체들이 자동차 제조 방식처럼 휴머노이드 로봇을 대량 생산하기 위한 경쟁에 돌입했습니다. 내년 본격적인 양산을 목표로 생산 체제 구축을 추진하고 있습니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "외주 조립·납기",
-    "양산 단가"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": {
-     "value": "양산",
-     "evidence": "내년 휴머노이드 양산 경쟁"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "높음",
-     "reason": "자동차 제조 공정을 휴머노이드 로봇 생산에 직접 적용하려면 조립 자동화와 부품 정밀도 확보 등 초기 양산 진입 장벽이 높습니다.",
-     "confidence": "중간"
-    },
-    "likely_bottleneck": {
-     "value": "완성차 라인과의 공정 호환성 및 핵심 부품 수급",
-     "reason": "새로운 폼팩터인 로봇을 기존 자동차 생산 방식으로 전환하는 과정에서 조립 및 수율 안정화가 병목이 될 수 있습니다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "완성차 제조 라인을 휴머노이드 조립에 그대로 쓴다는데, 수삽 공정 위주인 로봇 부품을 기존 자동화 설비가 어떻게 소화할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "설계 양산성",
-    "양산 단가"
-   ]
-  },
-  {
-   "id": "7187c8434aed",
-   "title": "공정위, 가전 구독 중 부품 단종에 따른 소비자 보상 강화 - 아이티데일리",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZ0pLd2FtRnd2SG4zT0Z1V2ZuQVJtZS1oWTR6WFpNR0Vxd3pKOXMxQm5qS3NmcHJabWVBQzhUajQwUk81Y0puUUZKWmxIQTNWWUx5MXJXejh1QnVGb29mSjVuVlo3OHdm?oc=5",
-   "source": "아이티데일리",
-   "published": "Mon, 28 Dec 2026 22:42:34 GMT",
-   "snippet": "공정위, 가전 구독 중 부품 단종에 따른 소비자 보상 강화 아이티데일리",
-   "score": 8.0,
-   "why": "가전 부품 단종 관련 이슈",
-   "category_hint": "부품·공급망",
-   "summary": "공정거래위원회가 가전 구독 서비스 이용 중 부품 단종이 발생했을 때 소비자에 대한 보상을 강화하는 방안을 추진합니다. 이는 사후 수리 과정에서 부품 수급 문제로 인한 소비자 분권을 줄이기 위한 조치입니다.",
-   "category": "부품·공급망",
-   "ai_lenses": [
-    "부품 수급"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 생산 난이도에 대한 내용이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "원문에 병목 현상에 대한 근거가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "가전 구독 모델에서 제조사가 부품 단종에 대응해 예비 부품 재고를 얼마나 확보해 둬야 손해를 안 볼까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "부품 수급"
-   ]
-  },
-  {
-   "id": "da3499d42e9a",
-   "title": "\"한국피아이엠, 로봇 핸드 양산 핵심 파트너…목표가 10만원\" - IBK證 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tNDR1QjZTeTdja3VUWUpHUDlTSE9uREh4b0V4Sk14UUZCTTJzOXVzaHdNaUliTFlmazZWRDBLR3FNMXVNLWMtSnJWS2lFaDhpZWUwb1RWM2tTazJf?oc=5",
+   "id": "f38edd96ab0e",
+   "title": "클로봇, 현대차 '모베드' 양산 1호 순찰 투입 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51R1l0aHVGSjBDbUxuMlZrQjJYMTBXRXNtQURLYVZiZnc2akJTSjVJeHNoTGhPcHNUaXdUajl2ZTg3T3gzemd6SWRVeXNJWVJ5eE5kcE1GemNQUVI1?oc=5",
    "source": "뉴스핌",
-   "published": "Tue, 29 Dec 2026 00:02:00 GMT",
-   "snippet": "\"한국피아이엠, 로봇 핸드 양산 핵심 파트너…목표가 10만원\" - IBK證 뉴스핌",
-   "score": 8.0,
-   "why": "로봇 부품 양산 파트너십",
+   "published": "Wed, 30 Dec 2026 01:09:00 GMT",
+   "snippet": "클로봇, 현대차 '모베드' 양산 1호 순찰 투입 뉴스핌",
+   "score": 9.0,
+   "why": "로봇 실제 현장 양산 투입",
    "category_hint": "로봇",
-   "summary": "한국피아이엠이 로봇 핸드 양산의 핵심 파트너로 주목받으며 증권사로부터 긍정적인 전망을 받았습니다. 향후 로봇 부품 공급 확대가 기대됩니다.",
+   "summary": "클로봇이 현대차의 모베드 양산 1호를 순찰에 투입했다.",
    "category": "로봇",
    "ai_lenses": [
-    "부품 수급",
     "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "한국피아이엠",
-      "evidence": "한국피아이엠, 로봇 핸드 양산 핵심 파트너"
+      "value": "클로봇",
+      "evidence": "클로봇"
      },
      {
-      "value": "IBK증권",
-      "evidence": "목표가 10만원\" - IBK證"
+      "value": "현대차",
+      "evidence": "현대차"
      }
     ],
     "stage": {
      "value": "양산",
-     "evidence": "로봇 핸드 양산 핵심 파트너"
+     "evidence": "양산 1호"
     },
     "numbers": [
      {
-      "value": "10만원",
-      "evidence": "목표가 10만원"
+      "value": "1호",
+      "evidence": "양산 1호"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없다.",
+     "reason": "원문에 양산 과정의 난이도나 세부 공정에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "병목 구간을 유추할 수 있는 정보가 원문에 없다.",
+     "reason": "원문이 너무 짧아 병목 구간을 유추할 근거가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "한국피아이엠이 실제 로봇 핸드 물량을 받아쳐낼 수 있는 캐파와 수율은 확보한 상태일까?",
+   "review_question": "현대차가 양산한 모베드 1호기를 클로봇이 넘겨받아 현장에 투입할 때, 초기 필드 테스트에서 기계적 결함이나 통신 불량이 발생하면 어느 쪽이 먼저 원인을 분석해야 할까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
   },
   {
-   "id": "8cc56889192a",
-   "title": "현대차·토요타, 대량생산서 로보틱스 해법 찾는다 - 데일리한국",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3ZklLY24tQ09zZVVUVTRlNms1NHRxallJX2ZqQ0tXbjhMckpHSjZ3eVY3Z3FjQThpal9FdGZWS1VCUGFQZVVKUXNyZXc5ZlRlOFZDRlZtc2R1azNxWWRLc2FRdzFiN1M0dDZEZF9oZ9IBc0FVX3lxTE16M1dpbW5EWm00VGFZOXgxSEVmbHh3U1hxUVdrV2dTZFQtZy1SYTNKbV9lLXNCc3U0UXhXRkRnLTBPdG5OUFE1Rl9UVW9GRDRQTmYyNjlseGt5djE2M1BLT3V6UXJoM1c3UWpkSkFEeF9aRTg?oc=5",
-   "source": "데일리한국",
-   "published": "Mon, 28 Dec 2026 06:04:32 GMT",
-   "snippet": "현대차·토요타, 대량생산서 로보틱스 해법 찾는다 데일리한국",
-   "score": 8.0,
-   "why": "로보틱스 대량생산 접근",
+   "id": "378d76f7dc66",
+   "title": "클로봇, 모베드 양산 1호 산업현장 투입…AI 순찰 사업화 추진 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSFVEUnRtOGRJY1E5X2pwSjBwQ182cnJDcmVXWmpvOHdaal8zcHdXUUxFTkE5Mm9GdWVMUmtKUHZOUUJVZUI3cnRjUFZSQ21fX3ZTRXNOLWtxeXFvazdVX0tBcXVJeXNsZDVmTWVvNGY3TFEydmE1VkRacUV2Q01wNQ?oc=5",
+   "source": "이데일리",
+   "published": "Wed, 30 Dec 2026 00:57:50 GMT",
+   "snippet": "클로봇, 모베드 양산 1호 산업현장 투입…AI 순찰 사업화 추진 이데일리",
+   "score": 9.0,
+   "why": "모베드 양산 1호 현장 투입",
    "category_hint": "로봇",
-   "summary": "현대차와 토요타가 로보틱스 분야에서 대량생산 방안을 모색하고 있다. 양사는 대량 생산 체제를 통해 로봇 상용화의 해법을 찾으려는 움직임을 보이고 있다.",
+   "summary": "클로봇이 자체 개발한 모베드 양산 1호기를 산업현장에 투입하고 AI 순찰 사업화를 추진합니다. 현장 적용을 통해 자율주행 로봇의 실증과 확대를 본격화하고 있습니다.",
    "category": "로봇",
    "ai_lenses": [
     "외주 조립·납기"
@@ -270,74 +77,279 @@
    "extracted": {
     "companies": [
      {
-      "value": "현대차",
-      "evidence": "현대차·토요타"
-     },
-     {
-      "value": "토요타",
-      "evidence": "현대차·토요타"
+      "value": "클로봇",
+      "evidence": "클로봇, 모베드 양산 1호 산업현장 투입"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "모베드 양산 1호 산업현장 투입"
+    },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 대량생산 추진 외에 구체적인 양산 공정이나 기술적 난이도에 대한 정보가 없다.",
+     "reason": "원문에 양산 과정의 기술적 난이도나 세부 공정에 대한 언급이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문에 병목 현상을 유추할 수 있는 구체적인 내용이 없다.",
+     "reason": "병목 현상을 유추할 수 있는 구체적인 공급망이나 생산 정보가 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "현대차와 토요타가 로봇 대량생산을 추진할 때 초기 양산 라인 구축과 부품 공급망 확보 중 어디에 더 큰 난관이 있을까?",
+   "review_question": "첫 양산 물량이 현장 투입되었을 때 초기 현장 테스트에서 조립 품질이나 구동계 불량이 발생할 확률은 얼마나 될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "c899d14323c8",
+   "title": "샤오펑 '아이언' 내년 1월 양산…\"3~4년 뒤 로봇이 자동차보다 더 번다\" - 테크42",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOEtGQTFtNG1meFR0Q0hiWmYwcEo2b3JUYzhYaDAtSENoSmVmdS04Z1lfZjdDZ0hOWGozWWN0aTVIZGhFeEhmRjVDYThaaGtGaG9LZVVJY1JZd0NxMFpkelpsOFFMZlc2OTNQRDdkT1hQOUZScC1DYkJRUlVHNGN0bzZwSnZqdw?oc=5",
+   "source": "테크42",
+   "published": "Wed, 30 Dec 2026 00:49:47 GMT",
+   "snippet": "샤오펑 '아이언' 내년 1월 양산…\"3~4년 뒤 로봇이 자동차보다 더 번다\" 테크42",
+   "score": 9.0,
+   "why": "휴머노이드 로봇 양산 일정",
+   "category_hint": "로봇",
+   "summary": "중국 전기차 업체 샤오펑이 자체 개발한 휴머노이드 로봇 '아이언'을 내년 1월 양산할 계획이라고 밝혔다. 샤오펑은 향후 로봇 사업이 자동차 사업보다 더 큰 수익을 낼 것으로 전망하고 있다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "샤오펑",
+      "evidence": "샤오펑 '아이언' 내년 1월 양산"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "내년 1월 양산"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 부품 구성에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "내년 1월이라는 촉박한 일정 안에 휴머노이드 로봇 초도 물량을 외주 공장에서 실제로 조립·검사해낼 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
     "설계 양산성",
-    "양산 단가"
+    "수요·시장성"
    ]
   },
   {
-   "id": "4c464cd82e6a",
-   "title": "Why AI orders leave Taiwanese contract manufacturers with negative free cash flow, but not North American peers - digitimes",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVHlCd2pnVTFJZmZ2Rmc2N09hTF9URUwtZHNyTjdsM2ZmQmw0ZjF4V1YxdTV5eWpOempxYnJJRVo1SXFRS0pGOUhIWFVoTWo3bmVlVUc0OE1WWXVOM3FXUkRoT2ZLZnVjM0hjSUptWFVfSDF5d2FKLWNlS29xMkxwaU9WTFg0ZHBJT1VRZ1pFbUNya2RpdC13?oc=5",
-   "source": "digitimes",
-   "published": "Mon, 28 Dec 2026 04:00:23 GMT",
-   "snippet": "Why AI orders leave Taiwanese contract manufacturers with negative free cash flow, but not North American peers digitimes",
-   "score": 8.0,
-   "why": "EMS 계약 제조사 현금흐름 이슈",
-   "category_hint": "외주생산·EMS",
-   "summary": "대만 계약 제조업체들이 AI 주문 처리 과정에서 북미 기업들과 달리 마이너스 자유현금흐름을 겪는 이유를 분석했다. AI 하드웨어 수요 급증에 따른 대규모 투자와 현금 흐름 압박의 구조적 차이를 다루고 있다.",
-   "category": "외주생산·EMS",
+   "id": "5f40cc66bd7a",
+   "title": "클로봇, 현대차·기아 '모베드' 양산 1호 투입⋯원자력 시설 순찰 실증 - 아이뉴스24",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvQlQ5Rmp3YlFMQl9JZUpVMDlCQmpBQkt4LTh3c2diWTgzZEZEajU3RmtEYjE4Ni0xWEVHM090MEpRcU0zQzNpd2hEOA?oc=5",
+   "source": "아이뉴스24",
+   "published": "Wed, 30 Dec 2026 01:00:30 GMT",
+   "snippet": "클로봇, 현대차·기아 '모베드' 양산 1호 투입⋯원자력 시설 순찰 실증 아이뉴스24",
+   "score": 9.0,
+   "why": "모베드 양산 1호 실증 투입",
+   "category_hint": "로봇",
+   "summary": "클로봇이 현대차와 기아의 모베드 양산 1호를 투입해 원자력 시설 순찰 실증을 진행한다. 실제 현장 적용을 위한 실증 단계에서 성능과 신뢰성이 검증될 것으로 보인다.",
+   "category": "로봇",
    "ai_lenses": [
-    "양산 단가"
+    "외주 조립·납기"
    ],
    "extracted": {
-    "companies": [],
-    "stage": null,
+    "companies": [
+     {
+      "value": "클로봇",
+      "evidence": "클로봇, 현대차·기아 '모베드' 양산 1호 투입"
+     },
+     {
+      "value": "현대차",
+      "evidence": "현대차·기아 '모베드' 양산 1호 투입"
+     },
+     {
+      "value": "기아",
+      "evidence": "현대차·기아 '모베드' 양산 1호 투입"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산 1호 투입"
+    },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 제조 공정상의 구체적인 난이도나 수율에 대한 언급이 없다.",
-     "confidence": "낮음"
+     "value": "중간",
+     "reason": "양산 1호기를 실제 현장인 원자력 시설에 투입하여 실증하는 단계다.",
+     "confidence": "중간"
     },
     "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "현금 흐름 악화의 구체적인 원인이나 병목 공정이 본문에 명시되지 않았다.",
+     "value": "원자력 시설 환경에서의 주행 안정성 및 내구성",
+     "reason": "특수 환경인 원자력 시설 순찰 실증에서 예기치 못한 센서 오작동이나 기계적 결함이 발생할 수 있다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "AI 서버 물량을 늘릴수록 대만 EMS 업체들의 운전자본 부담이 얼마나 커지는지 구체적인 팩트가 더 있나?",
+   "review_question": "모베드 양산 1호기를 원자력 시설이라는 특수 환경에 투입할 때, 현장 실증 과정에서 요구되는 센서나 구동부의 신뢰성 검증 기준을 어떻게 맞출 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "57b070a223af",
+   "title": "Minus Zero Shutdown: Self-Driving Startup Ends After 5 Years - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYzdFb0RnNmJFdXpTbmdDWHRLbVdlc0h5eDJ2bWxodTJ6TUxrZ00yZmZMRXhmd1VyMHVJai16UnlOUUJPdGZ1S2tacWFpZXZfUGo3MG5hWkctaHZPYUwyQXlnYzY2T2llaXpqUGdvVUNVODVudnBlOC12VXgxa3pSLXE1eEh5SUk?oc=5",
+   "source": "shattered.io",
+   "published": "Tue, 29 Dec 2026 12:30:39 GMT",
+   "snippet": "Minus Zero Shutdown: Self-Driving Startup Ends After 5 Years shattered.io",
+   "score": 9.0,
+   "why": "자율주행 스타트업 폐업 사례",
+   "category_hint": "HW스타트업",
+   "summary": "자율주행 스타트업 마이너스 제로가 설립 5년 만에 폐업했습니다.",
+   "category": "HW스타트업",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "Minus Zero",
+      "evidence": "Minus Zero Shutdown"
+     }
+    ],
+    "stage": null,
+    "numbers": [
+     {
+      "value": "5년",
+      "evidence": "Ends After 5 Years"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정이나 기술적 난이도에 대한 구체적인 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 폐업의 구체적인 원인이나 병목 구간이 언급되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "스타트업이 자율주행 솔루션을 양산 단계까지 끌고 가지 못하고 폐업한 결정적 원인이 무엇일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "a4335e4bac8d",
+   "title": "'5W 생성형 AI'부터 로봇 양산 기술까지…딥엑스, CES서 꺼낼 세 장의 카드 - 한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MMDRrN1FxQTI5QzVTNUttbU5CTHdmWllXajhFdGVybWplb2tPUTU0SVY1c3lxQmRZUGJfalFxaU9BMzZjVkY4RTk0a3pnX0hnc1lFdFUxWUhKZw?oc=5",
+   "source": "한국경제",
+   "published": "Wed, 30 Dec 2026 00:34:43 GMT",
+   "snippet": "'5W 생성형 AI'부터 로봇 양산 기술까지…딥엑스, CES서 꺼낼 세 장의 카드 한국경제",
+   "score": 8.0,
+   "why": "엣지 AI 칩 및 로봇 양산",
+   "category_hint": "엣지AI·칩",
+   "summary": "딥엑스는 CES에서 전력 소모를 낮춘 생성형 AI 기술과 로봇 양산 기술을 선보일 예정이다. 엣지 AI 칩의 실제 적용과 양산 역량을 입증하는 데 초점을 맞추고 있다.",
+   "category": "엣지AI·칩",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "딥엑스",
+      "evidence": "딥엑스, CES서 꺼낼 세 장의 카드"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 양산 기술까지"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 칩 및 로봇 양산 공정과 관련된 구체적인 난이도 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 수급이나 제조 관련 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "딥엑스가 공개할 로봇 양산 기술은 국내 외주 EMS를 통해 바로 물량을 뺄 수 있는 수준일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "3459b0a5554f",
+   "title": "링크솔루션, 대전 3D프린팅 파운드리 가동…로봇·AI 부품 양산 본격화 - 파이낸스스코프",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnVk41YVNvVE5XZXJCbFI5Q180THFDTFlwSE4zS3E0a2lHQUFYY28zTE9TNUVFcl9VVmloTTR1WjVGSFJxTzVCTkt2cnJna3NMejZINWxnY2dCck5Ob1o3SnVGN2ZPQ3YtQkE?oc=5",
+   "source": "파이낸스스코프",
+   "published": "Wed, 30 Dec 2026 01:12:00 GMT",
+   "snippet": "링크솔루션, 대전 3D프린팅 파운드리 가동…로봇·AI 부품 양산 본격화 파이낸스스코프",
+   "score": 8.0,
+   "why": "3D프린팅 파운드리 부품 양산",
+   "category_hint": "부품·공급망",
+   "summary": "링크솔루션이 대전 3D프린팅 파운드리를 가동하며 로봇 및 AI 부품 양산에 돌입했다. 첨단 제조 기술을 활용해 관련 부품 공급 체계를 강화할 것으로 보인다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "링크솔루션",
+      "evidence": "링크솔루션"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇·AI 부품 양산 본격화"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "중간",
+     "reason": "3D프린팅 파운드리를 통한 다품종 소량 생산 및 부품 양산 체계 구축은 공정 안정화와 수율 확보가 관건이다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 병목 공정에 대한 언급이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "3D프린팅으로 제조한 로봇·AI 부품이 양산 단계에서 기존 CNC나 사출 부품과 동일한 수준의 기계적 물성과 수율을 확보할 수 있을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
@@ -346,135 +358,142 @@
    ]
   },
   {
-   "id": "9b103cfa984d",
-   "title": "日 로봇 대기업 CEO \"휴머노이드 과대평가…美中 양산 경쟁 무의미\" - 뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10U1JlUmc1RGFUbW92ekxabGc0bXd3bGtDSzMzdkZJQjY5Vmtia3JZMUtGTnJPNWJtaThwWjhSWHRRMmJ6UF80YURENzh3U3ZpeUNpX3RSNm9tWWhqQkhnaUlUMEE3cFE?oc=5",
-   "source": "뉴스1",
-   "published": "Mon, 28 Dec 2026 05:34:18 GMT",
-   "snippet": "日 로봇 대기업 CEO \"휴머노이드 과대평가…美中 양산 경쟁 무의미\" 뉴스1",
-   "score": 6.0,
-   "why": "휴머노이드 양산 회의론",
-   "category_hint": "로봇",
-   "summary": "일본의 로봇 대기업 CEO가 현재 휴머노이드 로봇이 과대평가되었으며 미중 간의 양산 경쟁은 무의미하다고 지적했다. 실효성 있는 양산 전 단계에서 기술적 실현 가능성에 대한 회의적인 시각을 드러냈다.",
-   "category": "로봇",
+   "id": "eaedcadcd1f8",
+   "title": "링크솔루션, 대전 3D프린팅 파운드리 가동…로봇·AI 핵심 부품 양산 추진 - 아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PcUFtNGVlRndGV2FtY3NQZlZFWUMwWVNRTFV4N3dMWWx0dDlKb1luS09kMEdJb2M0cl9tV3VWZjg4QnR1eFVhV3RndklaQTEwTXc5ZXNscHRwbnpOSkE2bg?oc=5",
+   "source": "아시아경제",
+   "published": "Wed, 30 Dec 2026 01:05:25 GMT",
+   "snippet": "링크솔루션, 대전 3D프린팅 파운드리 가동…로봇·AI 핵심 부품 양산 추진 아시아경제",
+   "score": 8.0,
+   "why": "로봇·AI 핵심 부품 양산 추진",
+   "category_hint": "부품·공급망",
+   "summary": "링크솔루션이 대전 3D프린팅 파운드리를 가동하며 로봇 및 AI 핵심 부품의 양산 추진에 나섰다. 첨단 적층제조 기술을 활용해 다품종 소량 생산 체제에서 부품 공급망 변화를 이끌지 주목된다.",
+   "category": "부품·공급망",
    "ai_lenses": [
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [],
-    "stage": null,
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 스펙에 대한 언급이 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 현상을 유추할 만한 현장 데이터가 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "실제 양산 라인에서 휴머노이드의 범용성과 경제성을 확보하는 시점은 언제쯤으로 봐야 할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "수요·시장성"
-   ]
-  },
-  {
-   "id": "a68494891e9b",
-   "title": "MH머트리얼즈, ‘로봇 관절용’ 원형 링 자석 성형·탈형 장치 특허 출원 - 철강금속신문",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RODcyWFJwT2k4UUk0NllhbTZnWndDbWFPVTg4aGJic2MwZTVzQWFlb1dRT09hemhHclZ3Tmc0aUl2RXAteEhtRGZDTUpOUjVuaTUwTGRObEFJYTNkY290YWpXWUdxWWJ2Z3c?oc=5",
-   "source": "철강금속신문",
-   "published": "Mon, 28 Dec 2026 23:40:47 GMT",
-   "snippet": "MH머트리얼즈, ‘로봇 관절용’ 원형 링 자석 성형·탈형 장치 특허 출원 철강금속신문",
-   "score": 5.0,
-   "why": "로봇 부품 특허 출원",
-   "category_hint": "로봇",
-   "summary": "MH머트리얼즈가 로봇 관절에 사용되는 원형 링 자석의 성형 및 탈형 장치에 대한 특허를 출원했습니다.",
-   "category": "로봇",
-   "ai_lenses": [
-    "설계 양산성"
-   ],
-   "extracted": {
-    "companies": [
-     {
-      "value": "MH머트리얼즈",
-      "evidence": "MH머트리얼즈"
-     }
-    ],
-    "stage": {
-     "value": "연구",
-     "evidence": "특허 출원"
-    },
-    "numbers": []
-   },
-   "estimated": {
-    "production_difficulty": {
-     "value": "판단불가",
-     "reason": "원문에 특허 출원 사실 외에 양산 난이도를 파악할 수 있는 공정 정보가 없다.",
-     "confidence": "낮음"
-    },
-    "likely_bottleneck": {
-     "value": "판단불가",
-     "reason": "병목 공정을 유추할 만한 구체적인 내용이 없다.",
-     "confidence": "낮음"
-    }
-   },
-   "program_ids": [],
-   "failure_case": null,
-   "review_question": "이 특허 장치가 실제 로봇 관절용 자석 양산 라인에서 수율 안정화에 얼마나 기여할까?",
-   "dropped": 0,
-   "programs": [],
-   "ai_lenses_baseline": [
-    "설계 양산성"
-   ]
-  },
-  {
-   "id": "9f959f2ad964",
-   "title": "코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도 - 서울파이낸스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pcFJvdUI2VUNNZTVxLUdtUzF5MEVXXzdMOXlhdU1MUkYwYkNZa1NiQl9MQVN6aWtkWjRrblZXZkFGOTdOSVpocVBuYm9ZUFNScTFHTUt6S3dCeFNRYlQ4c1N5OVEySEVHaWc?oc=5",
-   "source": "서울파이낸스",
-   "published": "Mon, 28 Dec 2026 22:11:26 GMT",
-   "snippet": "코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도 서울파이낸스",
-   "score": 3.0,
-   "why": "기업 역사 및 일반 보도",
-   "category_hint": "로봇",
-   "summary": "현대차가 과거 코티나 조립 역량을 바탕으로 최근 로봇 사업에 속도를 내고 있습니다.",
-   "category": "로봇",
-   "ai_lenses": [
+    "부품 수급",
     "외주 조립·납기"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "현대차",
-      "evidence": "코티나 조립하던 현대차"
+      "value": "링크솔루션",
+      "evidence": "링크솔루션"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇·AI 핵심 부품 양산 추진"
+    },
     "numbers": []
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 로봇 양산 공정이나 기술적 난이도에 대한 구체적인 수치가 없다.",
+     "reason": "원문에 3D프린팅 파운드리 가동 및 양산 추진 계획만 언급되어 있어 구체적인 공정 난이도를 파악할 수 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "원문 제목 수준의 정보만 있어 구체적인 병목 구간을 유추할 수 없다.",
+     "reason": "병목 공정이나 공급망 관련 애로사항에 대한 단서가 원문에 없다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
    "failure_case": null,
-   "review_question": "현대차가 기존 완성차 조립 라인을 로봇 양산 체제로 전환할 때 가장 먼저 부딪칠 공정상의 문제는 무엇일까?",
+   "review_question": "3D프린팅으로 제조한 로봇·AI 부품이 기존 가공품 수준의 양산 단가와 품질 신뢰성을 맞출 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "dabe1395ec94",
+   "title": "링크솔루션, 대전 파운드리 출범…로봇·AI 인프라 부품 양산 추진 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiUlo2R09SRXVYckw5Yk44R09PaFlRNTltVTBwQVl0eVctMDE3NmM0QlpjUnNNZk5aMDB6NjFnc0xzeGNwT1N2WUFBNmdBVXhWMExxS0o4bnNZU3ozOXZIMdIBeEFVX3lxTFBPcUxzNHpxcHZ0Y0U3LXlvbGt1dEFvVHBkRGRlV1A3WGZtdk9kR0dnejE2ZVgwWDVZSjBnNlRPQWlkY0NWZzFyR2ZVQUtoZDJzdGZoLUltd3hzYk9lb0ZQN0Voa3c1ODJfdlNWX2lYODRSNFljdXpjbA?oc=5",
+   "source": "뉴시스",
+   "published": "Wed, 30 Dec 2026 01:17:19 GMT",
+   "snippet": "링크솔루션, 대전 파운드리 출범…로봇·AI 인프라 부품 양산 추진 뉴시스",
+   "score": 8.0,
+   "why": "로봇·AI 인프라 부품 양산",
+   "category_hint": "부품·공급망",
+   "summary": "링크솔루션이 대전 파운드리를 출범하고 로봇 및 AI 인프라 부품의 양산을 추진한다. 이번 거점을 통해 관련 핵심 부품의 본격적인 제조 공급에 나설 전망이다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "링크솔루션",
+      "evidence": "링크솔루션, 대전 파운드리 출범"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇·AI 인프라 부품 양산 추진"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술 난도에 대한 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 수 있는 구체적 서술이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "새로 출범하는 대전 파운드리가 초기 로봇·AI 부품 양산 물량을 소화할 때 공정 수율과 설비 안정화는 언제쯤 본궤도에 오를까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "138b135bdbab",
+   "title": "링크솔루션, 로봇·AI 서버 부품 양산 추진 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PWXFVLU5wNHhFdHRLR1lGeE9NMnBkeWxVOGFpOTVHbWtHNmJnSmFiTVBZVzJzd3d5YWtocjNyQmhBelhJZHhwYVJhRWstZ3AwdUxSYWZQRXFPS21M?oc=5",
+   "source": "뉴스핌",
+   "published": "Wed, 30 Dec 2026 01:10:00 GMT",
+   "snippet": "링크솔루션, 로봇·AI 서버 부품 양산 추진 뉴스핌",
+   "score": 8.0,
+   "why": "로봇 및 서버 부품 양산",
+   "category_hint": "부품·공급망",
+   "summary": "링크솔루션이 로봇과 AI 서버 부품 양산을 추진하고 있습니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "링크솔루션",
+      "evidence": "링크솔루션"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산 추진"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 양산 과정에서의 구체적인 난이도를 판단할 정보가 부족합니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 만한 세부 공정 내용이 없습니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "링크솔루션이 로봇 및 AI 서버 부품을 양산할 때 자체 설비를 쓰는지 아니면 외주 EMS에 맡기는지 파악되었을까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": []
