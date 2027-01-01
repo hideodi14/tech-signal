@@ -1,64 +1,397 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T10:47+09:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T10:57+09:00",
  "model": "gemini/gemini-3.5-flash-lite",
  "items": [
   {
-   "id": "99c7f36cd1df",
-   "title": "Autonomous Driving Startup Minus Zero Shuts Down After Five Years - Indian Retailer",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONHl6b01uVEdacFc2TXpFWmhSbzFEUk5lZHp1elU4ZDJDNlJWOUU3RWJydHV3bWQ0NVR6U2JpeldtZEVjUS1oU2xwM1I4eW9tb09pNXBxV1FjVTJtamVMTEhFa0N5bkVCUk1mTFlyT1REalUxdGoxV3BhaV9McXFhM0lDSWJXajA5VnlYZTdHQTA4aDREc3VxR2lidW1IaVNqYmFr?oc=5",
-   "source": "Indian Retailer",
-   "published": "Wed, 30 Dec 2026 11:06:21 GMT",
-   "snippet": "Autonomous Driving Startup Minus Zero Shuts Down After Five Years Indian Retailer",
+   "id": "8fe5a9720812",
+   "title": "현대차그룹, 로봇에 또 1조 투자하나…아틀라스 양산 채비 - 뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBicDBad3VXQzVyZlZiUm83QmNZd2J2cmxqRHNicl8xQ2stUGllMkZidnpVOVF2ajJQRjRoQ09SUlMyM3AtamlkaDQ2dlllQjRwVEZvRGdvQy1ua0h6?oc=5",
+   "source": "뉴스핌",
+   "published": "Thu, 31 Dec 2026 04:37:00 GMT",
+   "snippet": "현대차그룹, 로봇에 또 1조 투자하나…아틀라스 양산 채비 뉴스핌",
    "score": 9.0,
-   "why": "하드웨어 스타트업 폐업 사례",
-   "category_hint": "HW스타트업",
-   "summary": "자율주행 스타트업 마이너스 제로가 설립 5년 만에 운영을 중단했습니다. 자금난이나 시장 진입 장벽 등으로 인해 HW 스타트업의 생존이 어려움을 보여줍니다.",
-   "category": "HW스타트업",
+   "why": "로봇 양산 채비 본격화",
+   "category_hint": "로봇",
+   "summary": "현대차그룹이 로봇 분야에 추가 투자를 검토하며 보스턴다이내믹스의 아틀라스 양산 준비에 나섰다. 대규모 생산 체제 전환을 위한 본격적인 움직임이 가속화되고 있다.",
+   "category": "로봇",
    "ai_lenses": [
-    "수요·시장성"
+    "외주 조립·납기",
+    "설계 양산성"
    ],
    "extracted": {
     "companies": [
      {
-      "value": "Minus Zero",
-      "evidence": "Autonomous Driving Startup Minus Zero"
+      "value": "현대차그룹",
+      "evidence": "현대차그룹"
      }
     ],
-    "stage": null,
+    "stage": {
+     "value": "양산",
+     "evidence": "아틀라스 양산 채비"
+    },
     "numbers": [
      {
-      "value": "Five Years",
-      "evidence": "Shuts Down After Five Years"
+      "value": "1조",
+      "evidence": "로봇에 또 1조 투자하나"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "휴머노이드 로봇의 본격적인 양산 체제 구축은 정밀 부품 조립과 수율 확보 측면에서 난도가 매우 높다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "양산 설비 구축 및 부품 수급",
+     "reason": "신형 휴머노이드 로봇의 대량 생산을 위한 전용 라인 구축과 핵심 부품 조달에서 병목이 발생할 수 있다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "아틀라스의 양산 라인을 구축할 때 기존 자동차 공장 라인을 활용하는 것과 신규 전용 라인을 파는 것 중 어느 쪽의 초기 투자 리스크가 더 클까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "양산 단가",
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "b4c349e06aba",
+   "title": "현대차그룹, 로봇이 로봇 만드는 양산체계 구축 나서 - 팩트인뉴스",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqSGhTNy04dVVRVzh2Y21RTnM2enJhNndlQWZfdzh6YTVVS2JyMnA5R3lFZ01wZGxpb2dFMEhiLV83dG1PTzM3UnhRZFB1ZTlDM29waklhLXdwQ05Qa08wenlEb0drNG9FVFhuSEhpembSAXRBVV95cUxPUHVWMzFPaGRUd1Z1S1BubEhPLXNTSjdpS0tYOVZNbzhDdUxSTjZmM1YzcEhldGFwSUZJODMwdll6WVIwVEY3dDJDNEkyUVE1MUR1S1hGNEV0d3ZmZWdVcFVjRkJ1bFpOR0l1Qy0xOG1tRDlzZg?oc=5",
+   "source": "팩트인뉴스",
+   "published": "Thu, 31 Dec 2026 06:42:49 GMT",
+   "snippet": "현대차그룹, 로봇이 로봇 만드는 양산체계 구축 나서 팩트인뉴스",
+   "score": 9.0,
+   "why": "로봇 제조용 양산체계 구축",
+   "category_hint": "로봇",
+   "summary": "현대차그룹이 로봇이 로봇을 생산하는 양산 체계 구축에 나섰습니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "설계 양산성"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대차그룹",
+      "evidence": "현대차그룹"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "양산체계 구축 나서"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 기술 방식에 대한 설명이 부족하다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 구간을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "로봇을 만드는 로봇 공정의 초기 투자 비용과 생산 수율을 어떻게 안정화할 계획일까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "설계 양산성"
+   ]
+  },
+  {
+   "id": "73ca73d13fe6",
+   "title": "한국피아이엠, 북미 로봇 관절 부품 양산 수주 - 데일리바이트",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVDh1S0JOU2Z5MVN4MWpQOVZQZzdXRHFMNnVxc1NsTzlhdS1rQVAwZmtyUjJhMDlUYmxFVnUyWm9UemZDWFA4Sm5RWVkxbE9vVlVrU01vYjZSS1BWdC1qWWN0cUNQeGZPV0dMdTJHMFl1UUJJQlFBbU9GNFlUeGJOOXo1bU9BT21jc05ROHo3TXU5Zy00clE?oc=5",
+   "source": "데일리바이트",
+   "published": "Thu, 31 Dec 2026 01:01:09 GMT",
+   "snippet": "한국피아이엠, 북미 로봇 관절 부품 양산 수주 데일리바이트",
+   "score": 9.0,
+   "why": "로봇 부품 양산 수주 확정",
+   "category_hint": "부품·공급망",
+   "summary": "한국피아이엠이 북미 지역으로부터 로봇 관절 부품의 양산 수주를 확보했습니다. 해당 부품은 본격적인 양산 단계에 돌입할 예정입니다.",
+   "category": "부품·공급망",
+   "ai_lenses": [
+    "부품 수급",
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "한국피아이엠",
+      "evidence": "한국피아이엠, 북미 로봇 관절 부품 양산 수주"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "로봇 관절 부품 양산 수주"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 공정 난이도나 세부 스펙이 기재되지 않았습니다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 정보가 부족합니다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "북미 향 초도 물량을 맞출 때 현지 품질 기준과 납기를 동시에 맞추기 위한 라인 증설 계획이 잡혀 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "93592410660b",
+   "title": "샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈 길 멀다 - 위키트리",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kVnBoQnVQREdZQW81U1dqRjFYRnh3SV85V1cxQ09VY0s0eFFCX0pvWWotRkozVkQzMVhhX2pTdVVVWmlGNkJLRkMyQ1JDV2FNdWFjZjhB?oc=5",
+   "source": "위키트리",
+   "published": "Thu, 31 Dec 2026 15:03:00 GMT",
+   "snippet": "샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈 길 멀다 위키트리",
+   "score": 8.0,
+   "why": "구체적인 로봇 양산 시점 언급",
+   "category_hint": "로봇",
+   "summary": "샤오펑은 로봇 사업의 이익이 몇 년 뒤 자동차를 넘을 것이라고 전망했으나, 2027년 1월 양산을 앞두고 해결해야 할 과제들이 남아 있다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "샤오펑",
+      "evidence": "샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만"
+     }
+    ],
+    "stage": {
+     "value": "양산",
+     "evidence": "2027년 1월 양산 후 갈 길 멀다"
+    },
+    "numbers": [
+     {
+      "value": "2027년 1월",
+      "evidence": "2027년 1월 양산 후 갈 길 멀다"
      }
     ]
    },
    "estimated": {
     "production_difficulty": {
      "value": "판단불가",
-     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 내용이 없다.",
+     "reason": "원문에 구체적인 양산 공정이나 기술적 난이도에 대한 설명이 없다.",
      "confidence": "낮음"
     },
     "likely_bottleneck": {
      "value": "판단불가",
-     "reason": "폐업 원인에 대한 상세한 병목 구간이 언급되지 않았다.",
+     "reason": "원문에 구체적인 병목 공정이나 공급망 이슈가 언급되지 않았다.",
      "confidence": "낮음"
     }
    },
    "program_ids": [],
-   "failure_case": {
-    "cause_tags": [
-     "자금",
-     "수요부족"
-    ],
-    "evidence": "Shuts Down After Five Years"
-   },
-   "review_question": "이 스타트업이 양산 단계로 진입하기 전에 자금이나 투자 유치에서 막힌 결정적 원인이 무엇이었을까?",
+   "failure_case": null,
+   "review_question": "2027년 1월 양산 일정을 맞추려면 현재 시제품 단계에서 어떤 부품과 공정 라인을 확정해야 할까?",
    "dropped": 0,
    "programs": [],
    "ai_lenses_baseline": [
     "수요·시장성"
    ]
+  },
+  {
+   "id": "d1756f57790c",
+   "title": "中휴머노이드, '양산 5000대' 시대…공장 넘어 유치원·요양원으로 - 이데일리",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEJsVzgxQ1FGUjdGLXZYSi1SWVFhWWlwQVFuZlNvZEJIMHBxN2lxSExjaVMybjdBNlVFbUpLckJqYTNVM1kxUk1fYkxtLWZhUFJKYkgyWE1EODJJdEJpMWFSYU9VdFlod2tuTWdBbWI1MkhCQk1ROFFhdUZobEpNXw?oc=5",
+   "source": "이데일리",
+   "published": "Thu, 31 Dec 2026 01:15:01 GMT",
+   "snippet": "中휴머노이드, '양산 5000대' 시대…공장 넘어 유치원·요양원으로 이데일리",
+   "score": 8.0,
+   "why": "휴머노이드 양산 물량 언급",
+   "category_hint": "로봇",
+   "summary": "중국산 휴머노이드 로봇이 5000대 양산 시대를 맞아 공장을 넘어 유치원과 요양원 등 다양한 현장으로 진출하고 있습니다. 대량 생산 체제에 진입하면서 실제 현장 투입이 가속화되는 추세입니다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기",
+    "양산 단가"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": {
+     "value": "양산",
+     "evidence": "'양산 5000대' 시대"
+    },
+    "numbers": [
+     {
+      "value": "5000대",
+      "evidence": "'양산 5000대' 시대"
+     }
+    ]
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "높음",
+     "reason": "휴머노이드 로봇 5000대 양산은 부품 정밀도와 조립 공정 관리 난도가 높아 초기 수율 확보가 까다롭다.",
+     "confidence": "중간"
+    },
+    "likely_bottleneck": {
+     "value": "외주 조립 공정 및 핵심 구동부 부품 수급",
+     "reason": "양산 물량이 5000대로 늘어나면서 협력사들의 부품 공급 능력과 최종 조립 라인의 납기 대응이 중요해진다.",
+     "confidence": "중간"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "5000대 물량을 외주 공장에서 조립할 때 핵심 부품 리드타임과 초기 불량률은 어떻게 잡을 것인가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "수요·시장성"
+   ]
+  },
+  {
+   "id": "d340cf3fa754",
+   "title": "SMTC - Complex Electronics Manufacturing - yespress.io",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFA3OUN0Q01oTVJwdE9XMWpnbXNYWHdUUVRaaFA2eXRJN1NRVHlnUzlfMnR0cFVlcUJ6MHZtRA?oc=5",
+   "source": "yespress.io",
+   "published": "Thu, 31 Dec 2026 05:46:22 GMT",
+   "snippet": "SMTC - Complex Electronics Manufacturing yespress.io",
+   "score": 7.0,
+   "why": "전자제품 복잡 제조 EMS 관련",
+   "category_hint": "외주생산·EMS",
+   "summary": "SMTC는 복잡한 전자제품 제조 및 EMS 서비스를 제공하는 기업이다. 관련 상세 정보나 구체적인 양산 계획은 원문에 기재되어 있지 않다.",
+   "category": "외주생산·EMS",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "SMTC",
+      "evidence": "SMTC"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 제조 공정이나 스펙 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 정보가 부족하다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 업체의 주요 생산 라인이 수삽 위주인지 자삽 위주인지 파악할 수 있는 추가 데이터가 있는가?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기"
+   ]
+  },
+  {
+   "id": "4aa0c0529ec9",
+   "title": "ST, ‘ST 매터커넥트’ 서비스 출시… 매터 기반 스마트 홈 기기 보안 인증 대폭 간소화 - 아이씨엔매거진",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQX2lVdThEdlJtUmxVQmx6M01kdmNCUVkzR2xRd0N6X2Q4WlctOWVFSmxwS3U2bkV2N0cyTmlPZENSU01JN01xZ2owdkR4MXJVRENDWjBDOU5LOE45WXJleHdWUUxoUVZucVRlOEZlQWN6dmY2dnNuNkdDT1AxWlFKTG1ubjdXRW1Od2o1aElRTHpGRHdnTUItNDFWV2xQUFdhTHQwdk41UVBGTkQyR0ZYWGhlaXJHVWt1R3ppeElGVTNvNHFJajJ0QnhhSW1iNUt2emhQR0VVRzVvQzZoMUZZdTVZV1ZQenZQa3RQeEl0NTN6UVdkZlBUWjNpRmNCX3k3OEE2MEQ1OC1rM2M4S0JIZTFLWEdlVW80?oc=5",
+   "source": "아이씨엔매거진",
+   "published": "Thu, 31 Dec 2026 03:13:28 GMT",
+   "snippet": "ST, ‘ST 매터커넥트’ 서비스 출시… 매터 기반 스마트 홈 기기 보안 인증 대폭 간소화 아이씨엔매거진",
+   "score": 6.0,
+   "why": "인증 간소화로 출시 일정 단축",
+   "category_hint": "정책·인증",
+   "summary": "ST가 매터 기반 스마트 홈 기기의 보안 인증을 간소화하는 'ST 매터커넥트' 서비스를 출시했다. 이 서비스는 제조사가 표준 인증 과정을 더욱 손쉽게 거치도록 돕는다.",
+   "category": "정책·인증",
+   "ai_lenses": [
+    "인증·규제"
+   ],
+   "extracted": {
+    "companies": [
+     {
+      "value": "ST",
+      "evidence": "ST, ‘ST 매터커넥트’"
+     }
+    ],
+    "stage": {
+     "value": "상용판매",
+     "evidence": "ST, ‘ST 매터커넥트’ 서비스 출시"
+    },
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 제조 공정이나 양산 난이도에 대한 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상이나 생산 차질을 유추할 근거가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이 인증 간소화 서비스 도입으로 실제 스마트 홈 기기 양산 전 인증 소요 기간이 얼마나 단축될까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "인증·규제"
+   ]
+  },
+  {
+   "id": "23af12ff8c91",
+   "title": "[한국경제, NEXT 20] 자동차는 로봇으로, 조선은 AI로…제조업의 경계가 무너진다 - 아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82R1FJckxGdnc2eTBEVVpCQlJPWVBqUmw0WXBmNFlITWpTNWFkem9JZW45NjBMQW1mZlBsWXRNOEkxWmZKRUpGeUowaVhmdW9iLVZfU2pFY1JSdw?oc=5",
+   "source": "아주경제",
+   "published": "Thu, 31 Dec 2026 20:00:00 GMT",
+   "snippet": "[한국경제, NEXT 20] 자동차는 로봇으로, 조선은 AI로…제조업의 경계가 무너진다 아주경제",
+   "score": 3.0,
+   "why": "제조업 트렌드 일반 기사",
+   "category_hint": "기타",
+   "summary": "제조업 전반에서 자동차와 로봇, 조선과 AI 등 산업 간 경계가 무너지는 융합 현상이 나타나고 있다. 전통 제조업의 디지털 전환과 신기술 도입이 가속화되는 추세다.",
+   "category": "기타",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 공정이나 제조 관련 스펙이 언급되지 않았다.",
+     "confidence": "높음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유추할 수 있는 세부 내용이 없다.",
+     "confidence": "높음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이러한 산업 간 융합 트렌드가 실제 제조 현장의 라인 구축과 양산 공정에 어떤 변화를 가져올까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
   }
  ]
 }
