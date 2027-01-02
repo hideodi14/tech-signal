@@ -1,0 +1,132 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T11:04+09:00",
+ "model": "gemini/gemini-3.5-flash-lite",
+ "items": [
+  {
+   "id": "42151241020c",
+   "title": "CES 앞두고 달아오른 로봇주…\"공급계약·양산 능력이 관건\" - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJN2E4N21rODNBck90dEFnUGVfZkEzaXk5bUQ1TThmS204cTZFd0JiUVJoMWx4d0gtVDdhWmJKXzA2bWpRa3prUnlKSXRscVpWSG5LN1VqSDZVQ1poVF8tTNIBeEFVX3lxTFBEX0pDeS1DQUg0M2FhLTRBenFiZC1IUURGZldfMUQxT3pVZjdtU0tKQTdaZlRsY1VkMkRVd2xfb2VMSUF0TEhCbkJrWjhxVmFjOVdvdWc1RExaTjQ3RHZKQ1VoY1RJZE9vdWtRdlNvU21OdXYxZzBubg?oc=5",
+   "source": "뉴시스",
+   "published": "Fri, 01 Jan 2027 15:30:00 GMT",
+   "snippet": "CES 앞두고 달아오른 로봇주…\"공급계약·양산 능력이 관건\" 뉴시스",
+   "score": 8.0,
+   "why": "로봇 양산 능력과 공급 계약 집중 분석",
+   "category_hint": "로봇",
+   "summary": "CES 개막을 앞두고 로봇 관련 주가가 상승세를 보이고 있으나, 실제 실적을 위해서는 공급계약과 양산 능력이 핵심 요인으로 지목된다.",
+   "category": "로봇",
+   "ai_lenses": [
+    "외주 조립·납기"
+   ],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "구체적인 양산 공정이나 기술적 난이도에 대한 언급이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "병목 현상을 유발할 구체적인 원인이나 공정 단계가 제시되지 않았다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "실제 공급계약을 맺은 물량을 소화할 만한 외주 생산 라인과 양산 능력을 갖춘 곳이 어디인지 확인할 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": [
+    "외주 조립·납기",
+    "양산 단가"
+   ]
+  },
+  {
+   "id": "c086fe28ac30",
+   "title": "[CES 미리보기] ② 로봇 만드는 기술까지 전면에…CES서 드러날 양산 경쟁 - 디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CanFBM3R4N0Z5SjJ5VlhKU1VnRk9tYjlKblQ3VnY1eXdKNHdMU2RXWmtaeUFnV1lONXNSSjFqd1k5NXF4YzJLTVpGRnBrVjBZbXNCeTJHR2JJUjJ5ZTFRUkdR?oc=5",
+   "source": "디지털데일리",
+   "published": "Thu, 31 Dec 2026 23:00:00 GMT",
+   "snippet": "[CES 미리보기] ② 로봇 만드는 기술까지 전면에…CES서 드러날 양산 경쟁 디지털데일리",
+   "score": 8.0,
+   "why": "로봇 제조 기술과 실제 양산 경쟁 다룸",
+   "category_hint": "로봇",
+   "summary": "CES 2025에서 로봇 제조 기술과 관련된 다양한 양산 경쟁이 전면으로 드러날 예정이다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 구체적인 양산 난이도나 공정 정보가 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 병목 현상을 유추할 수 있는 내용이 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이번 CES에서 공개될 로봇 제조 기술들이 실제 양산 라인에 적용되기까지 어떤 단계를 거쳐야 할까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  },
+  {
+   "id": "fcd3d0975e18",
+   "title": "로봇으로 맞붙는 車부품사들…현대모비스·HL만도, CES서 새 먹거리 경쟁 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OV3IySDByOHFtT3BNRTRnaGhYSWs1djRTYlpibWpfTGs4RmJxVTNtd0JIN3RDaWtwWmxFaHRCR0d3ZjJGQW9zMjhzZTFCeFFoV0RtbVhvSWNXSnJEUzJQadIBeEFVX3lxTFBqUC1RLXpDRUlzTUx1Y0xnUEhleWV0cXcxVENCT29MaGN3N3VDYlNYUGdKd0w3WE9kTG95a1p0dHJHVWhwLXpIQjRpZ2o5VHduVTRCclNlTTNoVldmdGxSSGdjSXpZYkh4T3BCY1lEd05yVGNySGlrZg?oc=5",
+   "source": "뉴시스",
+   "published": "Fri, 01 Jan 2027 20:31:21 GMT",
+   "snippet": "로봇으로 맞붙는 車부품사들…현대모비스·HL만도, CES서 새 먹거리 경쟁 뉴시스",
+   "score": 4.0,
+   "why": "자동차 부품사의 로봇 진출 행사 홍보",
+   "category_hint": "로봇",
+   "summary": "현대모비스와 HL만도 등 주요 자동차 부품사들이 CES에서 로봇을 새로운 먹거리로 내세우며 경쟁에 나섰습니다. 전통적인 차량 부품을 넘어 로봇 분야로 사업 영역을 확장하려는 움직임입니다.",
+   "category": "로봇",
+   "ai_lenses": [],
+   "extracted": {
+    "companies": [
+     {
+      "value": "현대모비스",
+      "evidence": "현대모비스·HL만도"
+     },
+     {
+      "value": "HL만도",
+      "evidence": "현대모비스·HL만도"
+     }
+    ],
+    "stage": null,
+    "numbers": []
+   },
+   "estimated": {
+    "production_difficulty": {
+     "value": "판단불가",
+     "reason": "원문에 로봇 양산 공정이나 부품 스펙에 대한 구체적인 내용이 없다.",
+     "confidence": "낮음"
+    },
+    "likely_bottleneck": {
+     "value": "판단불가",
+     "reason": "원문에 생산 병목이나 공급망 관련 정보가 없다.",
+     "confidence": "낮음"
+    }
+   },
+   "program_ids": [],
+   "failure_case": null,
+   "review_question": "이들이 전장 부품 생산 라인을 로봇 제조로 전환할 때 기존 설비를 그대로 쓸 수 있을까?",
+   "dropped": 0,
+   "programs": [],
+   "ai_lenses_baseline": []
+  }
+ ]
+}
